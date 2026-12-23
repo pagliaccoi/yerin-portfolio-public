@@ -1,0 +1,47 @@
+
+/* 2026-12-23 \u00B7 NEW!!!: shared portfolio detail tokens + verified native evidence */
+.project-page { --detail-section: calc(96 * var(--u)); --detail-gap: calc(48 * var(--u)); --detail-micro: calc(24 * var(--u)); --detail-title: calc(48 * var(--u)); --detail-body: calc(20 * var(--u)); }
+.project-page .case-cover { padding-block: var(--detail-section); }
+.project-page .cover-brand { gap: calc(28 * var(--u)); }
+.project-page .cover-brand > p { font-size: calc(16 * var(--u)); line-height: 1.5; }
+.project-page .cover-brand > strong { font-size: calc(64 * var(--u)); line-height: 1.1875; }
+.tool-stack { display:flex; flex-wrap:wrap; align-items:center; gap:calc(18 * var(--u)); margin-top:calc(32 * var(--u)); }
+.tool-stack img { width:calc(24 * var(--u)); height:calc(24 * var(--u)); object-fit:contain; flex:none; }
+.project-page .cover-preview { border:calc(6 * var(--u)) solid #3d4247; border-radius:calc(10 * var(--u)); box-sizing:content-box; max-width:calc(100% - 12 * var(--u)); object-fit:contain; }
+.project-page .case-category, .project-page .eyebrow { font-size:calc(16 * var(--u)); line-height:1.5; }
+.project-page .case-headline {font-size:var(--detail-title);line-height:1.25;margin-bottom:calc(16 * var(--u));}
+.project-page .case-objective {font-size:var(--detail-body);line-height:1.5;margin-bottom:calc(48 * var(--u));}
+.project-page .role-summary {border:0;grid-template-columns:calc(252 * var(--u)) minmax(0,1fr);padding-block:0 var(--detail-gap);}
+.project-page .role-summary h2 {font-size:calc(32 * var(--u));line-height:1.375;}
+.project-page .contribution-grid {margin-top:calc(24 * var(--u));border:0;padding-bottom:0;}
+.project-page .contribution-overall h3,.project-page .contribution-breakdown h3 {font-size:calc(24 * var(--u));line-height:1.3333;}
+.project-page .contribution-number {font-size:calc(76 * var(--u));line-height:1.2;}
+.project-page .role-row p,.project-page .contribution-overall ul {font-size:var(--detail-body);line-height:1.5;}
+.project-page .role-row > strong,.project-page .bar-row b,.project-page .contribution-overall h4{font-size:calc(24 * var(--u));line-height:1.3333;}
+.project-page .contribution-note,.project-page .contribution-method,.project-page .brand-credit,.project-page .contribution-breakdown small{font-size:calc(16 * var(--u));line-height:1.5;color:#5c5c5c;margin-top:calc(24 * var(--u));}
+.project-page .contribution-method {margin-top:calc(40 * var(--u));}
+.project-page .deployment {padding-top:var(--detail-gap);}
+.project-page .synced-board .case-canvas [data-case-heading] .case-section-title {font-size:48px;line-height:60px;}
+.project-page .synced-board .case-canvas [data-name*="Evidence /"] img {pointer-events:none;}
+.project-page .synced-board .case-canvas [data-name*="Evidence /"] img.image-zoomable {pointer-events:auto;}
+.project-page .synced-board .reader-inner h2,.project-page .synced-board .reader-heading h2 {font-size:clamp(24px,3vw,32px);line-height:1.375;}
+.project-page .synced-board .reader-card {padding:24px;gap:12px;}
+.project-page .synced-board .reader-copy {line-height:1.5;}
+.work-card .project-preview img,.razer-figures img {border:calc(6 * var(--u)) solid #3d4247;border-radius:calc(10 * var(--u));object-fit:contain;}
+@media(max-width:760px) {
+  .project-page .cover-brand > strong {font-size:32px;white-space:normal;}
+  .project-page .cover-brand > p {font-size:13px;}
+  .tool-stack {gap:14px;margin-top:8px;}
+  .tool-stack img {width:24px;height:24px;}
+  .project-page .role-summary {grid-template-columns:1fr;gap:8px;padding-bottom:24px;}
+  .project-page .role-summary h2 {font-size:20px;}
+  .project-page .case-headline {font-size:24px;}
+  .project-page .case-objective,.project-page .contribution-overall ul,.project-page .role-row p {font-size:16px;}
+  .project-page .contribution-overall h3,.project-page .contribution-breakdown h3,.project-page .role-row > strong,.project-page .bar-row b {font-size:18px;}
+  .project-page .contribution-number {font-size:48px;}
+  .project-page .contribution-method,.project-page .contribution-note,.project-page .brand-credit {font-size:14px;}
+  .project-page .synced-board .reader-card {padding:16px;}
+}
+
+/* Preserve the contrast adjustment from the existing accessibility pass. */
+.project-page.coupang .synced-board [data-case-heading] > p:first-child { color:#7da0ff !important; }
