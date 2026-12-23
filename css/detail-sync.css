@@ -261,3 +261,9 @@
  .detail-bottom .container {justify-content:space-between;gap:12px;}
  .detail-bottom .container > a {max-width:48%;}
 }
+
+/* Design System destination: compact shared navigation on tablet. */
+@media (min-width:761px) and (max-width:1024px) {
+  .site-header .primary-nav {gap:10px;}
+  .site-header .primary-nav > a {padding-inline:5px;}
+}
