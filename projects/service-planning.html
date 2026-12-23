@@ -21,7 +21,12 @@
         ><span>Service Planning / B-Track</span>
       </div>
     </nav>
-    <main id="content" class="project-page btrack">
+    <main id="content" class="project-page btrack" tabindex="-1">
+      <h1 class="sr-only">Service Planning / B-Track · 서비스 기획</h1>
+      <div class="reading-controls" role="group" aria-label="상세 자료 보기 방식">
+        <button type="button" class="reading-toggle" aria-pressed="false" aria-describedby="reading-help">읽기 편한 보기</button>
+        <span id="reading-help">본문 중심 보기로 전환해 제목, 설명과 원본 자료를 읽을 수 있습니다.</span>
+      </div>
       <section
         class="case-board"
         aria-label="서비스의 정책을 운영 관점에서 다시 설계하다."
@@ -54,12 +59,12 @@
                 data-node-id="52:13018"
                 data-name="Divider"
               ></div>
-              <p
+              <h2
                 class="[word-break:break-word] absolute figma-font-pretendard-bold leading-[normal] left-[144px] not-italic text-[#222] text-[48px] top-[116px] w-[1632px]"
                 data-node-id="52:13019"
               >
                 서비스의 정책을 운영 관점에서 다시 설계하다.
-              </p>
+              </h2>
               <p
                 class="[word-break:break-word] absolute figma-font-pretendard-regular leading-[1.5] left-[144px] not-italic text-[#222222cc] text-[23px] top-[187px] w-[1632px]"
                 data-node-id="52:13020"
@@ -77,8 +82,7 @@
                   data-node-id="52:13022"
                   data-name="원본 이미지 / 원본 PNG / rzMembership"
                 >
-                  <img
-                    alt="원본 PNG / rzMembership"
+                  <img alt="Razer 멤버십 정책: 회원 등급, 실적 기준, 혜택과 쿠폰 조건 비교."
                     class="absolute inset-0 max-w-none object-contain pointer-events-none size-full"
                     src="../assets/c49b67dfe2f05741.png"
                     loading="lazy"
@@ -156,9 +160,9 @@
           <div class="reader-inner">
             <p class="reader-meta">YERIN PARK / OPTIONAL / 직무 확장</p>
             <p class="reader-meta">01</p>
-            <h3 class="reader-label">
+            <h2 class="reader-label">
               서비스의 정책을 운영 관점에서 다시 설계하다.
-            </h3>
+            </h2>
             <p class="reader-copy">
               실제 Razer 멤버십 정책의 근거 → 운영자 확인 화면 요구사항으로
               확장한 후속 기획. 업무용 SaaS 실무 경험은 아님.
@@ -241,12 +245,12 @@
                 data-node-id="52:13037"
                 data-name="Divider"
               ></div>
-              <p
+              <h2
                 class="[word-break:break-word] absolute figma-font-pretendard-bold leading-[normal] left-[144px] not-italic text-[#222] text-[48px] top-[116px] w-[1632px]"
                 data-node-id="52:13038"
               >
                 고객 문의가 반복되기 전 정보 탐색의 막힘을 줄이다.
-              </p>
+              </h2>
               <p
                 class="[word-break:break-word] absolute figma-font-pretendard-regular leading-[1.5] left-[144px] not-italic text-[#222222cc] text-[23px] top-[187px] w-[1632px]"
                 data-node-id="52:13039"
@@ -330,9 +334,9 @@
           <div class="reader-inner">
             <p class="reader-meta">YERIN PARK / OPTIONAL / 직무 확장</p>
             <p class="reader-meta">02</p>
-            <h3 class="reader-label">
+            <h2 class="reader-label">
               고객 문의가 반복되기 전 정보 탐색의 막힘을 줄이다.
-            </h3>
+            </h2>
             <p class="reader-copy">
               실제 고객센터·약관 설계 경험을 운영 과제로 재해석. VOC 수치나 운영
               개선 성과는 측정하지 않았습니다.
@@ -419,12 +423,12 @@
                 data-node-id="52:13053"
                 data-name="Divider"
               ></div>
-              <p
+              <h2
                 class="[word-break:break-word] absolute figma-font-pretendard-bold leading-[normal] left-[144px] not-italic text-[#222] text-[48px] top-[116px] w-[1632px]"
                 data-node-id="52:13054"
               >
                 검증된 동작, 결함 후보, 미검증 항목을 분리하다.
-              </p>
+              </h2>
               <p
                 class="[word-break:break-word] absolute figma-font-pretendard-regular leading-[1.5] left-[144px] not-italic text-[#222222cc] text-[23px] top-[187px] w-[1632px]"
                 data-node-id="52:13055"
@@ -576,9 +580,9 @@
           <div class="reader-inner">
             <p class="reader-meta">YERIN PARK / OPTIONAL / 직무 확장</p>
             <p class="reader-meta">03</p>
-            <h3 class="reader-label">
+            <h2 class="reader-label">
               검증된 동작, 결함 후보, 미검증 항목을 분리하다.
-            </h3>
+            </h2>
             <p class="reader-copy">
               채용용으로 정리한 검증 사례. 실제 사용자 테스트나 GA4 분석을
               수행했다고 표현하지 않습니다.
@@ -641,7 +645,7 @@
     </nav>
     <dialog id="image-dialog" aria-label="프로젝트 이미지 확대">
       <button class="dialog-close" aria-label="닫기">×</button
-      ><img alt="" src="" />
+      ><img alt="" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221%22%20height%3D%221%22%2F%3E" hidden="hidden" data-zoom-placeholder="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221%22%20height%3D%221%22%2F%3E" />
       <p class="dialog-caption"></p>
     </dialog>
   </body>

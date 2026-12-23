@@ -873,7 +873,7 @@ section[id] {
   --reader-bg: #192c3f;
   --reader-ink: #fff;
   --reader-muted: #d1dbe4;
-  --reader-accent: #7195ff;
+  --reader-accent: #85a4ff;
   --reader-panel: #23394d;
   --reader-line: #42586b;
 }
@@ -1777,13 +1777,13 @@ section[id] {
   font-weight: 700;
 }
 @font-face {
-  font-family: 42dotSans;
+  font-family: "42dotSans";
   src: url("../assets/fonts/42dotSans-Variable.ttf") format("truetype");
   font-weight: 300 800;
   font-display: swap;
 }
 .figma-font-42dot-sans-medium {
-  font-family: 42dotSans, Pretendard, sans-serif;
+  font-family: "42dotSans", Pretendard, sans-serif;
   font-weight: 500;
 }
 @font-face {
@@ -1807,4 +1807,166 @@ section[id] {
 }
 .skip-link:not(:focus) {
   clip-path: inset(100%);
+}
+
+/* Accessibility improvements: preserve the original visual artboard on wide
+   screens while providing a readable, reflowing equivalent. */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible,
+[tabindex]:focus-visible {
+  outline: 3px solid #203d2b;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px #f5fff4;
+}
+@media (forced-colors: active) {
+  a:focus-visible,
+  button:focus-visible,
+  summary:focus-visible,
+  [tabindex]:focus-visible {
+    outline-color: Highlight;
+    box-shadow: none;
+  }
+}
+.wordmark {
+  min-height: 24px;
+  display: inline-flex;
+  align-items: center;
+}
+.reading-controls {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 18px var(--margin);
+  background: #f6f8f6;
+  color: #324137;
+  font-size: 14px;
+  border-block: 1px solid #d5ddd6;
+}
+.reading-toggle {
+  flex: 0 0 auto;
+  padding: 12px 18px;
+  min-height: 44px;
+  border: 1px solid #58705e;
+  border-radius: 5px;
+  background: #fff;
+  color: #203d2b;
+  font-weight: 650;
+}
+.reading-toggle[aria-pressed="true"] {
+  color: #fff;
+  background: #405746;
+}
+#reading-help {
+  flex: 1 1 240px;
+  line-height: 1.55;
+}
+html:not(.js-ready) .reading-controls {
+  display: none;
+}
+html:not(.js-ready) .project-page .desktop-board,
+.project-page.reading-mode .desktop-board {
+  display: none;
+}
+html:not(.js-ready) .project-page .mobile-board,
+.project-page.reading-mode .mobile-board {
+  display: block;
+}
+@media (max-width: 1200px) {
+  .project-page .reading-controls {
+    display: none;
+  }
+  .project-page .desktop-board {
+    display: none;
+  }
+  .project-page .mobile-board {
+    display: block;
+  }
+}
+.reader-inner,
+.reader-heading,
+.transcript,
+.source-evidence {
+  max-width: 1080px;
+  margin-inline: auto;
+}
+.reader-inner h2 {
+  font-size: 25px;
+  line-height: 1.35;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+.reader-inner > h2.reader-label {
+  margin: 0;
+  color: var(--reader-ink);
+}
+.transcript,
+.source-evidence {
+  width: calc(100% - 48px);
+  margin-block: 24px 40px;
+  padding: 20px;
+  border-radius: 8px;
+  background: var(--reader-panel);
+  overflow-wrap: anywhere;
+}
+.source-evidence summary {
+  min-height: 44px;
+  cursor: pointer;
+  font-weight: 650;
+  line-height: 1.5;
+  color: var(--reader-accent);
+  padding-block: 10px;
+}
+.source-evidence .source-scroll {
+  max-width: 100%;
+  margin-top: 14px;
+}
+.transcript summary {
+  min-height: 44px;
+  padding-block: 10px;
+  line-height: 1.5;
+}
+.transcript .reader-copy {
+  line-height: 1.65;
+}
+.text-spacing-probe {
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 16px;
+  line-height: 1.25;
+  letter-spacing: 0;
+  word-spacing: 0;
+  white-space: nowrap;
+  padding: 0;
+  margin: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+.project-page.coupang .case-canvas [class~="text-[#6387f4]"] {
+  color: #7da0ff;
+}
+.project-page.coupang .case-canvas [data-node-id="58:20446"],
+.project-page.coupang .case-canvas [data-node-id="58:20529"] {
+  color: #0f1114;
+}
+/* The original white product-card specimen sits on a black reference board. */
+.project-page.balenciaga .case-canvas [data-node-id="I58:21133;2048:129"] {
+  background: #fff;
+  color: #111;
+}
+#image-dialog img[hidden] {
+  display: none;
 }

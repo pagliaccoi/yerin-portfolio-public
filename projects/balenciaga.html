@@ -21,7 +21,7 @@
         ><span>BALENCIAGA</span>
       </div>
     </nav>
-    <main id="content" class="project-page balenciaga">
+    <main id="content" class="project-page balenciaga" tabindex="-1">
       <section class="case-cover">
         <div class="container">
           <div class="cover-banner balenciaga">
@@ -56,7 +56,7 @@
             <aside class="contribution-overall">
               <h3>전체 기여도 참고치</h3>
               <strong class="contribution-number">19%</strong>
-              <div class="meter" aria-label="전체 담당 배정 참고치 19%">
+              <div class="meter" aria-hidden="true">
                 <span style="width: 19%"></span>
               </div>
               <h4>담당 업무</h4>
@@ -130,6 +130,10 @@
           </div>
         </div>
       </section>
+      <div class="reading-controls" role="group" aria-label="상세 자료 보기 방식">
+        <button type="button" class="reading-toggle" aria-pressed="false" aria-describedby="reading-help">읽기 편한 보기</button>
+        <span id="reading-help">본문 중심 보기로 전환해 제목, 설명과 원본 자료를 읽을 수 있습니다.</span>
+      </div>
       <section
         class="case-board"
         aria-label="상담을 시작하기 전 필요한 정보를 먼저 찾게 하다."
@@ -162,12 +166,12 @@
                 data-node-id="58:20825"
                 data-name="Divider"
               ></div>
-              <p
+              <h2
                 class="[word-break:break-word] absolute figma-font-inter-bold font-bold leading-[1.25] left-[144px] not-italic text-[50px] text-white top-[164px] w-[1632px]"
                 data-node-id="58:20826"
               >
                 상담을 시작하기 전 필요한 정보를 먼저 찾게 하다.
-              </p>
+              </h2>
               <p
                 class="[word-break:break-word] absolute figma-font-inter-regular font-normal leading-[1.5] left-[144px] not-italic text-[#b7b7b7] text-[23px] top-[239px] w-[1632px]"
                 data-node-id="58:20827"
@@ -185,8 +189,7 @@
                   data-node-id="58:20829"
                   data-name="원본 이미지 / 원본 PNG / balFAQ"
                 >
-                  <img
-                    alt="원본 PNG / balFAQ"
+                  <img alt="발렌시아가 고객서비스 FAQ 기본 시안: 자주 묻는 질문과 문의 항목."
                     class="absolute inset-0 max-w-none object-contain pointer-events-none size-full"
                     src="../assets/73718b6cb5f42d95.png"
                     loading="lazy"
@@ -204,8 +207,7 @@
                   data-node-id="58:20832"
                   data-name="원본 이미지 / 원본 PNG / balDelivery"
                 >
-                  <img
-                    alt="원본 PNG / balDelivery"
+                  <img alt="발렌시아가 고객서비스 배송 FAQ 시안: 배송과 주문 관련 질문 및 답변."
                     class="absolute inset-0 max-w-none object-contain pointer-events-none size-full"
                     src="../assets/f9f09606009cf838.png"
                     loading="lazy"
@@ -225,9 +227,9 @@
           <div class="reader-inner">
             <p class="reader-meta">CASE 03 / BALENCIAGA</p>
             <p class="reader-meta">02</p>
-            <h3 class="reader-label">
+            <h2 class="reader-label">
               상담을 시작하기 전 필요한 정보를 먼저 찾게 하다.
-            </h3>
+            </h2>
             <p class="reader-copy">
               문의하기 화면에서 자주 확인하는 주제를 분류하고, 질문과 답변을
               찾을 수 있는 구조를 시안으로 설계했습니다.
@@ -286,12 +288,12 @@
               >
                 SITE MAP / 01
               </p>
-              <p
+              <h2
                 class="[word-break:break-word] absolute figma-font-inter-bold font-bold leading-[1.28] left-[144px] not-italic text-[50.878px] text-white top-[139.05px] w-[1628.086px]"
                 data-node-id="58:20840"
               >
                 사이트맵 · 글로벌 탐색 구조
-              </p>
+              </h2>
               <div
                 class="absolute bg-[#353535] h-[0.978px] left-[144px] top-[254.5px] w-[1628.086px]"
                 data-node-id="58:20842"
@@ -608,11 +610,45 @@
               있습니다.
             </p>
           </div>
-          <div
+          <details class="transcript" open="open">
+            <summary>텍스트로 읽기</summary>
+            <p class="reader-label">SITE MAP / 01</p>
+            <h3 class="reader-label">사이트맵 · 글로벌 탐색 구조</h3>
+            <h3 class="reader-label">INDEX / HOME</h3>
+            <p class="reader-label">신제품</p>
+            <p class="reader-copy">여성 신제품 → 전체보기</p>
+            <p class="reader-copy">가방 신제품 → 전체보기</p>
+            <p class="reader-copy">남성 신제품 · 시즌별 메뉴</p>
+            <p class="reader-label">여성</p>
+            <p class="reader-copy">상의 → 전체보기</p>
+            <p class="reader-copy">상의 소분류 · 하의 · 신발</p>
+            <p class="reader-label">남성</p>
+            <p class="reader-copy">—</p>
+            <p class="reader-copy">상의 · 하의 · 신발</p>
+            <p class="reader-label">악세사리</p>
+            <p class="reader-copy">—</p>
+            <p class="reader-copy">주얼리 · 모자 · 가방 · 지갑</p>
+            <p class="reader-label">브랜드 스토리</p>
+            <p class="reader-copy">캠페인 → New York</p>
+            <p class="reader-copy">기타 캠페인 · 컬렉션 · 역사</p>
+            <p class="reader-label">고객서비스</p>
+            <p class="reader-copy">—</p>
+            <p class="reader-copy">고객서비스 메뉴 (#)</p>
+            <p class="reader-label">GLOBAL UTILITY</p>
+            <p class="reader-label">검색</p>
+            <p class="reader-copy">아이콘 노출 / #</p>
+            <p class="reader-label">계정</p>
+            <p class="reader-copy">로그인 · 마이페이지</p>
+            <p class="reader-label">장바구니</p>
+            <p class="reader-copy">payment.html</p>
+            <p class="reader-label">푸터</p>
+            <p class="reader-copy">문의 · SNS · 부티크 · 언어</p>
+          </details>
+          <details class="source-evidence"><summary>원본 장표 보기 (가로 스크롤)</summary>
+<div
             class="source-scroll"
             tabindex="0"
-            role="region"
-            aria-label="원본 자료 가로 스크롤"
+            role="region" aria-label="사이트맵 · 글로벌 탐색 구조 · 원본 자료 가로 스크롤"
           >
             <div
               class="source-canvas"
@@ -945,40 +981,7 @@
               </div>
             </div>
           </div>
-          <details class="transcript">
-            <summary>텍스트로 읽기</summary>
-            <p class="reader-label">SITE MAP / 01</p>
-            <h3 class="reader-label">사이트맵 · 글로벌 탐색 구조</h3>
-            <h3 class="reader-label">INDEX / HOME</h3>
-            <p class="reader-label">신제품</p>
-            <p class="reader-copy">여성 신제품 → 전체보기</p>
-            <p class="reader-copy">가방 신제품 → 전체보기</p>
-            <p class="reader-copy">남성 신제품 · 시즌별 메뉴</p>
-            <p class="reader-label">여성</p>
-            <p class="reader-copy">상의 → 전체보기</p>
-            <p class="reader-copy">상의 소분류 · 하의 · 신발</p>
-            <p class="reader-label">남성</p>
-            <p class="reader-copy">—</p>
-            <p class="reader-copy">상의 · 하의 · 신발</p>
-            <p class="reader-label">악세사리</p>
-            <p class="reader-copy">—</p>
-            <p class="reader-copy">주얼리 · 모자 · 가방 · 지갑</p>
-            <p class="reader-label">브랜드 스토리</p>
-            <p class="reader-copy">캠페인 → New York</p>
-            <p class="reader-copy">기타 캠페인 · 컬렉션 · 역사</p>
-            <p class="reader-label">고객서비스</p>
-            <p class="reader-copy">—</p>
-            <p class="reader-copy">고객서비스 메뉴 (#)</p>
-            <p class="reader-label">GLOBAL UTILITY</p>
-            <p class="reader-label">검색</p>
-            <p class="reader-copy">아이콘 노출 / #</p>
-            <p class="reader-label">계정</p>
-            <p class="reader-copy">로그인 · 마이페이지</p>
-            <p class="reader-label">장바구니</p>
-            <p class="reader-copy">payment.html</p>
-            <p class="reader-label">푸터</p>
-            <p class="reader-copy">문의 · SNS · 부티크 · 언어</p>
-          </details>
+</details>
         </div>
       </section>
       <section
@@ -1002,12 +1005,12 @@
               >
                 SITE MAP / 02
               </p>
-              <p
+              <h2
                 class="[word-break:break-word] absolute figma-font-inter-bold font-bold leading-[1.28] left-[144px] not-italic text-[51px] text-white top-[139.15px] w-[1632px]"
                 data-node-id="58:20900"
               >
                 사이트맵 · 주요 이용 흐름
-              </p>
+              </h2>
               <p
                 class="[word-break:break-word] absolute figma-font-inter-regular font-normal leading-[1.28] left-[144px] not-italic text-[#b8b8b8] text-[23.538px] top-[207.81px] w-[1632px]"
                 data-node-id="58:20901"
@@ -1313,11 +1316,55 @@
               있습니다.
             </p>
           </div>
-          <div
+          <details class="transcript" open="open">
+            <summary>텍스트로 읽기</summary>
+            <p class="reader-label">SITE MAP / 02</p>
+            <h3 class="reader-label">사이트맵 · 주요 이용 흐름</h3>
+            <p class="reader-copy">
+              탐색 → 상품 확인 → 구매 검토, 계정 및 고객지원 경로를 분리합니다.
+            </p>
+            <p class="reader-label">상품 탐색</p>
+            <p class="reader-label">INDEX</p>
+            <p class="reader-meta">현재 상품 영역</p>
+            <p class="reader-label">→</p>
+            <p class="reader-label">여성 신제품 / 홈 베스트셀러</p>
+            <p class="reader-meta">W-new-goods.html / INDEX</p>
+            <p class="reader-label">→</p>
+            <p class="reader-label">상품 상세</p>
+            <p class="reader-meta">pay.html · 일부 상품 링크</p>
+            <p class="reader-label">→</p>
+            <p class="reader-label">장바구니 / 결제 화면</p>
+            <p class="reader-meta">payment.html · 결제 실행 미검증</p>
+            <p class="reader-label">계정</p>
+            <p class="reader-label">INDEX</p>
+            <p class="reader-meta">우측 계정 아이콘</p>
+            <p class="reader-label">→</p>
+            <p class="reader-label">로그인</p>
+            <p class="reader-meta">login.html</p>
+            <p class="reader-label">→</p>
+            <p class="reader-label">회원가입</p>
+            <p class="reader-meta">signup.html · 로그인에서 연결</p>
+            <p class="reader-label">·</p>
+            <p class="reader-label">마이페이지</p>
+            <p class="reader-meta">mypage.html · 공통 계정 메뉴 직접 링크</p>
+            <p class="reader-label">브랜드 / 지원</p>
+            <p class="reader-label">INDEX</p>
+            <p class="reader-meta">브랜드 스토리 / 푸터</p>
+            <p class="reader-label">→</p>
+            <p class="reader-label">캠페인 New York</p>
+            <p class="reader-meta">index-campaign-newyork.html</p>
+            <p class="reader-label">·</p>
+            <p class="reader-label">푸터 문의</p>
+            <p class="reader-meta">전화 · 이메일 · SNS 링크</p>
+            <p class="reader-label">·</p>
+            <p class="reader-label">기타 서비스</p>
+            <p class="reader-meta">FAQ·매장/예약 상세는 시안 / 배포 #</p>
+          </details>
+          <details class="source-evidence"><summary>원본 장표 보기 (가로 스크롤)</summary>
+<div
             class="source-scroll"
             tabindex="0"
-            role="region"
-            aria-label="원본 자료 가로 스크롤"
+            role="region" aria-label="사이트맵 · 주요 이용 흐름 · 원본 자료 가로 스크롤"
           >
             <div
               class="source-canvas"
@@ -1639,50 +1686,7 @@
               </div>
             </div>
           </div>
-          <details class="transcript">
-            <summary>텍스트로 읽기</summary>
-            <p class="reader-label">SITE MAP / 02</p>
-            <h3 class="reader-label">사이트맵 · 주요 이용 흐름</h3>
-            <p class="reader-copy">
-              탐색 → 상품 확인 → 구매 검토, 계정 및 고객지원 경로를 분리합니다.
-            </p>
-            <p class="reader-label">상품 탐색</p>
-            <p class="reader-label">INDEX</p>
-            <p class="reader-meta">현재 상품 영역</p>
-            <p class="reader-label">→</p>
-            <p class="reader-label">여성 신제품 / 홈 베스트셀러</p>
-            <p class="reader-meta">W-new-goods.html / INDEX</p>
-            <p class="reader-label">→</p>
-            <p class="reader-label">상품 상세</p>
-            <p class="reader-meta">pay.html · 일부 상품 링크</p>
-            <p class="reader-label">→</p>
-            <p class="reader-label">장바구니 / 결제 화면</p>
-            <p class="reader-meta">payment.html · 결제 실행 미검증</p>
-            <p class="reader-label">계정</p>
-            <p class="reader-label">INDEX</p>
-            <p class="reader-meta">우측 계정 아이콘</p>
-            <p class="reader-label">→</p>
-            <p class="reader-label">로그인</p>
-            <p class="reader-meta">login.html</p>
-            <p class="reader-label">→</p>
-            <p class="reader-label">회원가입</p>
-            <p class="reader-meta">signup.html · 로그인에서 연결</p>
-            <p class="reader-label">·</p>
-            <p class="reader-label">마이페이지</p>
-            <p class="reader-meta">mypage.html · 공통 계정 메뉴 직접 링크</p>
-            <p class="reader-label">브랜드 / 지원</p>
-            <p class="reader-label">INDEX</p>
-            <p class="reader-meta">브랜드 스토리 / 푸터</p>
-            <p class="reader-label">→</p>
-            <p class="reader-label">캠페인 New York</p>
-            <p class="reader-meta">index-campaign-newyork.html</p>
-            <p class="reader-label">·</p>
-            <p class="reader-label">푸터 문의</p>
-            <p class="reader-meta">전화 · 이메일 · SNS 링크</p>
-            <p class="reader-label">·</p>
-            <p class="reader-label">기타 서비스</p>
-            <p class="reader-meta">FAQ·매장/예약 상세는 시안 / 배포 #</p>
-          </details>
+</details>
         </div>
       </section>
       <section
@@ -1706,12 +1710,12 @@
               >
                 STYLE GUIDE / 01
               </p>
-              <p
+              <h2
                 class="[word-break:break-word] absolute figma-font-inter-bold font-bold leading-[1.28] left-[144px] not-italic text-[50.817px] text-white top-[139px] w-[1626.136px]"
                 data-node-id="58:20957"
               >
                 Color · 브랜드의 대비와 포인트
-              </p>
+              </h2>
               <div
                 class="absolute bg-[#353535] h-[0.977px] left-[144px] top-[254.31px] w-[1626.136px]"
                 data-node-id="58:20959"
@@ -1962,11 +1966,46 @@
               있습니다.
             </p>
           </div>
-          <div
+          <details class="transcript" open="open">
+            <summary>텍스트로 읽기</summary>
+            <p class="reader-label">STYLE GUIDE / 01</p>
+            <h3 class="reader-label">Color · 브랜드의 대비와 포인트</h3>
+            <p class="reader-label">#111111</p>
+            <p class="reader-label">Primary</p>
+            <p class="reader-copy">헤더 · 푸터 · 제목</p>
+            <p class="reader-label">#FFFFFF</p>
+            <p class="reader-label">Secondary</p>
+            <p class="reader-copy">배경 · 반전 텍스트</p>
+            <p class="reader-label">#CCFB55</p>
+            <p class="reader-label">Impact</p>
+            <p class="reader-copy">장바구니 수량 배지</p>
+            <p class="reader-label">#555555</p>
+            <p class="reader-label">Text Secondary</p>
+            <p class="reader-copy">본문</p>
+            <p class="reader-label">#8A8A8A</p>
+            <p class="reader-label">Text Tertiary</p>
+            <p class="reader-copy">보조 정보</p>
+            <p class="reader-label">#CFCFCF</p>
+            <p class="reader-label">Disabled</p>
+            <p class="reader-copy">비활성 상태</p>
+            <h3 class="reader-label">Neutral / Gray</h3>
+            <p class="reader-copy">800 #2E2E2E</p>
+            <p class="reader-copy">700 #4A4A4A</p>
+            <p class="reader-copy">600 #666666</p>
+            <p class="reader-copy">500 #8A8A8A</p>
+            <p class="reader-copy">400 #A8A8A8</p>
+            <p class="reader-copy">300 #CFCFCF</p>
+            <p class="reader-copy">200 #E5E5E5</p>
+            <p class="reader-copy">
+              강조색은 수량·선택 등 상태에 제한적으로 사용하고, 구매 및
+              회원가입의 기본 CTA는 검정과 흰색의 대비를 사용합니다.
+            </p>
+          </details>
+          <details class="source-evidence"><summary>원본 장표 보기 (가로 스크롤)</summary>
+<div
             class="source-scroll"
             tabindex="0"
-            role="region"
-            aria-label="원본 자료 가로 스크롤"
+            role="region" aria-label="Color · 브랜드의 대비와 포인트 · 원본 자료 가로 스크롤"
           >
             <div
               class="source-canvas"
@@ -2233,41 +2272,7 @@
               </div>
             </div>
           </div>
-          <details class="transcript">
-            <summary>텍스트로 읽기</summary>
-            <p class="reader-label">STYLE GUIDE / 01</p>
-            <h3 class="reader-label">Color · 브랜드의 대비와 포인트</h3>
-            <p class="reader-label">#111111</p>
-            <p class="reader-label">Primary</p>
-            <p class="reader-copy">헤더 · 푸터 · 제목</p>
-            <p class="reader-label">#FFFFFF</p>
-            <p class="reader-label">Secondary</p>
-            <p class="reader-copy">배경 · 반전 텍스트</p>
-            <p class="reader-label">#CCFB55</p>
-            <p class="reader-label">Impact</p>
-            <p class="reader-copy">장바구니 수량 배지</p>
-            <p class="reader-label">#555555</p>
-            <p class="reader-label">Text Secondary</p>
-            <p class="reader-copy">본문</p>
-            <p class="reader-label">#8A8A8A</p>
-            <p class="reader-label">Text Tertiary</p>
-            <p class="reader-copy">보조 정보</p>
-            <p class="reader-label">#CFCFCF</p>
-            <p class="reader-label">Disabled</p>
-            <p class="reader-copy">비활성 상태</p>
-            <h3 class="reader-label">Neutral / Gray</h3>
-            <p class="reader-copy">800 #2E2E2E</p>
-            <p class="reader-copy">700 #4A4A4A</p>
-            <p class="reader-copy">600 #666666</p>
-            <p class="reader-copy">500 #8A8A8A</p>
-            <p class="reader-copy">400 #A8A8A8</p>
-            <p class="reader-copy">300 #CFCFCF</p>
-            <p class="reader-copy">200 #E5E5E5</p>
-            <p class="reader-copy">
-              강조색은 수량·선택 등 상태에 제한적으로 사용하고, 구매 및
-              회원가입의 기본 CTA는 검정과 흰색의 대비를 사용합니다.
-            </p>
-          </details>
+</details>
         </div>
       </section>
       <section
@@ -2291,12 +2296,12 @@
               >
                 STYLE GUIDE / 02
               </p>
-              <p
+              <h2
                 class="[word-break:break-word] absolute figma-font-inter-bold font-bold leading-[1.28] left-[144px] not-italic text-[51px] text-white top-[139.15px] w-[1632px]"
                 data-node-id="58:21004"
               >
                 Typography · Pretendard
-              </p>
+              </h2>
               <div
                 class="absolute bg-[#353535] h-[0.981px] left-[144px] top-[254.88px] w-[1632px]"
                 data-node-id="58:21006"
@@ -2647,11 +2652,65 @@
               있습니다.
             </p>
           </div>
-          <div
+          <details class="transcript" open="open">
+            <summary>텍스트로 읽기</summary>
+            <p class="reader-label">STYLE GUIDE / 02</p>
+            <h3 class="reader-label">Typography · Pretendard</h3>
+            <h3 class="reader-label">Pretendard</h3>
+            <p class="reader-copy">Regular Medium SemiBold Bold</p>
+            <p class="reader-copy">BALENCIAGA</p>
+            <p class="reader-copy">새로운 컬렉션을 만나보세요.</p>
+            <p class="reader-copy">배포 CSS · 기본 본문 16px (400)</p>
+            <p class="reader-copy">메인 섹션 제목 32px (600)</p>
+            <p class="reader-copy">헤더 메뉴 16px / 푸터 링크 약 14px</p>
+            <p class="reader-copy">모바일 헤더 14px (≤789px)</p>
+            <p class="reader-label">역할 크기 / 행간 (px) 굵기 사용처</p>
+            <p class="reader-label">Display / L</p>
+            <p class="reader-copy">64 / 76</p>
+            <p class="reader-copy">Bold</p>
+            <p class="reader-copy">메인 비주얼</p>
+            <p class="reader-label">Display / M</p>
+            <p class="reader-copy">56 / 68</p>
+            <p class="reader-copy">Bold</p>
+            <p class="reader-copy">프로모션</p>
+            <p class="reader-label">Heading / H1</p>
+            <p class="reader-copy">48 / 60</p>
+            <p class="reader-copy">Bold</p>
+            <p class="reader-copy">페이지 제목</p>
+            <p class="reader-label">Heading / H2</p>
+            <p class="reader-copy">40 / 52</p>
+            <p class="reader-copy">Bold</p>
+            <p class="reader-copy">섹션 제목</p>
+            <p class="reader-label">Heading / H3</p>
+            <p class="reader-copy">32 / 44</p>
+            <p class="reader-copy">SemiBold</p>
+            <p class="reader-copy">카드 제목</p>
+            <p class="reader-label">Heading / H4</p>
+            <p class="reader-copy">24 / 36</p>
+            <p class="reader-copy">SemiBold</p>
+            <p class="reader-copy">소제목</p>
+            <p class="reader-label">Heading / H5</p>
+            <p class="reader-copy">20 / 30</p>
+            <p class="reader-copy">SemiBold</p>
+            <p class="reader-copy">리스트 제목</p>
+            <p class="reader-label">Body / L</p>
+            <p class="reader-copy">18 / 28</p>
+            <p class="reader-copy">Regular</p>
+            <p class="reader-copy">소개 문구</p>
+            <p class="reader-label">Body / M</p>
+            <p class="reader-copy">16 / 26</p>
+            <p class="reader-copy">Regular</p>
+            <p class="reader-copy">기본 본문</p>
+            <p class="reader-label">Body / S</p>
+            <p class="reader-copy">14</p>
+            <p class="reader-copy">Regular</p>
+            <p class="reader-copy">보조 문구</p>
+          </details>
+          <details class="source-evidence"><summary>원본 장표 보기 (가로 스크롤)</summary>
+<div
             class="source-scroll"
             tabindex="0"
-            role="region"
-            aria-label="원본 자료 가로 스크롤"
+            role="region" aria-label="Typography · Pretendard · 원본 자료 가로 스크롤"
           >
             <div
               class="source-canvas"
@@ -3018,60 +3077,7 @@
               </div>
             </div>
           </div>
-          <details class="transcript">
-            <summary>텍스트로 읽기</summary>
-            <p class="reader-label">STYLE GUIDE / 02</p>
-            <h3 class="reader-label">Typography · Pretendard</h3>
-            <h3 class="reader-label">Pretendard</h3>
-            <p class="reader-copy">Regular Medium SemiBold Bold</p>
-            <p class="reader-copy">BALENCIAGA</p>
-            <p class="reader-copy">새로운 컬렉션을 만나보세요.</p>
-            <p class="reader-copy">배포 CSS · 기본 본문 16px (400)</p>
-            <p class="reader-copy">메인 섹션 제목 32px (600)</p>
-            <p class="reader-copy">헤더 메뉴 16px / 푸터 링크 약 14px</p>
-            <p class="reader-copy">모바일 헤더 14px (≤789px)</p>
-            <p class="reader-label">역할 크기 / 행간 (px) 굵기 사용처</p>
-            <p class="reader-label">Display / L</p>
-            <p class="reader-copy">64 / 76</p>
-            <p class="reader-copy">Bold</p>
-            <p class="reader-copy">메인 비주얼</p>
-            <p class="reader-label">Display / M</p>
-            <p class="reader-copy">56 / 68</p>
-            <p class="reader-copy">Bold</p>
-            <p class="reader-copy">프로모션</p>
-            <p class="reader-label">Heading / H1</p>
-            <p class="reader-copy">48 / 60</p>
-            <p class="reader-copy">Bold</p>
-            <p class="reader-copy">페이지 제목</p>
-            <p class="reader-label">Heading / H2</p>
-            <p class="reader-copy">40 / 52</p>
-            <p class="reader-copy">Bold</p>
-            <p class="reader-copy">섹션 제목</p>
-            <p class="reader-label">Heading / H3</p>
-            <p class="reader-copy">32 / 44</p>
-            <p class="reader-copy">SemiBold</p>
-            <p class="reader-copy">카드 제목</p>
-            <p class="reader-label">Heading / H4</p>
-            <p class="reader-copy">24 / 36</p>
-            <p class="reader-copy">SemiBold</p>
-            <p class="reader-copy">소제목</p>
-            <p class="reader-label">Heading / H5</p>
-            <p class="reader-copy">20 / 30</p>
-            <p class="reader-copy">SemiBold</p>
-            <p class="reader-copy">리스트 제목</p>
-            <p class="reader-label">Body / L</p>
-            <p class="reader-copy">18 / 28</p>
-            <p class="reader-copy">Regular</p>
-            <p class="reader-copy">소개 문구</p>
-            <p class="reader-label">Body / M</p>
-            <p class="reader-copy">16 / 26</p>
-            <p class="reader-copy">Regular</p>
-            <p class="reader-copy">기본 본문</p>
-            <p class="reader-label">Body / S</p>
-            <p class="reader-copy">14</p>
-            <p class="reader-copy">Regular</p>
-            <p class="reader-copy">보조 문구</p>
-          </details>
+</details>
         </div>
       </section>
       <section
@@ -3095,12 +3101,12 @@
               >
                 STYLE GUIDE / 03
               </p>
-              <p
+              <h2
                 class="[word-break:break-word] absolute figma-font-inter-bold font-bold leading-[1.28] left-[144px] not-italic text-[51px] text-white top-[139.15px] w-[1632px]"
                 data-node-id="58:21066"
               >
                 Grid &amp; Spacing · 화면 규격
-              </p>
+              </h2>
               <div
                 class="absolute bg-[#353535] h-[0.981px] left-[144px] top-[254.88px] w-[1632px]"
                 data-node-id="58:21068"
@@ -3330,11 +3336,33 @@
               있습니다.
             </p>
           </div>
-          <div
+          <details class="transcript" open="open">
+            <summary>텍스트로 읽기</summary>
+            <p class="reader-label">STYLE GUIDE / 03</p>
+            <h3 class="reader-label">Grid &amp; Spacing · 화면 규격</h3>
+            <p class="reader-label">DESKTOP / 1920px</p>
+            <p class="reader-label">본문 최대 1680</p>
+            <p class="reader-copy">좌우 120px / 1920 기준 · 12열·거터 24px</p>
+            <h3 class="reader-label">CSS</h3>
+            <p class="reader-label">헤더</p>
+            <p class="reader-copy">1920 max / 높이 75</p>
+            <p class="reader-label">회원가입 폼</p>
+            <p class="reader-copy">488 max / 입력창 높이 50</p>
+            <p class="reader-label">상품 그리드</p>
+            <p class="reader-copy">열 4px · 행 24px (여성 상의)</p>
+            <p class="reader-label">상품 카드</p>
+            <p class="reader-copy">내부 패딩 20 (Figma 실측)</p>
+            <p class="reader-label">서비스 카드</p>
+            <p class="reader-copy">500 × 670 / 간격 10 (Figma)</p>
+            <p class="reader-label">반응형</p>
+            <p class="reader-copy">1280 / 789 / 480 (헤더)</p>
+            <p class="reader-copy">1024 / 768 (결제)</p>
+          </details>
+          <details class="source-evidence"><summary>원본 장표 보기 (가로 스크롤)</summary>
+<div
             class="source-scroll"
             tabindex="0"
-            role="region"
-            aria-label="원본 자료 가로 스크롤"
+            role="region" aria-label="Grid &amp; Spacing · 화면 규격 · 원본 자료 가로 스크롤"
           >
             <div
               class="source-canvas"
@@ -3580,28 +3608,7 @@
               </div>
             </div>
           </div>
-          <details class="transcript">
-            <summary>텍스트로 읽기</summary>
-            <p class="reader-label">STYLE GUIDE / 03</p>
-            <h3 class="reader-label">Grid &amp; Spacing · 화면 규격</h3>
-            <p class="reader-label">DESKTOP / 1920px</p>
-            <p class="reader-label">본문 최대 1680</p>
-            <p class="reader-copy">좌우 120px / 1920 기준 · 12열·거터 24px</p>
-            <h3 class="reader-label">CSS</h3>
-            <p class="reader-label">헤더</p>
-            <p class="reader-copy">1920 max / 높이 75</p>
-            <p class="reader-label">회원가입 폼</p>
-            <p class="reader-copy">488 max / 입력창 높이 50</p>
-            <p class="reader-label">상품 그리드</p>
-            <p class="reader-copy">열 4px · 행 24px (여성 상의)</p>
-            <p class="reader-label">상품 카드</p>
-            <p class="reader-copy">내부 패딩 20 (Figma 실측)</p>
-            <p class="reader-label">서비스 카드</p>
-            <p class="reader-copy">500 × 670 / 간격 10 (Figma)</p>
-            <p class="reader-label">반응형</p>
-            <p class="reader-copy">1280 / 789 / 480 (헤더)</p>
-            <p class="reader-copy">1024 / 768 (결제)</p>
-          </details>
+</details>
         </div>
       </section>
       <section
@@ -3625,12 +3632,12 @@
               >
                 STYLE GUIDE / 04
               </p>
-              <p
+              <h2
                 class="[word-break:break-word] absolute figma-font-inter-bold font-bold leading-[1.28] left-[144px] not-italic text-[51px] text-white top-[139.15px] w-[1632px]"
                 data-node-id="58:21111"
               >
                 Components &amp; States · 공통 구성
-              </p>
+              </h2>
               <div
                 class="absolute bg-[#353535] h-[0.981px] left-[144px] top-[254.88px] w-[1632px]"
                 data-node-id="58:21113"
@@ -3671,8 +3678,7 @@
                 data-node-id="58:21119"
                 data-name="배포 푸터 캡처"
               >
-                <img
-                  alt=""
+                <img alt="실제 배포 푸터: 고객서비스, 정책, 브랜드 정보 및 BALENCIAGA 워드마크를 정리한 화면."
                   class="absolute inset-0 max-w-none object-contain pointer-events-none size-full"
                   src="../assets/fd51a8e268db2bc9.jpg"
                   loading="lazy"
@@ -3812,8 +3818,7 @@
                     data-node-id="I58:21133;2029:11642"
                     data-name="@컴포넌트 / 찜 / 인스턴스 · 인스턴스"
                   >
-                    <img
-                      alt=""
+                    <img alt="검은색 베이비돌 스트랩 드레스 상품의 찜 상태 예시 이미지."
                       class="absolute inset-0 max-w-none object-cover pointer-events-none size-full"
                       src="../assets/6128d6eaac427a5a.jpg"
                       loading="lazy"
@@ -3844,23 +3849,20 @@
                   data-node-id="I58:21133;2048:134"
                   data-name="@컴포넌트 / 찜 / 프레임 02"
                 >
-                  <button
+                  <span
                     class="block relative shrink-0 size-[13.075px]"
                     data-node-id="I58:21133;2030:15145"
-                    data-name="@컴포넌트 / 찜 / icon-bookmark · 인스턴스"
-                  >
+                    data-name="@컴포넌트 / 찜 / icon-bookmark · 인스턴스" role="img" aria-label="찜 아이콘 기본 상태 예시">
                     <img
                       alt=""
                       class="absolute block inset-0 max-w-none size-full"
                       src="../assets/6739cae6a2c4234e.svg"
                       loading="lazy"
                       decoding="async"
-                    /></button
-                  ><button
+                    /></span><span
                     class="block relative shrink-0 size-[13.075px]"
                     data-node-id="I58:21133;2030:15144"
-                    data-name="@컴포넌트 / 찜 / icon-bookmark · 인스턴스 02"
-                  >
+                    data-name="@컴포넌트 / 찜 / icon-bookmark · 인스턴스 02" role="img" aria-label="찜 아이콘 선택 상태 예시">
                     <img
                       alt=""
                       class="absolute block inset-0 max-w-none size-full"
@@ -3868,7 +3870,7 @@
                       loading="lazy"
                       decoding="async"
                     />
-                  </button>
+                  </span>
                 </div>
               </div>
               <div
@@ -3916,11 +3918,40 @@
               있습니다.
             </p>
           </div>
-          <div
+          <details class="transcript" open="open">
+            <summary>텍스트로 읽기</summary>
+            <p class="reader-label">STYLE GUIDE / 04</p>
+            <h3 class="reader-label">Components &amp; States · 공통 구성</h3>
+            <p class="reader-label">공통 내비게이션 / Footer</p>
+            <p class="reader-copy">Header 75px · 아이콘과 카테고리 메뉴 분리</p>
+            <p class="reader-copy">고객서비스 · 사업자 정보 · 하단 대형 로고</p>
+            <p class="reader-copy">입력 50px / 가입 CTA 44px (CSS)</p>
+            <p class="reader-copy">
+              FAQ 탭 48×40 / 문의 버튼 50px (Figma 실측)
+            </p>
+            <p class="reader-label">버튼 · 탭 · 상품 카드 · 팝업</p>
+            <p class="reader-copy">Default / Hover / Selected · 디자인 상태</p>
+            <p class="reader-label">Default</p>
+            <p class="reader-label">Hover</p>
+            <p class="reader-label">Selected</p>
+            <p class="reader-copy">FAQ 탭 · 기본 / 선택</p>
+            <p class="reader-copy">결제</p>
+            <p class="reader-copy">결제</p>
+            <p class="reader-label">예약하기</p>
+            <p class="reader-label">베이비돌 스트랩 드레스</p>
+            <p class="reader-copy">₩ 2,900,000</p>
+            <p class="reader-label">방문 예약 안내</p>
+            <p class="reader-copy">
+              이 화면은 예약 절차를 보여주는 시연입니다.
+            </p>
+            <p class="reader-copy">예약 정보는 제출되지 않습니다.</p>
+            <p class="reader-meta">닫기</p>
+          </details>
+          <details class="source-evidence"><summary>원본 장표 보기 (가로 스크롤)</summary>
+<div
             class="source-scroll"
             tabindex="0"
-            role="region"
-            aria-label="원본 자료 가로 스크롤"
+            role="region" aria-label="Components &amp; States · 공통 구성 · 원본 자료 가로 스크롤"
           >
             <div
               class="source-canvas"
@@ -3985,8 +4016,7 @@
                     data-node-id="58:21119"
                     data-name="배포 푸터 캡처"
                   >
-                    <img
-                      alt=""
+                    <img alt="실제 배포 푸터: 고객서비스, 정책, 브랜드 정보 및 BALENCIAGA 워드마크를 정리한 화면."
                       class="absolute inset-0 max-w-none object-contain pointer-events-none size-full"
                       src="../assets/fd51a8e268db2bc9.jpg"
                       loading="lazy"
@@ -4126,8 +4156,7 @@
                         data-node-id="I58:21133;2029:11642"
                         data-name="@컴포넌트 / 찜 / 인스턴스 · 인스턴스"
                       >
-                        <img
-                          alt=""
+                        <img alt="검은색 베이비돌 스트랩 드레스 상품의 찜 상태 예시 이미지."
                           class="absolute inset-0 max-w-none object-cover pointer-events-none size-full"
                           src="../assets/6128d6eaac427a5a.jpg"
                           loading="lazy"
@@ -4158,23 +4187,20 @@
                       data-node-id="I58:21133;2048:134"
                       data-name="@컴포넌트 / 찜 / 프레임 02"
                     >
-                      <button
+                      <span
                         class="block relative shrink-0 size-[13.075px]"
                         data-node-id="I58:21133;2030:15145"
-                        data-name="@컴포넌트 / 찜 / icon-bookmark · 인스턴스"
-                      >
+                        data-name="@컴포넌트 / 찜 / icon-bookmark · 인스턴스" role="img" aria-label="찜 아이콘 기본 상태 예시">
                         <img
                           alt=""
                           class="absolute block inset-0 max-w-none size-full"
                           src="../assets/6739cae6a2c4234e.svg"
                           loading="lazy"
                           decoding="async"
-                        /></button
-                      ><button
+                        /></span><span
                         class="block relative shrink-0 size-[13.075px]"
                         data-node-id="I58:21133;2030:15144"
-                        data-name="@컴포넌트 / 찜 / icon-bookmark · 인스턴스 02"
-                      >
+                        data-name="@컴포넌트 / 찜 / icon-bookmark · 인스턴스 02" role="img" aria-label="찜 아이콘 선택 상태 예시">
                         <img
                           alt=""
                           class="absolute block inset-0 max-w-none size-full"
@@ -4182,7 +4208,7 @@
                           loading="lazy"
                           decoding="async"
                         />
-                      </button>
+                      </span>
                     </div>
                   </div>
                   <div
@@ -4224,35 +4250,7 @@
               </div>
             </div>
           </div>
-          <details class="transcript">
-            <summary>텍스트로 읽기</summary>
-            <p class="reader-label">STYLE GUIDE / 04</p>
-            <h3 class="reader-label">Components &amp; States · 공통 구성</h3>
-            <p class="reader-label">공통 내비게이션 / Footer</p>
-            <p class="reader-copy">Header 75px · 아이콘과 카테고리 메뉴 분리</p>
-            <p class="reader-copy">고객서비스 · 사업자 정보 · 하단 대형 로고</p>
-            <p class="reader-copy">입력 50px / 가입 CTA 44px (CSS)</p>
-            <p class="reader-copy">
-              FAQ 탭 48×40 / 문의 버튼 50px (Figma 실측)
-            </p>
-            <p class="reader-label">버튼 · 탭 · 상품 카드 · 팝업</p>
-            <p class="reader-copy">Default / Hover / Selected · 디자인 상태</p>
-            <p class="reader-label">Default</p>
-            <p class="reader-label">Hover</p>
-            <p class="reader-label">Selected</p>
-            <p class="reader-copy">FAQ 탭 · 기본 / 선택</p>
-            <p class="reader-copy">결제</p>
-            <p class="reader-copy">결제</p>
-            <p class="reader-label">예약하기</p>
-            <p class="reader-label">베이비돌 스트랩 드레스</p>
-            <p class="reader-copy">₩ 2,900,000</p>
-            <p class="reader-label">방문 예약 안내</p>
-            <p class="reader-copy">
-              이 화면은 예약 절차를 보여주는 시연입니다.
-            </p>
-            <p class="reader-copy">예약 정보는 제출되지 않습니다.</p>
-            <p class="reader-meta">닫기</p>
-          </details>
+</details>
         </div>
       </section>
       <section
@@ -4287,12 +4285,12 @@
                 data-node-id="58:21139"
                 data-name="Divider"
               ></div>
-              <p
+              <h2
                 class="[word-break:break-word] absolute figma-font-inter-bold font-bold leading-[1.25] left-[144px] not-italic text-[50px] text-white top-[164px] w-[1632px]"
                 data-node-id="58:21140"
               >
                 푸터의 정보 위계를 비교하다.
-              </p>
+              </h2>
               <p
                 class="[word-break:break-word] absolute figma-font-inter-bold font-bold leading-[1.3] left-[144px] not-italic text-[32px] text-white top-[291px] w-[804px]"
                 data-node-id="58:21142"
@@ -4349,8 +4347,7 @@
                   data-node-id="58:21148"
                   data-name="원본 이미지 / After / 실제 배포 캡처"
                 >
-                  <img
-                    alt="After / 실제 배포 캡처"
+                  <img alt="실제 배포 푸터: 고객서비스, 정책, 브랜드 정보 및 BALENCIAGA 워드마크를 정리한 화면."
                     class="absolute inset-0 max-w-none object-contain pointer-events-none size-full"
                     src="../assets/fd51a8e268db2bc9.jpg"
                     loading="lazy"
@@ -4384,7 +4381,7 @@
           <div class="reader-inner">
             <p class="reader-meta">CASE 03 / BALENCIAGA</p>
             <p class="reader-meta">09</p>
-            <h3 class="reader-label">푸터의 정보 위계를 비교하다.</h3>
+            <h2 class="reader-label">푸터의 정보 위계를 비교하다.</h2>
             <h3 class="reader-label">BEFORE</h3>
             <h3 class="reader-label">AFTER</h3>
             <figure class="reader-figure">
@@ -4452,7 +4449,7 @@
     </nav>
     <dialog id="image-dialog" aria-label="프로젝트 이미지 확대">
       <button class="dialog-close" aria-label="닫기">×</button
-      ><img alt="" src="" />
+      ><img alt="" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221%22%20height%3D%221%22%2F%3E" hidden="hidden" data-zoom-placeholder="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221%22%20height%3D%221%22%2F%3E" />
       <p class="dialog-caption"></p>
     </dialog>
   </body>

@@ -1,4 +1,5 @@
 /* Small interaction layer. HTML links work even without JavaScript. */
+document.documentElement.classList.add("js-ready");
 document.addEventListener("DOMContentLoaded", () => {
   const toggle = document.querySelector(".menu-toggle");
   const nav = document.querySelector("#primary-nav");
@@ -17,10 +18,66 @@ document.addEventListener("DOMContentLoaded", () => {
       .querySelectorAll("a")
       .forEach((a) => a.addEventListener("click", closeMenu));
     document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape") closeMenu();
+      if (e.key === "Escape" && toggle.getAttribute("aria-expanded") === "true") {
+        closeMenu();
+        toggle.focus();
+      }
     });
     window.matchMedia("(min-width: 761px)").addEventListener("change", (e) => {
       if (e.matches) closeMenu();
+    });
+  }
+  // Keep artboards as visual references. A native readable layout is available
+  // at narrower widths, without JavaScript, or when text spacing is increased.
+  const page = document.querySelector(".project-page");
+  const readingToggle = page?.querySelector(".reading-toggle");
+  if (page && readingToggle) {
+    let userReading = false;
+    let increasedSpacing = false;
+    function syncReading() {
+      const reading = userReading || increasedSpacing;
+      page.classList.toggle("reading-mode", reading);
+      readingToggle.setAttribute("aria-pressed", String(reading));
+    }
+    readingToggle.addEventListener("click", () => {
+      if (increasedSpacing) return;
+      userReading = !userReading;
+      syncReading();
+    });
+    // The probe uses typography properties that a user's text-spacing
+    // stylesheet can override. Observe real changes, not a specific tool.
+    const probe = document.createElement("p");
+    probe.className = "text-spacing-probe";
+    probe.setAttribute("aria-hidden", "true");
+    probe.textContent = "Reading preferences sample";
+    page.append(probe);
+    const checkSpacing = () => {
+      const st = getComputedStyle(probe);
+      const font = parseFloat(st.fontSize);
+      const line = parseFloat(st.lineHeight);
+      const letter = parseFloat(st.letterSpacing) || 0;
+      const word = parseFloat(st.wordSpacing) || 0;
+      increasedSpacing = line >= font * 1.45 ||
+        letter >= font * 0.11 || word >= font * 0.15;
+      syncReading();
+      readingToggle.disabled = increasedSpacing;
+      if (increasedSpacing) {
+        readingToggle.setAttribute("aria-describedby", "reading-spacing-note");
+        if (!page.querySelector("#reading-spacing-note")) {
+          const note = document.createElement("span");
+          note.id = "reading-spacing-note";
+          note.className = "sr-only";
+          note.textContent = "텍스트 간격 설정이 감지되어 읽기 편한 보기를 사용합니다.";
+          readingToggle.after(note);
+        }
+      } else {
+        readingToggle.setAttribute("aria-describedby", "reading-help");
+      }
+    };
+    checkSpacing();
+    if ("ResizeObserver" in window) new ResizeObserver(checkSpacing).observe(probe);
+    new MutationObserver(checkSpacing).observe(document.head, {
+      childList: true, subtree: true, characterData: true
     });
   }
   // Native reference boards scale proportionally. Mobile has a separate readable flow.
@@ -52,6 +109,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (!el || !el.src) return;
     priorFocus = document.activeElement;
     dialogImage.src = el.currentSrc || el.src;
+    dialogImage.hidden = false;
     dialogImage.alt = el.alt || "프로젝트 상세 이미지";
     caption.textContent =
       el.alt ||
@@ -91,7 +149,8 @@ document.addEventListener("DOMContentLoaded", () => {
     if (e.target === dialog) dialog.close();
   });
   dialog.addEventListener("close", () => {
-    dialogImage.removeAttribute("src");
+    dialogImage.hidden = true;
+    dialogImage.src = dialogImage.dataset.zoomPlaceholder;
     priorFocus?.focus();
   });
 });

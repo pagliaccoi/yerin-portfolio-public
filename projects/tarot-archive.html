@@ -21,7 +21,7 @@
         ><span>Tarot Archive</span>
       </div>
     </nav>
-    <main id="content" class="project-page tarot">
+    <main id="content" class="project-page tarot" tabindex="-1">
       <section class="case-cover">
         <div class="container">
           <div class="cover-banner tarot">
@@ -114,6 +114,10 @@
           </div>
         </div>
       </section>
+      <div class="reading-controls" role="group" aria-label="상세 자료 보기 방식">
+        <button type="button" class="reading-toggle" aria-pressed="false" aria-describedby="reading-help">읽기 편한 보기</button>
+        <span id="reading-help">본문 중심 보기로 전환해 제목, 설명과 원본 자료를 읽을 수 있습니다.</span>
+      </div>
       <section
         class="case-board"
         aria-label="반복 구조와 분산된 데이터를 통합하는 방향을 선택"
@@ -146,12 +150,12 @@
                 data-node-id="85:19318"
                 data-name="Divider"
               ></div>
-              <p
+              <h2
                 class="[word-break:break-word] absolute figma-font-pretendard-bold leading-[1.25] left-[144px] not-italic text-[#f8f1e9] text-[50px] top-[164px] w-[1632px]"
                 data-node-id="85:19319"
               >
                 반복 구조와 분산된 데이터를 통합하는 방향을 선택
-              </p>
+              </h2>
               <p
                 class="[word-break:break-word] absolute figma-font-pretendard-regular leading-[1.5] left-[144px] not-italic text-[#b8b2c0] text-[23px] top-[239px] w-[1632px]"
                 data-node-id="85:19320"
@@ -322,9 +326,9 @@
           <div class="reader-inner">
             <p class="reader-meta">CASE 04 / TAROT ARCHIVE</p>
             <p class="reader-meta">02</p>
-            <h3 class="reader-label">
+            <h2 class="reader-label">
               반복 구조와 분산된 데이터를 통합하는 방향을 선택
-            </h3>
+            </h2>
             <p class="reader-copy">
               v24 소스 분석과 v25 전환 결정 · 문서화된 문제와 설계 변경을 연결
             </p>
@@ -401,12 +405,12 @@
                 data-node-id="85:19353"
                 data-name="Header rule"
               ></div>
-              <p
+              <h2
                 class="[word-break:break-word] absolute figma-font-pretendard-bold leading-[1.25] left-[144px] not-italic text-[#f8f1e9] text-[50px] top-[164px] w-[1632px]"
                 data-node-id="85:19354"
               >
                 서비스 흐름과 예외 상태를 요구사항으로 정의
-              </p>
+              </h2>
               <p
                 class="[word-break:break-word] absolute figma-font-pretendard-regular leading-[1.5] left-[144px] not-italic text-[#b8b2c0] text-[23px] top-[239px] w-[1632px]"
                 data-node-id="85:19355"
@@ -693,9 +697,9 @@
               CASE 04 / TAROT ARCHIVE · PLANNING &amp; SPECIFICATION
             </p>
             <p class="reader-meta">03</p>
-            <h3 class="reader-label">
+            <h2 class="reader-label">
               서비스 흐름과 예외 상태를 요구사항으로 정의
-            </h3>
+            </h2>
             <p class="reader-copy">
               기존 덱별 개성을 유지하면서 검색·탐색·카드 입력·저장·해설 복귀의
               공통 흐름을 통합.
@@ -793,12 +797,12 @@
                 data-node-id="85:19408"
                 data-name="Header rule"
               ></div>
-              <p
+              <h2
                 class="[word-break:break-word] absolute figma-font-pretendard-bold leading-[1.25] left-[144px] not-italic text-[#f8f1e9] text-[50px] top-[164px] w-[1632px]"
                 data-node-id="85:19409"
               >
                 공통 디자인 토큰과 상태별 표시 기준
-              </p>
+              </h2>
               <p
                 class="[word-break:break-word] absolute figma-font-pretendard-regular leading-[1.5] left-[144px] not-italic text-[#b8b2c0] text-[23px] top-[239px] w-[1632px]"
                 data-node-id="85:19410"
@@ -1169,7 +1173,7 @@
           <div class="reader-inner">
             <p class="reader-meta">CASE 04 / TAROT ARCHIVE · DESIGN SYSTEM</p>
             <p class="reader-meta">04</p>
-            <h3 class="reader-label">공통 디자인 토큰과 상태별 표시 기준</h3>
+            <h2 class="reader-label">공통 디자인 토큰과 상태별 표시 기준</h2>
             <p class="reader-copy">
               42판 디자인 시스템 문서와 src/styles/arrays.css,
               card-colors.json의 실제 값.
@@ -1288,12 +1292,12 @@
                 data-node-id="85:19478"
                 data-name="Header rule"
               ></div>
-              <p
+              <h2
                 class="[word-break:break-word] absolute figma-font-pretendard-bold leading-[1.25] left-[144px] not-italic text-[#f8f1e9] text-[50px] top-[164px] w-[1632px]"
                 data-node-id="85:19479"
               >
                 목록과 상세가 같은 컴포넌트를 참조하는 구조
-              </p>
+              </h2>
               <p
                 class="[word-break:break-word] absolute figma-font-pretendard-regular leading-[1.5] left-[144px] not-italic text-[#b8b2c0] text-[23px] top-[239px] w-[1632px]"
                 data-node-id="85:19480"
@@ -1537,9 +1541,9 @@
               CASE 04 / TAROT ARCHIVE · COMPONENT MANAGEMENT
             </p>
             <p class="reader-meta">05</p>
-            <h3 class="reader-label">
+            <h2 class="reader-label">
               목록과 상세가 같은 컴포넌트를 참조하는 구조
-            </h3>
+            </h2>
             <p class="reader-copy">
               저장소 실제 import와 파일을 확인해 공통 레이어와 화면별 책임을
               구분.
@@ -1632,12 +1636,12 @@
                 data-node-id="85:19526"
                 data-name="Header rule"
               ></div>
-              <p
+              <h2
                 class="[word-break:break-word] absolute figma-font-pretendard-bold leading-[1.25] left-[144px] not-italic text-[#f8f1e9] text-[50px] top-[164px] w-[1632px]"
                 data-node-id="85:19527"
               >
                 정적 파일에서 데이터·컴포넌트 기반 구조로
-              </p>
+              </h2>
               <p
                 class="[word-break:break-word] absolute figma-font-pretendard-regular leading-[1.5] left-[144px] not-italic text-[#b8b2c0] text-[23px] top-[239px] w-[1632px]"
                 data-node-id="85:19528"
@@ -1866,9 +1870,9 @@
           <div class="reader-inner">
             <p class="reader-meta">CASE 04 / TAROT ARCHIVE · DEVELOPMENT</p>
             <p class="reader-meta">06</p>
-            <h3 class="reader-label">
+            <h2 class="reader-label">
               정적 파일에서 데이터·컴포넌트 기반 구조로
-            </h3>
+            </h2>
             <p class="reader-copy">
               v24 → v25 전환 결정과 소스 코드 구조 / React · TypeScript · Vite ·
               HTML/CSS/JavaScript.
@@ -1966,12 +1970,12 @@
                 data-node-id="85:19571"
                 data-name="Header rule"
               ></div>
-              <p
+              <h2
                 class="[word-break:break-word] absolute figma-font-pretendard-bold leading-[1.25] left-[144px] not-italic text-[#f8f1e9] text-[50px] top-[164px] w-[1632px]"
                 data-node-id="85:19572"
               >
                 안정 버전과 게시 소스를 분리한 변경 관리
-              </p>
+              </h2>
               <p
                 class="[word-break:break-word] absolute figma-font-pretendard-regular leading-[1.5] left-[144px] not-italic text-[#b8b2c0] text-[23px] top-[239px] w-[1632px]"
                 data-node-id="85:19573"
@@ -2245,16 +2249,16 @@
                   ></div>
                 </div>
               </div>
-              <span
+              <div
                 class="[word-break:break-word] absolute block figma-font-pretendard-semibold leading-[0] left-[144px] not-italic text-[#e8cca1] text-[21px] top-[929px] w-[255px]"
                 data-node-id="85:19619"
-                ><p class=" leading-[1.35]">v32 커밋 </p></span><span
+                ><p class=" leading-[1.35]">v32 커밋 </p></div><div
                 class="[word-break:break-word] absolute block figma-font-pretendard-semibold leading-[0] left-[calc(16.67%+100px)] not-italic text-[#e8cca1] text-[21px] top-[929px] w-[255px]"
                 data-node-id="85:19620"
-                ><p class=" leading-[1.35]">v33 커밋 </p></span><span
+                ><p class=" leading-[1.35]">v33 커밋 </p></div><div
                 class="[word-break:break-word] absolute block figma-font-pretendard-semibold leading-[0] left-[calc(33.33%+56px)] not-italic text-[#e8cca1] text-[21px] top-[929px] w-[255px]"
                 data-node-id="85:19621"
-                ><p class=" leading-[1.35]">v42 커밋 </p></span>
+                ><p class=" leading-[1.35]">v42 커밋 </p></div>
             </div>
           </div>
         </div>
@@ -2262,9 +2266,9 @@
           <div class="reader-inner">
             <p class="reader-meta">CASE 04 / TAROT ARCHIVE · GIT / GITHUB</p>
             <p class="reader-meta">07</p>
-            <h3 class="reader-label">
+            <h2 class="reader-label">
               안정 버전과 게시 소스를 분리한 변경 관리
-            </h3>
+            </h2>
             <p class="reader-copy">
               비공개 저장소 / main · stable/v24 / 게시 성공 후 단방향 동기화.
             </p>
@@ -2371,12 +2375,12 @@
                 data-node-id="85:19628"
                 data-name="Header rule"
               ></div>
-              <p
+              <h2
                 class="[word-break:break-word] absolute figma-font-pretendard-bold leading-[1.25] left-[144px] not-italic text-[#f8f1e9] text-[50px] top-[164px] w-[1632px]"
                 data-node-id="85:19629"
               >
                 공통화와 데이터 분리로 배포 용량을 줄이다
-              </p>
+              </h2>
               <p
                 class="[word-break:break-word] absolute figma-font-pretendard-regular leading-[1.5] left-[144px] not-italic text-[#b8b2c0] text-[23px] top-[239px] w-[1632px]"
                 data-node-id="85:19630"
@@ -2635,9 +2639,9 @@
           <div class="reader-inner">
             <p class="reader-meta">CASE 04 / TAROT ARCHIVE · OPTIMIZATION</p>
             <p class="reader-meta">08</p>
-            <h3 class="reader-label">
+            <h2 class="reader-label">
               공통화와 데이터 분리로 배포 용량을 줄이다
-            </h3>
+            </h2>
             <p class="reader-copy">
               25판 → 26판 당시 AI 보조 측정 기록. 웹 페이지 로드 시간이나
               전환율로 확대 해석하지 않음.
@@ -2727,12 +2731,12 @@
                 data-node-id="85:19679"
                 data-name="Header rule"
               ></div>
-              <p
+              <h2
                 class="[word-break:break-word] absolute figma-font-pretendard-bold leading-[1.25] left-[144px] not-italic text-[#f8f1e9] text-[50px] top-[164px] w-[1632px]"
                 data-node-id="85:19680"
               >
                 기능·데이터·버전 검증을 구분해 관리
-              </p>
+              </h2>
               <p
                 class="[word-break:break-word] absolute figma-font-pretendard-regular leading-[1.5] left-[144px] not-italic text-[#b8b2c0] text-[23px] top-[239px] w-[1632px]"
                 data-node-id="85:19681"
@@ -2992,7 +2996,7 @@
               CASE 04 / TAROT ARCHIVE · FINAL DESIGN &amp; VALIDATION
             </p>
             <p class="reader-meta">09</p>
-            <h3 class="reader-label">기능·데이터·버전 검증을 구분해 관리</h3>
+            <h2 class="reader-label">기능·데이터·버전 검증을 구분해 관리</h2>
             <p class="reader-copy">
               측정된 과거 테스트 기록과 직접 확인한 소스·커밋을 분리해 기록.
             </p>
@@ -3061,7 +3065,7 @@
     </nav>
     <dialog id="image-dialog" aria-label="프로젝트 이미지 확대">
       <button class="dialog-close" aria-label="닫기">×</button
-      ><img alt="" src="" />
+      ><img alt="" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221%22%20height%3D%221%22%2F%3E" hidden="hidden" data-zoom-placeholder="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221%22%20height%3D%221%22%2F%3E" />
       <p class="dialog-caption"></p>
     </dialog>
   </body>
