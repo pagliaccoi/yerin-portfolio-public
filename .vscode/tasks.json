@@ -1,0 +1,16 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Portfolio: local server (5500)",
+      "type": "shell",
+      "command": "python3",
+      "args": ["-m", "http.server", "5500"],
+      "windows": { "command": "py", "args": ["-m", "http.server", "5500"] },
+      "options": { "cwd": "${workspaceFolder}" },
+      "isBackground": true,
+      "problemMatcher": [],
+      "group": "build"
+    }
+  ]
+}
