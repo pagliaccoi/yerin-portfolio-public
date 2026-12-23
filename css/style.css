@@ -1970,3 +1970,249 @@ html:not(.js-ready) .project-page .mobile-board,
 #image-dialog img[hidden] {
   display: none;
 }
+
+/* Imported source artwork uses a fixed artboard. Keep its image frames
+   accurate: the global responsive img rule must not override Figma's size-full. */
+.case-canvas img[class~="size-full"] {
+  width: 100%;
+  height: 100%;
+}
+.project-page.razer [data-node-id="58:16377"],
+.project-page.razer [data-node-id="58:16378"],
+.project-page.razer [data-node-id="58:16441"],
+.project-page.razer [data-node-id="58:16442"] {
+  background-color: #000;
+}
+
+/* One reading layout across all projects. Cards use the Tarot Archive
+   rhythm: modest, uniform insets; no hidden sections or horizontal cutoffs. */
+.project-page {
+  --reader-section-pad: 24px;
+  --reader-card-pad: 16px;
+  --reader-gap: 12px;
+  --reader-small-gap: 6px;
+}
+.project-page .mobile-board {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1080px;
+  margin-inline: auto;
+  padding: var(--reader-section-pad) clamp(16px, 3vw, 32px);
+}
+.project-page .case-board + .case-board .mobile-board {
+  border-top: 1px solid var(--reader-line);
+}
+.project-page .reader-inner,
+.project-page .reader-heading {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  gap: var(--reader-gap);
+  min-width: 0;
+}
+.project-page .reader-inner > * {
+  min-width: 0;
+}
+.project-page .reader-inner h2,
+.project-page .reader-heading h2 {
+  font-size: clamp(22px, 2.5vw, 28px);
+  line-height: 1.4;
+  margin: 0;
+}
+.project-page .reader-inner h3 {
+  font-size: clamp(18px, 2vw, 22px);
+  line-height: 1.4;
+}
+.project-page .reader-card {
+  box-sizing: border-box;
+  min-width: 0;
+  padding: var(--reader-card-pad);
+  gap: var(--reader-small-gap);
+  border-radius: 8px;
+}
+.project-page .reader-inner .reader-meta,
+.project-page .reader-heading .reader-meta {
+  font-size: 13px;
+  line-height: 1.5;
+}
+.project-page .reader-copy,
+.project-page .reader-label {
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+.project-page .reader-figure {
+  min-width: 0;
+  max-width: 100%;
+  gap: var(--reader-small-gap);
+  margin: 0;
+}
+.project-page .reader-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-width: 0;
+  max-width: 100%;
+  object-fit: contain;
+}
+.project-page .reader-reference-figure {
+  margin-top: 4px;
+}
+.project-page .reader-reference-figure .zoom-media {
+  border: 1px solid var(--reader-line);
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--reader-bg);
+}
+.project-page .reader-transcript-card {
+  gap: var(--reader-gap);
+}
+.reader-transcript-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  column-gap: 24px;
+  row-gap: 12px;
+}
+.reader-text-group {
+  display: grid;
+  align-content: start;
+  gap: 4px;
+  min-width: 0;
+}
+.reader-text-group .reader-copy {
+  font-size: 15px;
+  line-height: 1.6;
+}
+.project-page .reader-table-scroll {
+  width: 100%;
+  max-width: 100%;
+  overflow: visible;
+  border-radius: 8px;
+}
+.project-page .reader-table-scroll table {
+  width: 100%;
+  min-width: 0;
+  table-layout: fixed;
+  font-size: 15px;
+}
+.project-page .reader-table-scroll caption {
+  padding: 12px var(--reader-card-pad);
+}
+.project-page .reader-table-scroll th,
+.project-page .reader-table-scroll td {
+  padding: 10px 12px;
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+.reader-cell-label {
+  display: none;
+}
+@media (max-width: 640px) {
+  .project-page .reader-transcript-grid {
+    grid-template-columns: 1fr;
+    row-gap: 10px;
+  }
+  .project-page .reader-table-scroll {
+    border: 0;
+  }
+  .project-page .reader-table-scroll table,
+  .project-page .reader-table-scroll tbody,
+  .project-page .reader-table-scroll tr,
+  .project-page .reader-table-scroll th,
+  .project-page .reader-table-scroll td,
+  .project-page .reader-table-scroll caption {
+    display: block;
+  }
+  .project-page .reader-table-scroll thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .project-page .reader-table-scroll caption {
+    text-align: left;
+    margin: 0 0 var(--reader-gap);
+    padding: 0;
+  }
+  .project-page .reader-table-scroll tbody {
+    display: grid;
+    gap: var(--reader-gap);
+  }
+  .project-page .reader-table-scroll tr {
+    min-width: 0;
+    background: var(--reader-panel);
+    border-radius: 8px;
+    padding: var(--reader-card-pad);
+  }
+  .project-page .reader-table-scroll td,
+  .project-page .reader-table-scroll th {
+    min-width: 0;
+    border: 0;
+    padding: 0;
+    margin: 0 0 8px;
+  }
+  .project-page .reader-table-scroll td:last-child {
+    margin-bottom: 0;
+  }
+  .project-page .reader-table-scroll th {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--reader-accent);
+  }
+  .reader-cell-label {
+    display: block;
+    color: var(--reader-muted);
+    font-size: 13px;
+    line-height: 1.5;
+    margin-bottom: 2px;
+  }
+}
+
+/* Narrow tables use the same semantic label/value cards as the other
+   reading modules. Wider screens retain the native column/table structure. */
+.reader-table-list {
+  display: none;
+}
+@media (max-width: 640px) {
+  .project-page .reader-table-scroll table {
+    display: none;
+  }
+  .reader-table-list {
+    display: grid;
+    gap: var(--reader-gap);
+  }
+  .reader-row-fields {
+    margin: 0;
+    display: grid;
+    gap: 4px;
+  }
+  .reader-row-fields dt {
+    font-size: 13px;
+    color: var(--reader-muted);
+    line-height: 1.5;
+  }
+  .reader-row-fields dd {
+    margin: 0 0 4px;
+    color: var(--reader-ink);
+    font-size: 15px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+  }
+  .reader-row-fields dd:last-child {
+    margin-bottom: 0;
+  }
+}
+
+/* Match the Tarot Archive color-token presentation without hiding hex values. */
+.reader-token-swatch {
+  display: block;
+  width: 100%;
+  height: 36px;
+  border: 1px solid var(--reader-line);
+  border-radius: 6px;
+}
+.reader-token-group {
+  gap: var(--reader-small-gap);
+}
