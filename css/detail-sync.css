@@ -45,3 +45,9 @@
 
 /* Preserve the contrast adjustment from the existing accessibility pass. */
 .project-page.coupang .synced-board [data-case-heading] > p:first-child { color:#7da0ff !important; }
+
+/* Restore original evidence and verification caveats without fixed-height text cutoffs. */
+.source-restored-notes{font-family:Pretendard,sans-serif;font-weight:400;white-space:normal;overflow:visible;}
+.source-restored-label{font-size:16px;line-height:24px;font-weight:600;}
+.source-restored-copy{margin-top:12px;font-size:20px;line-height:30px;white-space:normal;overflow-wrap:break-word;}
+.source-restored-copy p{margin:0;line-height:30px;}
