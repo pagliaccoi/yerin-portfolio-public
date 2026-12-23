@@ -11,17 +11,38 @@
     <title>Service Planning / B-Track | YERIN PARK</title>
     <link rel="stylesheet" href="../css/figma-evidence.css" />
     <link rel="stylesheet" href="../css/style.css" />
-    <link rel="stylesheet" href="../css/detail-sync.css?v=20261223-heading" />
+    <link rel="stylesheet" href="../css/detail-sync.css?v=20261223-final" />
     <script defer src="../js/script.js"></script>
   </head>
   <body class="detail-page btrack-page">
     <a class="skip-link" href="#content">본문으로 건너뛰기</a>
-    <nav class="detail-nav" aria-label="프로젝트 이동">
-      <div class="container">
-        <a href="../index.html#work">← 포트폴리오로 돌아가기</a
-        ><span>Service Planning / B-Track</span>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="wordmark" href="../index.html#home" aria-label="YERIN PARK · 박예린 포트폴리오 홈"
+          >YERIN PARK</a
+        >
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-controls="primary-nav"
+          aria-expanded="false"
+        >
+          Menu <span aria-hidden="true">≡</span>
+        </button>
+        <nav id="primary-nav" class="primary-nav" aria-label="주 메뉴">
+          <a href="../index.html#home">Home</a><a href="../index.html#work">Work</a
+          ><a href="../index.html#about">About</a>
+          <a href="../resume.html" class="resume-link"
+            >Resume
+            <img
+              src="../assets/1de9a72e55894678.svg"
+              alt=""
+              width="16"
+              height="16"
+          /></a>
+        </nav>
       </div>
-    </nav>
+    </header>
     <main id="content" class="project-page btrack" tabindex="-1">
       <h1 class="sr-only">Service Planning / B-Track · 서비스 기획</h1>
       <div class="reading-controls" role="group" aria-label="상세 자료 보기 방식">
@@ -375,10 +396,13 @@
     <nav class="detail-nav detail-bottom" aria-label="프로젝트 이전 다음">
       <div class="container">
         <a href="../index.html#work">← 팀 프로젝트</a
-        ><a href="../index.html">포트폴리오로 돌아가기</a
+
         ><a href="#content">프로젝트 처음으로 ↑</a>
       </div>
     </nav>
+    <footer class="site-footer">
+      <div class="container footer-inner"><a class="wordmark" href="../index.html#home" aria-label="YERIN PARK · 박예린 포트폴리오 홈">YERIN PARK</a><p>언제나 나아가기 위해 노력합니다.</p></div>
+    </footer>
     <dialog id="image-dialog" aria-label="프로젝트 이미지 확대">
       <button class="dialog-close" aria-label="닫기">×</button
       ><img alt="" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221%22%20height%3D%221%22%2F%3E" hidden="hidden" data-zoom-placeholder="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221%22%20height%3D%221%22%2F%3E" />
