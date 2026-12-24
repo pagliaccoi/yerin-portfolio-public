@@ -17,6 +17,7 @@ document.addEventListener("DOMContentLoaded", () => {
     nav
       .querySelectorAll("a")
       .forEach((a) => a.addEventListener("click", closeMenu));
+    document.querySelector(".site-header .wordmark")?.addEventListener("click", closeMenu);
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape" && toggle.getAttribute("aria-expanded") === "true") {
         closeMenu();
