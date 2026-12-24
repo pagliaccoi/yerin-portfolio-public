@@ -1,0 +1,7 @@
+# Keep generated web artifacts and TypeScript sources deterministic.
+*.tsx text eol=lf
+*.ts text eol=lf
+*.mjs text eol=lf
+*.json text eol=lf
+*.html text eol=lf
+js/portfolio.js text eol=lf

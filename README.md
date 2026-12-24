@@ -19,7 +19,7 @@
 
 ## 기술 스택 및 디자인
 
-- HTML5, CSS3, JavaScript로 구성된 정적 웹사이트입니다. 별도의 프레임워크 설치나 빌드가 필요하지 않습니다.
+- React + TypeScript로 구성된 멀티페이지 정적 웹사이트입니다. React 기반 페이지·섹션·공통 컴포넌트를 빌드하여 HTML을 미리 렌더링하고, 브라우저에서 인터랙션을 활성화합니다.
 - 메인 컬러는 Charcoal Green (#58705E)이며 Pretendard를 기본 글꼴로 사용합니다. 브랜드 및 프로젝트 고유 표현은 해당 화면에 적용합니다.
 - 1920px 데스크톱 기준 12열 그리드, 좌우 144px 여백, 24px 거터를 사용하며 태블릿·모바일에서 유연하게 재배치됩니다.
 - Figma의 디자인 시스템을 기준으로 공통 헤더, 푸터, 버튼, 프로젝트 카드, 링크, 기여도 및 기술 아이콘을 구성합니다.
@@ -27,39 +27,49 @@
 
 ## 실행 방법
 
-저장소를 내려받아 VS Code에서 폴더 또는 `YERIN-Portfolio.code-workspace`를 엽니다. `index.html`을 Live Server로 열거나 Python이 설치된 환경에서 다음 명령어를 실행합니다.
+Node.js와 npm이 설치된 환경에서 저장소를 내려받아 VS Code로 엽니다.
 
-```powershell
-python -m http.server 5500
+```bash
+npm ci
+npm run dev
 ```
 
-브라우저에서 `http://localhost:5500/`에 접속합니다. GitHub Pages는 `main` 브랜치의 정적 파일을 배포합니다.
+브라우저에서 http://localhost:5500/ 에 접속합니다. 개발 서버는 TSX 및 CSS 수정 시 페이지를 다시 생성합니다.
+
+```bash
+npm run typecheck
+npm run build
+```
+
+기존 주소를 유지하기 위해 빌드된 HTML과 브라우저 번들을 GitHub Pages의 main 브랜치에 함께 관리합니다. 생성된 HTML 대신 src의 TSX 파일을 수정합니다. 빌드된 페이지는 JavaScript 없이도 주요 내용을 읽을 수 있습니다.
 
 ## 파일 구조
 
 ```text
 yerin-portfolio-public/
-├── index.html
+├── src/
+│   ├── App.tsx                 # 전체 페이지 공통 셸
+│   ├── client.tsx              # React 브라우저 진입점
+│   ├── render.tsx              # 정적 HTML 렌더링
+│   ├── page-data.ts            # 페이지 주소와 Figma 마스터 매핑
+│   ├── components/
+│   │   ├── Layout.tsx          # 헤더·푸터·네비게이션
+│   │   ├── Content.tsx         # 제목·프로젝트·스킬·수상·기여도
+│   │   └── Project.tsx         # 상세 섹션·자료 확대·읽기 모드
+│   └── pages/                 # 8개 페이지 및 섹션 컴포넌트
+├── css/                       # 디자인 토큰·공통 스타일·프로젝트 스타일
+├── assets/                    # 이미지, 아이콘, 서체
+├── scripts/                   # 빌드·개발 서버
+├── index.html                 # 빌드 결과
 ├── resume.html
 ├── design-system.html
-├── projects/
-│   ├── razer.html
-│   ├── coupang-play.html
-│   ├── balenciaga.html
-│   ├── tarot-archive.html
-│   └── service-planning.html
-├── css/
-│   ├── style.css
-│   ├── detail-sync.css
-│   ├── design-system.css
-│   └── figma-evidence.css
-├── js/script.js
-├── assets/
-├── .vscode/
-└── YERIN-Portfolio.code-workspace
+├── projects/                  # 빌드된 상세 페이지
+├── js/portfolio.js            # 빌드된 React 번들
+├── package.json
+└── tsconfig.json
 ```
 
-공통 스타일과 반응형 규칙은 `css/style.css`와 `css/detail-sync.css`에서 관리하고, 디자인 시스템 페이지는 `css/design-system.css`를 사용합니다. 프로젝트 상세의 원본 레이아웃은 `css/figma-evidence.css` 및 각 HTML에 구성되어 있습니다.
+공통 디자인 규칙은 CSS와 React 컴포넌트로 관리합니다. Figma 페이지 마스터와 웹 경로의 대응은 src/page-data.ts에 기록되어 있습니다. 프로젝트 상세의 원본 자료 노드 ID를 유지하여 Figma에서 해당 요소를 확인할 수 있습니다.
 
 ## 자료 사용 안내
 

@@ -1,0 +1,34 @@
+{
+  "name": "yerin-portfolio-public",
+  "version": "1.0.0",
+  "description": "사용자의 경험을 요구사항, 서비스 정책, 화면 구조로 구체화하고 디자인과 구현을 연결하는 UX/UI Web & App Planner 박예린의 웹 포트폴리오입니다.",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs",
+    "format": "prettier --write \"src/**/*.{ts,tsx}\" \"scripts/*.mjs\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pagliaccoi/yerin-portfolio-public.git"
+  },
+  "keywords": [],
+  "author": "",
+  "bugs": {
+    "url": "https://github.com/pagliaccoi/yerin-portfolio-public/issues"
+  },
+  "homepage": "https://github.com/pagliaccoi/yerin-portfolio-public#readme",
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.28",
+    "@types/react-dom": "18.3.7",
+    "esbuild": "0.27.2",
+    "prettier": "3.6.2",
+    "typescript": "5.9.3"
+  },
+  "private": true
+}

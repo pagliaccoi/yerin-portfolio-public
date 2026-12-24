@@ -2,15 +2,45 @@
   "version": "2.0.0",
   "tasks": [
     {
-      "label": "Portfolio: local server (5500)",
+      "label": "Portfolio: React development (5500)",
       "type": "shell",
-      "command": "python3",
-      "args": ["-m", "http.server", "5500"],
-      "windows": { "command": "py", "args": ["-m", "http.server", "5500"] },
-      "options": { "cwd": "${workspaceFolder}" },
+      "command": "node",
+      "args": [
+        "scripts/dev.mjs"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
       "isBackground": true,
       "problemMatcher": [],
       "group": "build"
+    },
+    {
+      "label": "Portfolio: TypeScript build",
+      "type": "shell",
+      "command": "node",
+      "args": [
+        "node_modules/typescript/bin/tsc",
+        "--noEmit"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [
+        "$tsc"
+      ]
+    },
+    {
+      "label": "Portfolio: Generate published HTML",
+      "type": "shell",
+      "command": "node",
+      "args": [
+        "scripts/build.mjs"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
     }
   ]
 }
