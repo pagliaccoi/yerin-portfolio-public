@@ -2421,25 +2421,21 @@ html:not(.js-ready) .project-page.team-original-only .case-canvas { transform: n
   text-decoration: underline;
   text-underline-offset: 4px;
 }
+.site-header .resume-link,
 .site-header .palette-link {
   min-width: 44px;
   justify-content: center;
 }
+.site-header .nav-resume-icon,
 .site-header .nav-palette {
   display: block;
   width: max(20px, calc(24 * var(--u)));
   height: auto;
   flex: none;
 }
-.site-header .nav-resume-icon {
-  display: block;
-  width: max(14px, calc(16 * var(--u)));
-  height: auto;
-  flex: none;
-}
 @media (max-width: 760px) {
-  .site-header .palette-link { justify-content: flex-start; }
-  .site-header .nav-palette { width: 24px; }
+  .site-header .resume-link, .site-header .palette-link { justify-content: flex-start; }
+  .site-header .nav-resume-icon, .site-header .nav-palette { width: 24px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .site-header a, .site-header .nav-label::after { transition: none; }
