@@ -1,92 +1,66 @@
-# 박예린 포트폴리오 | Charcoal Green
+# 박예린 UX/UI 포트폴리오 | Charcoal Green
 
-최신 Figma NEW!!! 직무 기획형 시안을 기준으로 구현한 정적 웹 포트폴리오입니다. HTML, CSS, JavaScript와 로컬 이미지·폰트만 사용합니다. 프레임워크 설치나 빌드 과정은 필요하지 않습니다.
+사용자의 경험을 요구사항, 서비스 정책, 화면 구조로 구체화하고 디자인과 구현을 연결하는 UX/UI Web & App Planner 박예린의 웹 포트폴리오입니다.
 
-## 변경 기록
+**홈페이지:** [YERIN PARK Portfolio](https://pagliaccoi.github.io/yerin-portfolio-public/)
 
-- v2 (2026-12-23): 수정된 Figma NEW!!! 페이지와 대조하여 Tarot Archive 상세 8개 장표 하단의 삭제된 참고·출처 문구와 링크 23개를 데스크톱/모바일 양쪽에 반영했습니다. 그 외 메인 화면, 팀 프로젝트, Resume의 콘텐츠·디자인과 이동 동작은 기존대로 유지합니다.
-- v1: 최신 Charcoal Green 디자인을 7페이지 정적 웹사이트로 구현.
+## 페이지 구성
 
-## 최신 Figma 동기화 및 누락 점검 (2026-12-23)
+| 페이지 | 내용 |
+| --- | --- |
+| Home | 소개, 팀 프로젝트, About, Skill, 개인 프로젝트와 Contact |
+| Razer | 제품 탐색·체험·구매 흐름, 서비스 정책 및 디자인 시스템 |
+| Coupang Play | 작품 상세·회차 리뷰, 고객지원·약관·정책 |
+| BALENCIAGA | 브랜드 탐색, 고객서비스 및 Footer 시안 |
+| Tarot Archive | 개인 웹앱의 서비스 기획, 디자인 시스템, 데이터·개발·버전 관리 |
+| Service Planning | 운영/CX, SaaS 및 QA 관점의 후속 기획 |
+| Resume | 교육, 수상, 자격증 및 기획 역량 |
+| Design System | 컬러, 타이포그래피, 레이아웃·간격, 컴포넌트, 접근성 및 디자인·개발 연결 기준 |
 
-- 프로젝트 4개, 상세 섹션 33개 업데이트 (출처 링크와 추가 설명 제거, 공통 여백·그리드·타이포그래피 적용). 공통 규격: 1920px / 좌우 144px / 거터 24px / 섹션 96px / 주요 간격 48px / 제목 48px / 본문 20px.
-- 전체 기여도는 팀 인원 균등 배분 참고치(Razer 25%, Coupang Play 17%, BALENCIAGA 25%)이며 실제 작업량을 측정한 결과가 아닙니다. 세부 비율은 개인 업무군 기준입니다.
-- 1920·1440·390px의 INDEX 및 상세 4페이지에서 이미지 누락, JS 실행 오류, 수평 넘침과 상세 텍스트/이미지의 섹션 경계 잘림을 검사했습니다. 실제 사용자 테스트와 별개입니다.
+## 기술 스택 및 디자인
 
-## Windows / VS Code에서 실행
+- HTML5, CSS3, JavaScript로 구성된 정적 웹사이트입니다. 별도의 프레임워크 설치나 빌드가 필요하지 않습니다.
+- 메인 컬러는 Charcoal Green (#58705E)이며 Pretendard를 기본 글꼴로 사용합니다. 브랜드 및 프로젝트 고유 표현은 해당 화면에 적용합니다.
+- 1920px 데스크톱 기준 12열 그리드, 좌우 144px 여백, 24px 거터를 사용하며 태블릿·모바일에서 유연하게 재배치됩니다.
+- Figma의 디자인 시스템을 기준으로 공통 헤더, 푸터, 버튼, 프로젝트 카드, 링크, 기여도 및 기술 아이콘을 구성합니다.
+- 공통 메뉴와 프로젝트 간 이동, 키보드 초점, 이미지 확대 및 반응형 레이아웃을 지원합니다. 기여도는 자기평가 및 개인 업무 구성비이며 실제 작업 시간을 측정한 수치가 아닙니다.
 
-1. ZIP을 **전체 압축 해제**합니다.
-2. VS Code에서 `File > Open Folder`로 `yerin-portfolio` 폴더를 열거나, `YERIN-Portfolio.code-workspace`를 엽니다.
-3. VS Code에서 추천 확장 **Live Server**를 설치하고, `index.html` 우클릭 → **Open with Live Server**를 선택합니다.
-4. 저장하면 브라우저의 미리보기를 갱신할 수 있습니다.
+## 실행 방법
 
-Live Server 없이도 파일 탐색기에서 `index.html`을 브라우저로 직접 열 수 있습니다. Python이 설치된 경우 VS Code 터미널에서 아래 명령을 실행하는 방법도 있습니다.
+저장소를 내려받아 VS Code에서 폴더 또는 `YERIN-Portfolio.code-workspace`를 엽니다. `index.html`을 Live Server로 열거나 Python이 설치된 환경에서 다음 명령어를 실행합니다.
 
 ```powershell
-py -m http.server 5500
+python -m http.server 5500
 ```
 
-이후 브라우저에서 `http://localhost:5500/`에 접속합니다. 종료는 터미널에서 Ctrl+C입니다.
+브라우저에서 `http://localhost:5500/`에 접속합니다. GitHub Pages는 `main` 브랜치의 정적 파일을 배포합니다.
 
 ## 파일 구조
 
 ```text
-yerin-portfolio/
-├── index.html                     # 메인 INDEX
-├── resume.html                    # Resume
+yerin-portfolio-public/
+├── index.html
+├── resume.html
+├── design-system.html
 ├── projects/
-│   ├── razer.html                 # 팀 프로젝트 3차
-│   ├── coupang-play.html          # 팀 프로젝트 2차
-│   ├── balenciaga.html            # 팀 프로젝트 1차
-│   ├── tarot-archive.html         # 개인 프로젝트
-│   └── service-planning.html      # 서비스 기획 / B-Track
+│   ├── razer.html
+│   ├── coupang-play.html
+│   ├── balenciaga.html
+│   ├── tarot-archive.html
+│   └── service-planning.html
 ├── css/
-│   ├── style.css                  # 공통 스타일, 디자인 토큰, 반응형
-│   └── figma-evidence.css         # 상세 근거 보드용 레이아웃 유틸리티
-├── js/
-│   └── script.js                  # 메뉴, 보드 크기 조정, 이미지 확대
-├── assets/                        # 로컬 이미지, SVG, 폰트 및 라이선스
-├── .vscode/                       # 추천 확장, 설정, 로컬 서버 실행 작업
+│   ├── style.css
+│   ├── detail-sync.css
+│   ├── design-system.css
+│   └── figma-evidence.css
+├── js/script.js
+├── assets/
+├── .vscode/
 └── YERIN-Portfolio.code-workspace
 ```
 
-## 디자인 시스템 및 수정 방법
+공통 스타일과 반응형 규칙은 `css/style.css`와 `css/detail-sync.css`에서 관리하고, 디자인 시스템 페이지는 `css/design-system.css`를 사용합니다. 프로젝트 상세의 원본 레이아웃은 `css/figma-evidence.css` 및 각 HTML에 구성되어 있습니다.
 
-- 포인트 컬러: Charcoal Green (#58705E), 흰색·회색·검은색을 함께 사용.
-- 데스크톱 기준: 1920px 시안, 좌우 144px 여백, 12열 기준 24px 간격. 모바일에는 별도 읽기 흐름 및 여백 적용.
-- 공통 컬러, 글꼴, 여백, 헤더와 푸터, 프로젝트 커버, 담당 업무, 기여도, 상세 레이아웃은 `css/style.css`와 `css/detail-sync.css`에서 관리합니다.
-- 콘텐츠는 각 HTML에서 수정합니다. 상세 근거 보드는 데스크톱의 원본 배치와 모바일 읽기용 배치를 함께 관리하므로, 내용 수정 시 두 표현을 함께 확인합니다.
-- 근거 보드의 이미지와 자료는 Figma의 실제 원본 자료를 사용하며, 보드 자체는 HTML 요소와 CSS로 구성했습니다.
-- 팀 프로젝트 하단 이전/다음 이동: Razer → Coupang Play → BALENCIAGA → Razer. 개인 프로젝트는 메인으로 복귀합니다.
-- 배포처 아이콘은 프로젝트별 기존 배포 링크에 연결합니다.
+## 자료 사용 안내
 
-## 웹 표준 · 접근성 개선 (2026-12-23)
-
-- HTML Nu Checker: 기존 오류 25건 → 0건.
-- axe-core(WCAG 2.2 AA 관련 규칙): 7페이지 × 1440px/390px 기존 위반 관측 41건 → 0건. 중복 관측 포함이며, 자동 도구 결과는 공식 접근성 인증 또는 AA 전체 적합 판정이 아닙니다.
-- 원본 장표와 읽기 편한 보기를 분리했습니다. 1200px 이하 또는 사용자 텍스트 간격 설정 감지 시 읽기용 HTML이 표시됩니다. 대체 텍스트, 명도 대비, 키보드 초점, 제목·레이블, 모달 동작을 보완했습니다.
-- 색 대비 수동 검토 대상 및 실제 스크린리더·보조기술 종합 검증은 후속 검사 항목입니다. 최신 CSS 구문에 대한 일부 검사기 호환성 진단은 남아 있습니다.
-
-## 구현 검수
-
-Chromium 브라우저에서 7페이지 × 3개 뷰포트(1920, 1440, 390px), 총 21개 조합을 실행했습니다.
-
-- 로컬 이미지 로딩 오류 0건, JavaScript 실행 오류 0건, 문서 전체 가로 넘침 0건.
-- v2에서 로컬 하이퍼링크 47건과 이미지 참조 경로 86종을 다시 검사했고 누락 없음.
-- v1에서 모바일 메뉴 열기·닫기, 메인에서 프로젝트 진입, 팀 프로젝트 순환 이동, 타로 상세 진입 확인. v2에서는 21개 화면 조합 재실행 및 삭제한 23개 요소의 미노출을 확인했습니다. 공통 이동 코드는 v1과 동일합니다.
-
-외부 배포처와 비공개 원본 링크의 접근 권한은 이 검수에 포함되지 않습니다. 실제 Windows VS Code 실행은 사용자의 설치 환경에서 확인할 수 있습니다.
-
-## 공개 전 확인할 사항
-
-- 디자인 원본(Figma, 비공개)의 문구와 수치를 보존했습니다. 기여도 그래프는 Figma에 기재된 참고값을 그대로 반영했으며 실제 작업 시간의 측정 결과가 아닙니다. 세부 구성비는 개인 업무군 개수 기준이며 각 프로젝트별 합계는 100%입니다.
-- Razer의 최종 PPT를 기획 근거로 사용합니다. 확인된 기능과 후속 검증 항목을 구분합니다.
-- 타로 아카이브는 서비스 기획·디자인 시스템·개발/버전 관리 등 객관적 프로젝트 내용을 중심으로 구성했습니다. 최적화 수치는 v26 당시 기록이며 현재판 재측정값이 아닙니다. 공개 전 근거 확인 및 접근 권한 검토가 필요합니다.
-- 이력서 원본 PDF, 연락처, 공개 범위와 프로젝트 자료 사용 권한은 최종 게시 전 확인해야 합니다.
-- 폰트 라이선스는 `assets/fonts/`에 포함되어 있습니다.
-- 이 저장소는 채용 포트폴리오 공개용 소스입니다. 원본 Figma 및 비공개 저장소·연구 자료의 직접 링크는 제외했습니다. 공개 사이트: https://pagliaccoi.github.io/yerin-portfolio-public/ (GitHub Pages, main 브랜치 자동 배포).
-
-
-## 공개 범위
-
-활용한 브랜드 및 팀 프로젝트 자료는 포트폴리오에서 작업 경험을 설명하기 위한 것입니다. 각 자료의 권리는 해당 권리자에게 있으며, 이 저장소의 공개가 제3자 자료의 재사용 또는 재배포 허가를 의미하지 않습니다.
+브랜드와 팀 프로젝트 자료는 프로젝트 경험을 설명하기 위한 것이며 각 자료의 권리는 해당 권리자에게 있습니다. 글꼴 라이선스는 `assets/fonts/`에 포함되어 있습니다.

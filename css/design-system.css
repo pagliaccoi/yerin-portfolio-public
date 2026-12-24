@@ -102,3 +102,16 @@
 .ds-section-heading { gap: var(--space-8); margin-bottom: var(--space-48); }
 .ds-type-sample { font-size: max(14px, calc(var(--sample-size) * var(--u) / 1px)); }
 @media(max-width:760px){.ds-type-sample{font-size:clamp(14px,calc(var(--sample-size)*.58),44px)}}
+/* Figma Design System page specimens and documented layout. */
+.ds-credential-rule { max-width: 1204px; }
+#accessibility .ds-section-heading { max-width: 950px; }
+.ds-access-grid ul { gap: 14px; line-height: 1.5; }
+.ds-contrast { min-height: 44px; }
+@media (min-width: 1201px) {
+  .ds-shell-example, .ds-action-demo { min-height: calc(200 * var(--u)); }
+  .ds-project-demo { min-height: calc(608 * var(--u)); gap: calc(14 * var(--u)); }
+  .ds-case-demo { height: auto; min-height: calc(608 * var(--u)); }
+}
+@media (max-width: 1200px) {
+  .ds-case-demo { height: auto; }
+}
