@@ -6,9 +6,9 @@
 <meta name="theme-color" content="#58705E">
 <meta name="description" content="박예린 포트폴리오의 Charcoal Green 디자인 시스템. 색상, 타이포그래피, 그리드, 컴포넌트 및 접근성 기준.">
 <title>Design System | YERIN PARK</title>
-<link rel="stylesheet" href="css/style.css?v=20261224-layout">
-<link rel="stylesheet" href="css/detail-sync.css?v=20261224-layout">
-<link rel="stylesheet" href="css/design-system.css?v=20261224-layout">
+<link rel="stylesheet" href="css/style.css?v=20261224-aligned">
+<link rel="stylesheet" href="css/detail-sync.css?v=20261224-aligned">
+<link rel="stylesheet" href="css/design-system.css?v=20261224-aligned">
 <script src="js/script.js" defer></script>
 </head>
 <body class="design-system-page">
@@ -89,6 +89,7 @@
 </div>
 <h3 class="ds-subtitle">About &amp; Skill layout</h3>
 <p class="ds-rule">About은 6열 + 6열 구성, 강점 카드와 Skill 카드는 각 3열(1920px 기준 390px), 거터 24px입니다. Skill에는 제목·설명·사용 도구·활용 기술을 구분해 기록합니다. 모바일에는 카드가 순서대로 재배치됩니다.</p>
+<p class="ds-rule">About 이력 카드: 수상 기준으로 Education · Awards · Certifications 내부 간격 8px, 구분선 상하 간격 각 22px, 카드 안쪽 여백 32px, 본문 20px / 31px (1920px 기준). Skill 카드는 390 × 420px을 기준으로 동일 행의 제목·도구·기술 기준선을 정렬합니다.</p>
 <h3 class="ds-subtitle">Component architecture</h3>
 <div class="ds-props">
 <div><b>Text</b><p>시리즈·제목·본문·기간·담당 역할을 인스턴스에서 편집</p></div><div><b>Variant</b><p>카드는 Featured / Compact, 기획 포인트는 Wide / Compact</p></div><div><b>Boolean</b><p>리드 문장·번호·보조 내용 및 도구 아이콘을 표시/숨김</p></div><div><b>Instance Swap</b><p>프로젝트 미리보기 교체, 레이아웃 크기별 슬롯 유지</p></div><div><b>Variables</b><p>프로젝트별 색상 모드와 기여도 막대 폭에 연결</p></div>

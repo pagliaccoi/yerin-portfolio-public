@@ -222,6 +222,8 @@
   --type-body: max(16px, calc(20 * var(--u)));
   --type-caption: max(13px, calc(16 * var(--u)));
   --type-display: max(48px, calc(77 * var(--u)));
+  --credential-gap: 8px;
+  --credential-section-gap: max(20px, calc(22 * var(--u)));
 }
 @media (min-width: 1025px) {
   :root { --margin: clamp(5vw, calc(13.65vw - 89px), min(7.5vw, 144px)); }
@@ -235,20 +237,21 @@
 .editorial-about { gap: var(--space-48); }
 .editorial-profile { gap: var(--space-24); }
 .profile-statement { line-height: 1.25; }
-.credential-group { gap: var(--space-8); }
-.about-credentials { gap: var(--space-24); padding: var(--space-32); }
-.credential-group + .credential-group { padding-top: var(--space-24); }
-.credential-group p, .certification-list, .resume-details p, .resume-details li, .resume-contact a { font-size: var(--type-body); line-height: 1.5; }
-.certification-list { row-gap: var(--space-4); }
-.award-meta { line-height: 1.5; gap: var(--space-4) var(--space-12); }
+.credential-group, .credential-group.award-group { gap: var(--credential-gap); }
+.about-credentials { gap: var(--credential-section-gap); padding: var(--space-32); }
+.credential-group + .credential-group { padding-top: var(--credential-section-gap); }
+.credential-group p, .certification-list { font-size: var(--type-body); line-height: 1.55; }
+.resume-details p, .resume-details li, .resume-contact a { font-size: var(--type-body); line-height: 1.5; }
+.certification-list { row-gap: 0; }
+.award-meta { line-height: 1.2; gap: var(--space-4) var(--gutter); }
 .strength-grid li { padding: var(--space-24); }
 .skill-section { padding-block: var(--section); }
-.skill-card { padding: var(--space-32); }
+.skill-card { padding: calc(var(--space-32) - 1px); }
 .skill-card h3 { line-height: 1.375; margin-bottom: var(--space-12); }
-.skill-description { line-height: 1.5; padding-bottom: var(--space-16); }
-.skill-toolset { padding-top: var(--space-16); padding-bottom: var(--space-24); min-height: calc(116 * var(--u)); }
-.skill-toolset h4 { margin-bottom: var(--space-4); }
-.skill-toolset p, .skill-methods p { font-size: max(16px, calc(18 * var(--u))); line-height: 1.5; }
+.skill-description { line-height: 1.5; padding-bottom: calc(20 * var(--u)); }
+.skill-toolset { padding-top: calc(17 * var(--u)); padding-bottom: var(--space-24); min-height: calc(125 * var(--u)); }
+.skill-toolset h4 { margin-bottom: 0; }
+.skill-toolset p, .skill-methods p { font-size: max(16px, calc(18 * var(--u))); line-height: 1.4444; }
 .skill-methods p + p { margin-top: var(--space-16); }
 @media (min-width: 761px) {
   .skill-grid { grid-auto-rows: auto; row-gap: 0; }
@@ -262,6 +265,7 @@
   :root { --type-display: 48px; }
   .skill-card { padding: 24px; }
   .skill-toolset { min-height: 0; padding-block: 16px 24px; }
+  .skill-toolset p, .skill-methods p { line-height: 1.5; }
   .about-credentials { padding: 24px; }
   .strength-grid li { padding: 16px; }
   .primary-nav.open { max-height: calc(100dvh - 68px); overflow-y: auto; }
@@ -308,7 +312,7 @@
 .project-page .contribution-grid { gap: var(--gutter); margin-top: var(--space-24); }
 .project-page .contribution-overall { min-height: 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-12); }
 .project-page .contribution-overall > * { margin: 0; }
-.project-page .contribution-overall > b { font-size: var(--type-body); line-height: 1.5; }
+.project-page .contribution-overall > b { font-size: var(--type-body); line-height: 1.5; font-weight: 400; }
 .project-page .contribution-overall h4 { margin-top: var(--space-12); }
 .project-page .contribution-overall ul li + li { margin-top: var(--space-4); }
 .project-page .contribution-overall ul, .project-page .role-row p { font-size: var(--type-body); line-height: 1.5; }
@@ -343,6 +347,6 @@
   line-height: 1.25 !important;
 }
 @media (min-width: 1201px) {
-  .skill-grid { grid-template-rows: auto auto auto minmax(calc(130 * var(--u)), 1fr); }
+  .skill-grid { min-height: calc(420 * var(--u)); grid-template-rows: auto auto auto minmax(calc(130 * var(--u)), 1fr); }
 }
 .project-page .role-row > div > p:first-child { margin-top: 0; }
