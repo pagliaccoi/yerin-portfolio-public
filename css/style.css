@@ -2373,3 +2373,74 @@ html:not(.js-ready) .project-page.team-original-only .case-canvas { transform: n
   }
   html:not(.js-ready) .primary-nav > a { padding: 12px 8px; }
 }
+
+
+/* Shared header: equal color and underline feedback for every link. */
+.site-header .wordmark,
+.site-header .primary-nav > a {
+  text-decoration: none;
+}
+.site-header .primary-nav > a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+}
+.site-header .nav-label {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(8 * var(--u));
+  position: relative;
+  line-height: inherit;
+}
+.site-header .nav-label::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 -4px;
+  height: 1.5px;
+  background: currentColor;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .18s ease;
+}
+.site-header a:is(:hover,:focus-visible),
+.site-header .menu-toggle:is(:hover,:focus-visible) {
+  color: var(--green);
+}
+.site-header a:is(:hover,:focus-visible) .nav-label::after,
+.site-header a[aria-current="page"] .nav-label::after {
+  opacity: 1;
+}
+.site-header .primary-nav > a[aria-current="page"] {
+  color: var(--green);
+}
+.site-header .primary-nav > a[aria-current="page"]:is(:hover,:focus-visible) {
+  color: var(--green-deep);
+}
+.site-header .menu-toggle:is(:hover,:focus-visible),
+.detail-nav a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.site-header .palette-link {
+  min-width: 44px;
+  justify-content: center;
+}
+.site-header .nav-palette {
+  display: block;
+  width: max(20px, calc(24 * var(--u)));
+  height: auto;
+  flex: none;
+}
+.site-header .nav-resume-icon {
+  display: block;
+  width: max(14px, calc(16 * var(--u)));
+  height: auto;
+  flex: none;
+}
+@media (max-width: 760px) {
+  .site-header .palette-link { justify-content: flex-start; }
+  .site-header .nav-palette { width: 24px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .site-header a, .site-header .nav-label::after { transition: none; }
+}
