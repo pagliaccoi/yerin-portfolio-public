@@ -115,3 +115,10 @@
 @media (max-width: 1200px) {
   .ds-case-demo { height: auto; }
 }
+
+/* Document the fixed header's light and dark contrast states. */
+.ds-shell-example > .ds-shell-dark { background: #171a18; color: var(--paper); }
+.ds-shell-nav { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 12px; }
+.ds-shell-nav svg { flex: none; width: 16px; height: 16px; }
+.ds-shell-hover { color: var(--green); text-decoration: underline; text-underline-offset: 3px; }
+.ds-shell-dark .ds-shell-hover { color: var(--sage); }

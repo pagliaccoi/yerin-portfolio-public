@@ -28,6 +28,50 @@ document.addEventListener("DOMContentLoaded", () => {
       if (e.matches) closeMenu();
     });
   }
+  // Select an opaque, high-contrast header surface based on the section
+  // passing underneath it, sampling the outer page rather than cards/images.
+  const header = document.querySelector(".site-header");
+  if (header) {
+    let frame = 0;
+    const channel = (n) => {
+      const s = n / 255;
+      return s <= .04045 ? s / 12.92 : ((s + .055) / 1.055) ** 2.4;
+    };
+    const surfaceAt = (x, y) => {
+      for (const el of document.elementsFromPoint(x, y)) {
+        if (el === header || header.contains(el) || el.closest(".skip-link")) continue;
+        // At the outer edges, only full-width section surfaces are sampled.
+        const color = getComputedStyle(el).backgroundColor;
+        const values = color.match(/[\d.]+/g)?.map(Number);
+        if (!values || values.length < 3 || (values.length === 4 && values[3] < .9)) continue;
+        return .2126 * channel(values[0]) + .7152 * channel(values[1]) + .0722 * channel(values[2]);
+      }
+      return 1;
+    };
+    const updateHeader = () => {
+      frame = 0;
+      const scrolled = window.scrollY > 2;
+      let dark = false;
+      if (scrolled) {
+        const rect = header.getBoundingClientRect();
+        const y = Math.max(1, Math.min(window.innerHeight - 1, rect.top + rect.height / 2));
+        const left = Math.max(2, rect.left + 4);
+        const right = Math.min(window.innerWidth - 4, rect.right - 4);
+        const a = surfaceAt(left, y);
+        const b = surfaceAt(right, y);
+        dark = (a + b) / 2 < .25;
+      }
+      const tone = dark ? "dark" : "light";
+      if (header.dataset.tone !== tone) header.dataset.tone = tone;
+      if (header.dataset.scrolled !== String(scrolled)) header.dataset.scrolled = String(scrolled);
+    };
+    const requestUpdate = () => { if (!frame) frame = requestAnimationFrame(updateHeader); };
+    window.addEventListener("scroll", requestUpdate, { passive: true });
+    window.addEventListener("resize", requestUpdate, { passive: true });
+    window.addEventListener("pageshow", requestUpdate);
+    window.addEventListener("load", requestUpdate, { once: true });
+    updateHeader();
+  }
   // Keep artboards as visual references. A native readable layout is available
   // at narrower widths, without JavaScript, or when text spacing is increased.
   const page = document.querySelector(".project-page");
