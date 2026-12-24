@@ -22,8 +22,10 @@ function ResumeDetailsSection() {
             </h3>
             <p className="resume-description">
               사용자의 경험에 담긴 의미를 작업자가 이해하고 구현할 수 있는
-              형태로 옮깁니다. 서로 다른 전문성을 가진 사람들이 같은 목표를 향할
-              수 있도록, 그 사이의 언어를 연결하고자 합니다.
+              형태로 옮깁니다.
+              <br />
+              서로 다른 전문성을 가진 사람들이 같은 목표를 향할 수 있도록, 그
+              사이의 언어를 연결하고자 합니다.
             </p>
             <p className={"eyebrow resume-tools"}>{"WORKING TOOLS"}</p>
             <p>{"Figma · UX/UI 기획 · HTML/CSS · JavaScript · React"}</p>
@@ -55,9 +57,9 @@ function ResumeDetailsSection() {
             >
               <h3 id="resume-education-title">Education</h3>
               <ul>
-                <li>
+                <li className="resume-course">
                   이젠아카데미DX교육센터 강남 UXUI디자인 웹 프론트엔드개발
-                  부트캠프(생성형AI 활용/피그마) 9회차 수료
+                  부트캠프 (생성형AI 활용/피그마) 9회차 수료
                 </li>
                 <li>{"단국대학교 문예창작과(4년제) 졸업"}</li>
               </ul>

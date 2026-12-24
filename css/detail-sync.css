@@ -357,6 +357,7 @@
 .site-footer .footer-inner > p { text-align: right; min-width: 0; overflow-wrap: anywhere; word-break: keep-all; }
 .site-footer .footer-inner > .wordmark { flex-shrink: 0; }
 .resume-education-group { margin-bottom: var(--space-32); }
+.resume-education-group .resume-course { font-size: max(16px, calc(18 * var(--u))); line-height: max(24.8px, calc(31 * var(--u))); }
 .resume-education-group ul, .resume-certifications-group ul { margin-bottom: 0; }
 .resume-awards-group { margin-top: var(--space-32); }
 .resume-awards-group .resume-awards { display: grid; gap: var(--space-8); }
