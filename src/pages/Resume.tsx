@@ -12,14 +12,16 @@ function ResumeIntroSection() {
 
 function ResumeDetailsSection() {
   return (
-    <section className={"resume-details section-pad"}>
-      <div className={"container"}>
-        <h2>{"About Me"}</h2>
-        <div className={"resume-grid"}>
+    <section
+      className="resume-details section-pad"
+      aria-labelledby="resume-intent-title"
+    >
+      <div className="container">
+        <div className="resume-grid">
           <div>
-            <h3 className={"resume-intent"}>
-              {"경험을 번역하고, 언어를 통역합니다."}
-            </h3>
+            <h2 className="resume-intent" id="resume-intent-title">
+              경험을 번역하고, 언어를 통역합니다.
+            </h2>
             <p className="resume-description">
               사용자의 경험에 담긴 의미를 작업자가 이해하고 구현할 수 있는
               형태로 옮깁니다.

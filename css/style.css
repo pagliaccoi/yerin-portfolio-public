@@ -1197,7 +1197,7 @@ section[id] {
 }
 .resume-intent {
   color: var(--green);
-  font-size: calc(32 * var(--u)) !important;
+  font-size: max(30px, calc(40 * var(--u))) !important;
 }
 .resume-tools {
   margin-top: calc(48 * var(--u));
@@ -1734,7 +1734,7 @@ section[id] {
     font-size: 21px;
   }
   .resume-intent {
-    font-size: 25px !important;
+    font-size: 30px !important;
   }
   .resume-contact h3 {
     font-size: 24px;
