@@ -2226,3 +2226,134 @@ html:not(.js-ready) .project-page .mobile-board,
   transform: scale(var(--board-scale, 1));
   transform: scale(var(--board-scale, calc(100cqw / 1920px)));
 }
+
+/* 2026-12-24 · Editorial About and independent Skill, Figma 12-column grid. */
+:root {
+  --green-deep: #2d5239;
+  --body-gray: #444;
+  --muted-gray: #666;
+  --skill-surface: #e9e9e9;
+}
+.editorial-about {
+  display: grid;
+  gap: calc(48 * var(--u));
+}
+.editorial-heading {
+  gap: calc(8 * var(--u));
+  margin-bottom: 0;
+}
+.editorial-heading .eyebrow, .core-strengths .eyebrow {
+  font-size: max(12px, calc(16 * var(--u)));
+  line-height: 1.35;
+}
+.editorial-heading h2 {
+  font-size: calc(77 * var(--u));
+  line-height: 1.08;
+  font-weight: 700;
+}
+.editorial-grid {
+  align-items: start;
+  gap: var(--gutter);
+}
+.editorial-profile {
+  display: grid;
+  align-content: start;
+  gap: calc(24 * var(--u));
+  min-width: 0;
+}
+.profile-identity { display: grid; gap: calc(4 * var(--u)); }
+.profile-identity h3 { font-size: calc(34 * var(--u)); line-height: 1.3; font-weight: 700; }
+.profile-identity p { color: var(--green); font-size: max(15px, calc(20 * var(--u))); line-height: 1.45; font-weight: 600; }
+.profile-statement { font-size: calc(50 * var(--u)); font-weight: 700; line-height: 1.22; word-break: keep-all; }
+.profile-philosophy { font-size: max(16px, calc(23 * var(--u))); color: var(--body-gray); line-height: 1.5; word-break: keep-all; }
+.about-credentials {
+  background: var(--paper);
+  padding: calc(32 * var(--u));
+  display: grid;
+  gap: calc(22 * var(--u));
+  min-width: 0;
+}
+.credential-group { display: grid; gap: calc(10 * var(--u)); min-width: 0; }
+.credential-group + .credential-group { border-top: 1px solid var(--line); padding-top: calc(22 * var(--u)); }
+.credential-group h3 { font-size: max(19px, calc(24 * var(--u))); line-height: 1.3; font-weight: 700; }
+.credential-group p, .certification-list { font-size: max(15px, calc(20 * var(--u))); line-height: 1.55; word-break: keep-all; overflow-wrap: anywhere; }
+.award-group { gap: calc(8 * var(--u)); }
+.award-grade, .credential-group .award-grade { font-size: calc(40 * var(--u)); line-height: 1.45; font-weight: 700; color: var(--green); }
+.award-meta { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px 12px; color: var(--muted-gray); font-size: max(13px, calc(16 * var(--u))); line-height: 1.2; }
+.certification-list { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); column-gap: var(--gutter); }
+.core-strengths { display: grid; gap: calc(16 * var(--u)); }
+.strength-grid, .skill-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: var(--gutter); }
+.strength-grid { list-style: none; padding: 0; }
+.strength-grid li { display: grid; align-content: center; gap: calc(8 * var(--u)); background: var(--paper); min-height: calc(132 * var(--u)); padding: calc(28 * var(--u)); min-width: 0; }
+.strength-grid strong { font-size: max(18px, calc(24 * var(--u))); line-height: 1.3; color: var(--green-deep); font-weight: 600; }
+.strength-grid span { font-size: max(14px, calc(16 * var(--u))); line-height: 1.4; }
+.skill-section { background: var(--paper); padding-bottom: calc(203 * var(--u)); }
+.skill-section .editorial-heading { margin-bottom: calc(48 * var(--u)); }
+.skill-card {
+  background: var(--skill-surface);
+  border: 1px solid var(--line);
+  min-height: calc(420 * var(--u));
+  padding: calc(32 * var(--u) - 1px);
+  min-width: 0;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.skill-card h3 { font-size: calc(32 * var(--u)); line-height: 1.375; color: var(--green); font-weight: 700; margin-bottom: calc(12 * var(--u)); }
+.skill-description { font-size: max(14px, calc(16 * var(--u))); line-height: 1.4; min-height: calc(22 * var(--u)); padding-bottom: calc(22 * var(--u)); border-bottom: 1px solid var(--line); }
+.skill-toolset { padding-top: calc(17 * var(--u)); min-height: calc(125 * var(--u)); }
+.skill-toolset h4 { font-size: max(14px, calc(16 * var(--u))); line-height: 1.5; color: var(--green); font-weight: 600; }
+.skill-toolset p, .skill-methods p { font-size: max(14px, calc(18 * var(--u))); line-height: 1.4444; }
+.skill-methods p + p { margin-top: calc(26 * var(--u)); }
+.resume-awards .award-grade { font-size: calc(28 * var(--u)); }
+.resume-awards time { white-space: nowrap; }
+
+/* Semantic link hover colors, mirrored by keyboard focus. */
+.site-header a, .site-footer a, .detail-nav a, .detail-bottom a,
+.project-meta h3, .more-card h3, .more-card p, .deploy-link,
+.contact-actions .outline-button, .resume-contact a { transition: color .18s ease; }
+.site-header .wordmark:is(:hover,:focus-visible),
+.primary-nav a:is(:hover,:focus-visible),
+.project-link:is(:hover,:focus-visible) .project-meta h3,
+.deploy-link:is(:hover,:focus-visible) { color: var(--green); }
+.primary-nav a[aria-current="page"]:is(:hover,:focus-visible),
+.detail-nav a:is(:hover,:focus-visible), .detail-bottom a:is(:hover,:focus-visible),
+.resume-contact a:is(:hover,:focus-visible),
+.more-card:is(:hover,:focus-visible) h3 { color: var(--green-deep); }
+.site-footer a:is(:hover,:focus-visible),
+.contact-actions .outline-button:is(:hover,:focus-visible) { color: var(--sage); }
+.contact-actions .outline-button:is(:hover,:focus-visible) { background: transparent; }
+.more-card:is(:hover,:focus-visible) p { color: var(--green-deep); }
+@media (min-width: 761px) and (max-width: 1200px) {
+  .site-header .primary-nav { gap: 8px; font-size: clamp(14px,1.5vw,18px); }
+  .site-header .primary-nav > a { padding-inline: 4px; }
+  .skill-grid, .strength-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .skill-section { padding-bottom: var(--section); }
+  .editorial-grid .desktop-break { display: none; }
+  .skill-card h3 { font-size: 27px; }
+}
+@media (max-width: 760px) {
+  .site-header { height: 68px; }
+  .editorial-about { gap: 32px; }
+  .editorial-heading h2 { font-size: 48px; }
+  .editorial-grid { grid-template-columns: 1fr; gap: 28px; }
+  .profile-identity h3 { font-size: 28px; }
+  .profile-statement { font-size: clamp(30px,7vw,42px); }
+  .editorial-profile { gap: 20px; }
+  .profile-philosophy { font-size: 17px; line-height: 1.65; }
+  .about-credentials { padding: 24px 20px; gap: 20px; }
+  .credential-group + .credential-group { padding-top: 20px; }
+  .credential-group .award-grade { font-size: 32px; }
+  .certification-list { column-gap: 12px; }
+  .strength-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .strength-grid li { min-height: 104px; padding: 20px 16px; }
+  .skill-section { padding-bottom: var(--section); }
+  .skill-section .editorial-heading { margin-bottom: 32px; }
+  .skill-grid { grid-template-columns: 1fr; }
+  .skill-card { padding: 24px; min-height: 0; }
+  .skill-card h3 { font-size: 25px; line-height: 1.3; }
+  .skill-description { padding-bottom: 18px; }
+  .skill-toolset { padding-block: 14px 20px; min-height: 0; }
+  .skill-toolset p, .skill-methods p { font-size: 16px; line-height: 1.55; }
+  .skill-methods p + p { margin-top: 12px; }
+  .resume-awards .award-grade { font-size: 24px; }
+}

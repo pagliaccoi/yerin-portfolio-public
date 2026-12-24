@@ -195,7 +195,8 @@
 .tarot-sample {background:transparent;border:0;}
 @media (min-width: 1200px) {
   .home-page #work {min-height:calc(1512.25 * var(--u));}
-  .home-page #about {min-height:calc(753 * var(--u));}
+  .home-page #about {min-height:calc(1166 * var(--u));}
+  .home-page #skill {min-height:calc(880 * var(--u));}
   .home-page .more-section {min-height:calc(390 * var(--u));}
   .home-page .contact-section {min-height:calc(549 * var(--u));}
   .case-cover:has(.contribution-grid) > .container {container-type:inline-size;--cu:calc(100cqw / 1632);position:relative;aspect-ratio:1632 / 1276;width:calc(100% - 2 * var(--margin));max-width:calc(var(--max) - 2 * var(--margin));padding:0;}
@@ -264,6 +265,8 @@
 
 /* Design System destination: compact shared navigation on tablet. */
 @media (min-width:761px) and (max-width:1024px) {
-  .site-header .primary-nav {gap:10px;}
-  .site-header .primary-nav > a {padding-inline:5px;}
+  .site-header .primary-nav {gap:8px;}
+  .site-header .primary-nav > a {padding-inline:4px;}
 }
+
+@media(max-width:760px) { .site-header {height:68px;} }

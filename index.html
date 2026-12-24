@@ -9,8 +9,8 @@
       content="박예린 UX/UI Web & App Planner 포트폴리오. 문제 정의부터 서비스 정책, 화면 설계, 구현 검증까지."
     />
     <title>박예린 | UX/UI Web & App Planner</title>
-    <link rel="stylesheet" href="css/style.css" />
-    <link rel="stylesheet" href="css/detail-sync.css?v=20261223-system" />
+    <link rel="stylesheet" href="css/style.css?v=20261224-editorial" />
+    <link rel="stylesheet" href="css/detail-sync.css?v=20261224-editorial" />
     <script src="js/script.js" defer></script>
   </head>
   <body class="home-page">
@@ -31,6 +31,7 @@
         <nav id="primary-nav" class="primary-nav" aria-label="주 메뉴">
           <a href="#home">Home</a><a href="#work">Work</a
           ><a href="#about">About</a>
+          <a href="#skill">Skill</a>
           <a href="design-system.html">Design System</a>
           <a href="resume.html" class="resume-link"
             >Resume
@@ -183,51 +184,84 @@
           </div>
         </div>
       </section>
-      <section id="about" class="about-section section-pad">
-        <div class="container">
-          <div class="section-heading">
-            <p class="eyebrow">ABOUT YERIN</p>
-            <h2>경험을 번역하고, 서로의 언어를 잇습니다.</h2>
+      <section id="about" class="about-section section-pad" aria-labelledby="about-title">
+        <div class="container editorial-about">
+          <div class="section-heading editorial-heading">
+            <p class="eyebrow">ABOUT ME</p>
+            <h2 id="about-title">Yerin</h2>
           </div>
-          <div class="about-grid">
-            <div class="profile-introduction">
-              <div>
-                <h3>박예린 / Yerin Park</h3>
-                <p>
-                  문예창작을 전공하며 길러온 관찰력과 글쓰기 역량을 바탕으로<br
-                    class="desktop-break"
-                  />
-                  사용자 경험의 의미를 찾고, 팀이 함께 이해하고 구현할 수 있는
-                  형태로 옮깁니다.
-                </p>
+          <div class="about-grid editorial-grid">
+            <div class="editorial-profile">
+              <div class="profile-identity">
+                <h3>박예린</h3>
+                <p>UX/UI 기획자</p>
               </div>
-              <div>
-                <h4>Education</h4>
-                <p>
-                  단국대학교 문예창작과 졸업<br />이젠아카데미DX교육센터 UX/UI
-                  디자인·웹 프론트엔드 개발 부트캠프 수료
-                </p>
+              <p class="profile-statement">경험을 번역하고,<br />서로의 언어를 잇습니다.</p>
+              <p class="profile-philosophy">문예창작을 전공하며 길러온 관찰력과 글쓰기 역량을 바탕으로<br class="desktop-break" /> 사용자 경험의 의미를 찾고,<br class="desktop-break" /> 팀이 함께 이해하고 구현할 수 있는 형태로 옮깁니다.</p>
+            </div>
+            <div class="about-credentials">
+              <div class="credential-group">
+                <h3>Education</h3>
+                <p>단국대학교 문예창작과 졸업</p>
+                <p>이젠아카데미DX교육센터<br />UX/UI 디자인·웹 프론트엔드 개발 부트캠프 수료</p>
+              </div>
+              <div class="credential-group award-group">
+                <h3>Awards</h3>
+                <p class="award-grade">최우수상</p>
+                <p>UXUI디자인 웹 프론트엔드개발 부트캠프<br class="desktop-break" /> (생성형AI 활용/피그마) 9회차 과정의 1차 프로젝트</p>
+                <div class="award-meta"><span>이젠아카데미DX교육센터</span><time datetime="2026-11-23">2026.11.23</time></div>
+              </div>
+              <div class="credential-group">
+                <h3>Certifications</h3>
+                <ul class="certification-list">
+                  <li>chat GPT 전문가 1급</li><li>정리수납전문가 1급</li>
+                  <li>유품정리사 1급</li><li>글쓰기 지도사 1급</li>
+                </ul>
               </div>
             </div>
-            <div class="competency-list">
-              <h3>Core competencies</h3>
-              <div class="competency">
-                <h4>UX/UI 기획</h4>
-                <p>문제 정의 · 서비스 흐름 · 화면 설계</p>
-              </div>
-              <div class="competency">
-                <h4>UI 디자인</h4>
-                <p>Figma · 프로토타입 · 시각적 구조화</p>
-              </div>
-              <div class="competency">
-                <h4>협업 및 구현 이해</h4>
-                <p>HTML · CSS · JavaScript · React</p>
-              </div>
-              <div class="competency">
-                <h4>문서화 및 AI 활용</h4>
-                <p>Notion · Google Docs · ChatGPT · Claude</p>
-              </div>
-            </div>
+          </div>
+          <div class="core-strengths">
+            <h3 class="eyebrow">CORE STRENGTHS</h3>
+            <ul class="strength-grid">
+              <li><strong>OBSERVE</strong><span>사용자 관찰</span></li>
+              <li><strong>CONNECT</strong><span>경험 연결</span></li>
+              <li><strong>DESIGN</strong><span>화면 설계</span></li>
+              <li><strong>DEVELOP</strong><span>웹 구현</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <section id="skill" class="skill-section section-pad" aria-labelledby="skill-title">
+        <div class="container">
+          <div class="section-heading editorial-heading">
+            <p class="eyebrow">CORE COMPETENCIES</p>
+            <h2 id="skill-title">Skill</h2>
+          </div>
+          <div class="skill-grid">
+            <article class="skill-card">
+              <h3>UI 디자인</h3>
+              <p class="skill-description">시각적 구조화와 인터페이스 설계</p>
+              <div class="skill-toolset"><h4>Tools</h4><p>Figma</p></div>
+              <div class="skill-methods"><h4 class="sr-only">활용 기술·방법</h4><p>시각적 구조화 · 디자인 시스템<br />Auto Layout · Component 관리<br />프로토타입 · 반응형 UI</p></div>
+            </article>
+            <article class="skill-card">
+              <h3>UX/UI 기획</h3>
+              <p class="skill-description">문제 정의 · 서비스 흐름 · 화면 설계</p>
+              <div class="skill-toolset"><h4>Tools</h4><p>Figma · Notion · Google Docs</p></div>
+              <div class="skill-methods"><h4 class="sr-only">활용 기술·방법</h4><p>UX Research · User Flow · Wireframe<br />IA · Benchmarking<br />문제 정의 · 사용성 검수 · 서비스 기획</p></div>
+            </article>
+            <article class="skill-card">
+              <h3>협업 및 구현 이해</h3>
+              <p class="skill-description">디자인의 실제 웹 구현과 협업</p>
+              <div class="skill-toolset"><h4>Tools</h4><p>VS Code · Git · GitHub · Vercel</p></div>
+              <div class="skill-methods"><h4 class="sr-only">활용 기술·방법</h4><p>HTML · CSS · JavaScript<br />React · TypeScript</p><p>웹 표준 · 접근성 빌드 · 배포 · 버전 관리</p></div>
+            </article>
+            <article class="skill-card">
+              <h3>문서화 및 AI 활용</h3>
+              <p class="skill-description">기획 문서화와 AI 협업</p>
+              <div class="skill-toolset"><h4>Tools</h4><p>Notion · Google Docs<br />ChatGPT · Claude</p></div>
+              <div class="skill-methods"><h4 class="sr-only">활용 기술·방법</h4><p>AI 협업 · 산출물 관리<br />요구사항 명세 · 정책 문서<br />회의록 · 개발 전달</p></div>
+            </article>
           </div>
         </div>
       </section>
