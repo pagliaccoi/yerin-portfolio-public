@@ -1,6 +1,6 @@
 import type { CSSProperties } from "react";
-import { SiteFooter, DetailNavigation } from "../components/Layout";
-import { ToolStack, RoleSummary } from "../components/Content";
+import { SiteFooter, DetailNavigation } from "../../components/Layout";
+import { ToolStack, RoleSummary } from "../../components/Content";
 import {
   CaseBoard,
   DesktopBoard,
@@ -8,7 +8,7 @@ import {
   ProjectMain,
   ReadingControls,
   ImageDialog,
-} from "../components/Project";
+} from "../../components/Project";
 
 // Figma Page master: 365:28252
 function CaseCoverSection() {
@@ -25,14 +25,14 @@ function CaseCoverSection() {
               role={"group"}
               aria-label={"사용 도구"}
               tools={[
-                { src: "../assets/c3ceb9cde8ff7756.svg", alt: "Figma" },
-                { src: "../assets/afb3833ff4d30549.svg", alt: "HTML" },
-                { src: "../assets/c0d9d7d94641becd.svg", alt: "CSS" },
-                { src: "../assets/228e8f7a42d2f2e4.svg", alt: "JavaScript" },
-                { src: "../assets/b64816df194edf66.svg", alt: "React" },
-                { src: "../assets/2b7dbed7a3d466b0.svg", alt: "TypeScript" },
-                { src: "../assets/643fbceb2fadca70.svg", alt: "ChatGPT" },
-                { src: "../assets/9baf829cccd89f89.svg", alt: "Claude" },
+                { src: "../../assets/c3ceb9cde8ff7756.svg", alt: "Figma" },
+                { src: "../../assets/afb3833ff4d30549.svg", alt: "HTML" },
+                { src: "../../assets/c0d9d7d94641becd.svg", alt: "CSS" },
+                { src: "../../assets/228e8f7a42d2f2e4.svg", alt: "JavaScript" },
+                { src: "../../assets/b64816df194edf66.svg", alt: "React" },
+                { src: "../../assets/2b7dbed7a3d466b0.svg", alt: "TypeScript" },
+                { src: "../../assets/643fbceb2fadca70.svg", alt: "ChatGPT" },
+                { src: "../../assets/9baf829cccd89f89.svg", alt: "Claude" },
               ]}
             />
           </div>
@@ -112,14 +112,14 @@ function CaseCoverSection() {
             className={"deploy-link"}
           >
             <img
-              src={"../assets/dfb855f5201847d3.svg"}
+              src={"../../assets/dfb855f5201847d3.svg"}
               alt={""}
               width={"30"}
               height={"30"}
             />
             <span>{"ChatGPT Sites"}</span>
             <img
-              src={"../assets/c2756750de394538.svg"}
+              src={"../../assets/c2756750de394538.svg"}
               alt={"새 탭"}
               width={"18"}
               height={"18"}
@@ -9032,12 +9032,12 @@ export default function TarotArchivePage() {
         aria-label={"프로젝트 이전 다음"}
       >
         <div className={"container"}>
-          <a href={"../index.html#work"}>{"← 팀 프로젝트"}</a>
+          <a href={"../../index.html#work"}>{"← 팀 프로젝트"}</a>
           <a href={"#content"}>{"프로젝트 처음으로 ↑"}</a>
         </div>
       </DetailNavigation>
       <SiteFooter
-        href={"../index.html#home"}
+        href={"../../index.html#home"}
         message={
           "삶의 공백에도 의미가 있듯이, 작은 여백에도 깊이가 담기도록 노력합니다."
         }

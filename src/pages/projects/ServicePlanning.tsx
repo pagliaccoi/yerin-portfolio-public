@@ -1,5 +1,5 @@
 import type { CSSProperties } from "react";
-import { SiteFooter, DetailNavigation } from "../components/Layout";
+import { SiteFooter, DetailNavigation } from "../../components/Layout";
 
 import {
   CaseBoard,
@@ -9,7 +9,7 @@ import {
   ZoomMedia,
   EvidenceImage,
   ImageDialog,
-} from "../components/Project";
+} from "../../components/Project";
 
 // Figma Page master: 372:29322
 function CaseSection01() {
@@ -138,7 +138,7 @@ function CaseSection01() {
                   className={
                     "absolute inset-0 max-w-none object-contain pointer-events-none size-full"
                   }
-                  src={"../assets/c49b67dfe2f05741.png"}
+                  src={"../../assets/c49b67dfe2f05741.png"}
                   loading={"lazy"}
                   decoding={"async"}
                 />
@@ -324,7 +324,7 @@ function CaseSection01() {
               aria-label={"이미지 확대: Evidence / 원본 · 팀 멤버십 정책"}
             >
               <img
-                src={"../assets/c49b67dfe2f05741.png"}
+                src={"../../assets/c49b67dfe2f05741.png"}
                 alt={"Evidence / 원본 · 팀 멤버십 정책"}
                 loading={"lazy"}
                 decoding={"async"}
@@ -480,7 +480,7 @@ function CaseSection02() {
                   className={
                     "absolute inset-0 max-w-none object-contain pointer-events-none size-full"
                   }
-                  src={"../assets/11569339342b34f9.png"}
+                  src={"../../assets/11569339342b34f9.png"}
                   loading={"lazy"}
                   decoding={"async"}
                 />
@@ -537,7 +537,7 @@ function CaseSection02() {
                   className={
                     "absolute inset-0 max-w-none object-contain pointer-events-none size-full"
                   }
-                  src={"../assets/7608085a7ed1c6b7.png"}
+                  src={"../../assets/7608085a7ed1c6b7.png"}
                   loading={"lazy"}
                   decoding={"async"}
                 />
@@ -614,7 +614,7 @@ function CaseSection02() {
               aria-label={"이미지 확대: Evidence / 쿠팡플레이 FAQ 기본 상태"}
             >
               <img
-                src={"../assets/11569339342b34f9.png"}
+                src={"../../assets/11569339342b34f9.png"}
                 alt={"Evidence / 쿠팡플레이 FAQ 기본 상태"}
                 loading={"lazy"}
                 decoding={"async"}
@@ -629,7 +629,7 @@ function CaseSection02() {
               aria-label={"이미지 확대: Evidence / 검색 결과 없음"}
             >
               <img
-                src={"../assets/7608085a7ed1c6b7.png"}
+                src={"../../assets/7608085a7ed1c6b7.png"}
                 alt={"Evidence / 검색 결과 없음"}
                 loading={"lazy"}
                 decoding={"async"}
@@ -1069,12 +1069,12 @@ export default function ServicePlanningPage() {
         aria-label={"프로젝트 이전 다음"}
       >
         <div className={"container"}>
-          <a href={"../index.html#work"}>{"← 팀 프로젝트"}</a>
+          <a href={"../../index.html#work"}>{"← 팀 프로젝트"}</a>
           <a href={"#content"}>{"프로젝트 처음으로 ↑"}</a>
         </div>
       </DetailNavigation>
       <SiteFooter
-        href={"../index.html#home"}
+        href={"../../index.html#home"}
         message={
           "삶의 공백에도 의미가 있듯이, 작은 여백에도 깊이가 담기도록 노력합니다."
         }

@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type HTMLAttributes } from "react";
-import type { Page } from "../page-data";
+import { rootPrefix, type Page } from "../page-data";
 
 const homeLabel = "YERIN PARK · 박예린 포트폴리오 홈";
 
@@ -130,7 +130,7 @@ export function SiteHeader({ page }: { page: Page }) {
   const button = useRef<HTMLButtonElement>(null);
   const { tone, scrolled } = useAdaptiveHeader(header);
   const [open, setOpen] = useState(false);
-  const prefix = page.path.startsWith("projects/") ? "../" : "";
+  const prefix = rootPrefix(page);
   const home = page.id === "Home" ? "" : prefix + "index.html";
   const close = () => setOpen(false);
   useEffect(() => {
@@ -193,7 +193,7 @@ export function SiteHeader({ page }: { page: Page }) {
             </a>
           ))}
           <a
-            href={prefix + "resume.html"}
+            href={prefix + "pages/resume.html"}
             className="resume-link"
             aria-label="Resume (이력서)"
             title="Resume (이력서)"
@@ -205,7 +205,7 @@ export function SiteHeader({ page }: { page: Page }) {
             </span>
           </a>
           <a
-            href={prefix + "design-system.html"}
+            href={prefix + "pages/design-system.html"}
             className="palette-link"
             aria-label="Design System (디자인 시스템)"
             title="Design System"

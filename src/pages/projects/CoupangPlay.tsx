@@ -1,10 +1,10 @@
 import type { CSSProperties } from "react";
-import { SiteFooter, DetailNavigation } from "../components/Layout";
+import { SiteFooter, DetailNavigation } from "../../components/Layout";
 import {
   ToolStack,
   ContributionMeter,
   RoleSummary,
-} from "../components/Content";
+} from "../../components/Content";
 import {
   CaseBoard,
   DesktopBoard,
@@ -12,7 +12,7 @@ import {
   ProjectMain,
   EvidenceImage,
   ImageDialog,
-} from "../components/Project";
+} from "../../components/Project";
 
 // Figma Page master: 365:28248
 function CaseCoverSection() {
@@ -28,19 +28,19 @@ function CaseCoverSection() {
               role={"group"}
               aria-label={"사용 도구"}
               tools={[
-                { src: "../assets/c3ceb9cde8ff7756.svg", alt: "Figma" },
-                { src: "../assets/afb3833ff4d30549.svg", alt: "HTML" },
-                { src: "../assets/c0d9d7d94641becd.svg", alt: "CSS" },
-                { src: "../assets/228e8f7a42d2f2e4.svg", alt: "JavaScript" },
-                { src: "../assets/b64816df194edf66.svg", alt: "React" },
-                { src: "../assets/643fbceb2fadca70.svg", alt: "ChatGPT" },
-                { src: "../assets/9baf829cccd89f89.svg", alt: "Claude" },
+                { src: "../../assets/c3ceb9cde8ff7756.svg", alt: "Figma" },
+                { src: "../../assets/afb3833ff4d30549.svg", alt: "HTML" },
+                { src: "../../assets/c0d9d7d94641becd.svg", alt: "CSS" },
+                { src: "../../assets/228e8f7a42d2f2e4.svg", alt: "JavaScript" },
+                { src: "../../assets/b64816df194edf66.svg", alt: "React" },
+                { src: "../../assets/643fbceb2fadca70.svg", alt: "ChatGPT" },
+                { src: "../../assets/9baf829cccd89f89.svg", alt: "Claude" },
               ]}
             />
           </div>
           <img
             className={"cover-preview"}
-            src={"../assets/coupang-preview.png"}
+            src={"../../assets/coupang-preview.png"}
             alt={"Coupang Play 대표 시안"}
             width={"596"}
             height={"336"}
@@ -146,7 +146,7 @@ function CaseCoverSection() {
             </span>
             <span>{"Vercel"}</span>
             <img
-              src={"../assets/c2756750de394538.svg"}
+              src={"../../assets/c2756750de394538.svg"}
               alt={"새 탭"}
               width={"18"}
               height={"18"}
@@ -323,7 +323,7 @@ function CaseSection02() {
                     alt={
                       "쿠팡플레이 최종 발표 자료: 통합 정보 구조 및 웹 이용 흐름."
                     }
-                    src={"../assets/eee102306785500b.png"}
+                    src={"../../assets/eee102306785500b.png"}
                     className={
                       "absolute inset-0 max-w-none object-contain pointer-events-none size-full"
                     }
@@ -399,7 +399,7 @@ function CaseSection02() {
                     alt={
                       "쿠팡플레이 작품 상세: 작품 정보 확인, 회차 선택 및 재생 진입."
                     }
-                    src={"../assets/e600bf6f1d24e84e.png"}
+                    src={"../../assets/e600bf6f1d24e84e.png"}
                     className={
                       "absolute inset-0 max-w-none object-contain pointer-events-none rounded-[2px] size-full"
                     }
@@ -1026,7 +1026,7 @@ function CaseSection03() {
                   alt={
                     "쿠팡플레이 앱 리뷰: NFL 경기 검색, 이어보기 초기화, 다운로드 콘텐츠 자막에 관한 불편 의견."
                   }
-                  src={"../assets/c12282c64c7de4d3.png"}
+                  src={"../../assets/c12282c64c7de4d3.png"}
                   className={
                     "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
                   }
@@ -1060,7 +1060,7 @@ function CaseSection03() {
               >
                 <img
                   alt={"쿠팡플레이 앱 리뷰: 별점 1점과 짧은 부정적 평가."}
-                  src={"../assets/a2635631a1e7356f.png"}
+                  src={"../../assets/a2635631a1e7356f.png"}
                   className={
                     "absolute h-[132.69%] left-[-0.05%] max-w-none top-0 w-[100.09%]"
                   }
@@ -1096,7 +1096,7 @@ function CaseSection03() {
                   alt={
                     "쿠팡플레이 앱 리뷰: 이전 회원 혜택에 비해 일부 콘텐츠가 추가 구독을 요구한다는 불만."
                   }
-                  src={"../assets/6bf96b6071f1d10d.png"}
+                  src={"../../assets/6bf96b6071f1d10d.png"}
                   className={
                     "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
                   }
@@ -1132,7 +1132,7 @@ function CaseSection03() {
                   alt={
                     "OTT 서비스 선택 요인 조사: 콘텐츠 다양성 20.3%, 이용 요금 적절성 19.1%, 오리지널 콘텐츠 17.3%, 콘텐츠 재미 13.9%."
                   }
-                  src={"../assets/0c03021efbdc6f7d.png"}
+                  src={"../../assets/0c03021efbdc6f7d.png"}
                   className={
                     "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
                   }
@@ -1168,7 +1168,7 @@ function CaseSection03() {
                   alt={
                     "쿠팡플레이 앱의 평점 및 리뷰 화면. 평점 2.8점과 별점별 분포가 표시됨."
                   }
-                  src={"../assets/1d9934705d85ec5d.png"}
+                  src={"../../assets/1d9934705d85ec5d.png"}
                   className={
                     "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
                   }
@@ -1204,7 +1204,7 @@ function CaseSection03() {
                   alt={
                     "OTT 업체별 종합 만족도, 5점 만점: 넷플릭스 3.75, 티빙 3.66, 쿠팡플레이 3.64, 웨이브 3.62, 디즈니플러스 3.51."
                   }
-                  src={"../assets/71098aca88d4177c.png"}
+                  src={"../../assets/71098aca88d4177c.png"}
                   className={
                     "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
                   }
@@ -1240,7 +1240,7 @@ function CaseSection03() {
                   alt={
                     "OTT 시장 경쟁 기사: 넷플릭스, 티빙, 쿠팡플레이의 이용자 규모와 경쟁 상황을 설명."
                   }
-                  src={"../assets/a7f7b39b81b02d9e.png"}
+                  src={"../../assets/a7f7b39b81b02d9e.png"}
                   className={
                     "absolute h-full left-[-0.04%] max-w-none top-0 w-[110.42%]"
                   }
@@ -1431,7 +1431,7 @@ function CaseSection04() {
                     alt={
                       "쿠팡플레이 회차별 리뷰를 펼쳐 평점과 의견을 확인하는 시안."
                     }
-                    src={"../assets/94ff01d0cc394a07.png"}
+                    src={"../../assets/94ff01d0cc394a07.png"}
                     className={
                       "absolute inset-0 max-w-none object-contain pointer-events-none size-full"
                     }
@@ -1961,7 +1961,7 @@ function CaseSection05() {
                   >
                     <EvidenceImage
                       alt={"실제 고객센터 시안 / 01 · 기본"}
-                      src={"../assets/11569339342b34f9.png"}
+                      src={"../../assets/11569339342b34f9.png"}
                       className={
                         "absolute inset-0 max-w-none object-contain pointer-events-none rounded-[2px] size-full"
                       }
@@ -2101,7 +2101,7 @@ function CaseSection05() {
                   >
                     <EvidenceImage
                       alt={"실제 고객센터 시안 / 02 · 답변 펼침"}
-                      src={"../assets/d74c032066c1e956.png"}
+                      src={"../../assets/d74c032066c1e956.png"}
                       className={
                         "absolute inset-0 max-w-none object-contain pointer-events-none rounded-[2px] size-full"
                       }
@@ -2241,7 +2241,7 @@ function CaseSection05() {
                   >
                     <EvidenceImage
                       alt={"실제 고객센터 시안 / 03 · 검색 결과 없음"}
-                      src={"../assets/7608085a7ed1c6b7.png"}
+                      src={"../../assets/7608085a7ed1c6b7.png"}
                       className={
                         "absolute inset-0 max-w-none object-contain pointer-events-none rounded-[2px] size-full"
                       }
@@ -2337,7 +2337,7 @@ function CaseSection05() {
                   >
                     <EvidenceImage
                       alt={"실제 약관 전문 팝업 시안"}
-                      src={"../assets/cc79fbbdeec40f89.png"}
+                      src={"../../assets/cc79fbbdeec40f89.png"}
                       className={
                         "absolute inset-0 max-w-none object-contain pointer-events-none size-full"
                       }
@@ -3947,7 +3947,7 @@ function CaseSection06() {
                         >
                           <img
                             alt={""}
-                            src={"../assets/952ecba183aad0fb.svg"}
+                            src={"../../assets/952ecba183aad0fb.svg"}
                             className={
                               "absolute block inset-0 max-w-none size-full"
                             }
@@ -3980,7 +3980,7 @@ function CaseSection06() {
                         >
                           <img
                             alt={""}
-                            src={"../assets/4aaa6e8becc70738.svg"}
+                            src={"../../assets/4aaa6e8becc70738.svg"}
                             className={
                               "absolute block inset-0 max-w-none size-full"
                             }
@@ -4013,7 +4013,7 @@ function CaseSection06() {
                         >
                           <img
                             alt={""}
-                            src={"../assets/3e7c9c89d53a3c0b.svg"}
+                            src={"../../assets/3e7c9c89d53a3c0b.svg"}
                             className={
                               "absolute block inset-0 max-w-none size-full"
                             }
@@ -4046,7 +4046,7 @@ function CaseSection06() {
                         >
                           <img
                             alt={""}
-                            src={"../assets/bf613a7b7dd4abc2.svg"}
+                            src={"../../assets/bf613a7b7dd4abc2.svg"}
                             className={
                               "absolute block inset-0 max-w-none size-full"
                             }
@@ -4079,7 +4079,7 @@ function CaseSection06() {
                         >
                           <img
                             alt={""}
-                            src={"../assets/377dfe74ef8e334b.svg"}
+                            src={"../../assets/377dfe74ef8e334b.svg"}
                             className={
                               "absolute block inset-0 max-w-none size-full"
                             }
@@ -4110,7 +4110,7 @@ function CaseSection06() {
                         >
                           <img
                             alt={""}
-                            src={"../assets/975b3c82655f88bf.svg"}
+                            src={"../../assets/975b3c82655f88bf.svg"}
                             className={
                               "absolute block inset-0 max-w-none size-full"
                             }
@@ -4143,7 +4143,7 @@ function CaseSection06() {
                         >
                           <img
                             alt={""}
-                            src={"../assets/c11f697d293cc9aa.svg"}
+                            src={"../../assets/c11f697d293cc9aa.svg"}
                             className={
                               "absolute block inset-0 max-w-none size-full"
                             }
@@ -4176,7 +4176,7 @@ function CaseSection06() {
                         >
                           <img
                             alt={""}
-                            src={"../assets/fcac82b36f8a1e59.svg"}
+                            src={"../../assets/fcac82b36f8a1e59.svg"}
                             className={
                               "absolute block inset-0 max-w-none size-full"
                             }
@@ -4207,7 +4207,7 @@ function CaseSection06() {
                         >
                           <img
                             alt={""}
-                            src={"../assets/0dabb45c749d6b79.svg"}
+                            src={"../../assets/0dabb45c749d6b79.svg"}
                             className={
                               "absolute block inset-0 max-w-none size-full"
                             }
@@ -4240,7 +4240,7 @@ function CaseSection06() {
                         >
                           <img
                             alt={""}
-                            src={"../assets/c1c18f6db0a9c046.svg"}
+                            src={"../../assets/c1c18f6db0a9c046.svg"}
                             className={
                               "absolute block inset-0 max-w-none size-full"
                             }
@@ -4273,7 +4273,7 @@ function CaseSection06() {
                         >
                           <img
                             alt={""}
-                            src={"../assets/95778be79977c1f8.svg"}
+                            src={"../../assets/95778be79977c1f8.svg"}
                             className={
                               "absolute block inset-0 max-w-none size-full"
                             }
@@ -4390,14 +4390,14 @@ function CaseSection06() {
                                           maskSize:
                                             "43.9px 45.848px, 44.433px 46.383px, 44.433px 46.383px",
                                           maskImage:
-                                            'url("../assets/429cef85de113f7a.svg"), url("../assets/fbe091314967b00e.svg"), url("../assets/fbe091314967b00e.svg")',
+                                            'url("../../assets/429cef85de113f7a.svg"), url("../../assets/fbe091314967b00e.svg"), url("../../assets/fbe091314967b00e.svg")',
                                         } as CSSProperties
                                       }
                                     >
                                       <img
                                         alt={"Vector"}
                                         height={"46"}
-                                        src={"../assets/681db6be527395ff.png"}
+                                        src={"../../assets/681db6be527395ff.png"}
                                         width={"45"}
                                         className={
                                           "absolute block inset-0 max-w-none size-full"
@@ -4438,7 +4438,7 @@ function CaseSection06() {
                         >
                           <img
                             alt={""}
-                            src={"../assets/05f45b93193c9d55.svg"}
+                            src={"../../assets/05f45b93193c9d55.svg"}
                             className={
                               "absolute block inset-0 max-w-none size-full"
                             }
@@ -4472,7 +4472,7 @@ function CaseSection06() {
                         >
                           <img
                             alt={""}
-                            src={"../assets/0237d9b1b440a78f.svg"}
+                            src={"../../assets/0237d9b1b440a78f.svg"}
                             className={
                               "absolute block inset-0 max-w-none size-full"
                             }
@@ -4662,7 +4662,7 @@ function CaseSection06() {
                         >
                           <img
                             alt={""}
-                            src={"../assets/dea787e162d27732.svg"}
+                            src={"../../assets/dea787e162d27732.svg"}
                             className={
                               "absolute block inset-0 max-w-none size-full"
                             }
@@ -4738,7 +4738,7 @@ function CaseSection06() {
                         >
                           <img
                             alt={""}
-                            src={"../assets/70ddbce7cf03ae3b.svg"}
+                            src={"../../assets/70ddbce7cf03ae3b.svg"}
                             className={
                               "absolute block inset-0 max-w-none size-full"
                             }
@@ -4814,7 +4814,7 @@ function CaseSection06() {
                         >
                           <img
                             alt={""}
-                            src={"../assets/a4b534f12b381e86.svg"}
+                            src={"../../assets/a4b534f12b381e86.svg"}
                             className={
                               "absolute block inset-0 max-w-none size-full"
                             }
@@ -4890,7 +4890,7 @@ function CaseSection06() {
                         >
                           <img
                             alt={""}
-                            src={"../assets/6dfab1745086caec.svg"}
+                            src={"../../assets/6dfab1745086caec.svg"}
                             className={
                               "absolute block inset-0 max-w-none size-full"
                             }
@@ -4985,7 +4985,7 @@ function CaseSection06() {
                         >
                           <img
                             alt={""}
-                            src={"../assets/fef3e0cadc794547.svg"}
+                            src={"../../assets/fef3e0cadc794547.svg"}
                             className={
                               "absolute block inset-0 max-w-none size-full"
                             }
@@ -5061,7 +5061,7 @@ function CaseSection06() {
                         >
                           <img
                             alt={""}
-                            src={"../assets/e9090df6d0a8de68.svg"}
+                            src={"../../assets/e9090df6d0a8de68.svg"}
                             className={
                               "absolute block inset-0 max-w-none size-full"
                             }
@@ -5137,7 +5137,7 @@ function CaseSection06() {
                         >
                           <img
                             alt={""}
-                            src={"../assets/34985bbfc43a215e.svg"}
+                            src={"../../assets/34985bbfc43a215e.svg"}
                             className={
                               "absolute block inset-0 max-w-none size-full"
                             }
@@ -5213,7 +5213,7 @@ function CaseSection06() {
                         >
                           <img
                             alt={""}
-                            src={"../assets/6a75436afd805219.svg"}
+                            src={"../../assets/6a75436afd805219.svg"}
                             className={
                               "absolute block inset-0 max-w-none size-full"
                             }
@@ -6192,7 +6192,7 @@ function CaseSection07() {
                     alt={
                       "쿠팡플레이 리뷰 팝업: 리뷰 내용을 열람하고 작성 동작을 확인하는 시안."
                     }
-                    src={"../assets/065d8ba60f481543.png"}
+                    src={"../../assets/065d8ba60f481543.png"}
                     className={
                       "absolute inset-0 max-w-none object-contain pointer-events-none size-full"
                     }
@@ -6247,7 +6247,7 @@ function CaseSection07() {
                     alt={
                       "쿠팡플레이 상세 화면의 공통 컴포넌트 및 상태 관리 예시."
                     }
-                    src={"../assets/c63512bd06d30f1e.png"}
+                    src={"../../assets/c63512bd06d30f1e.png"}
                     className={
                       "absolute inset-0 max-w-none object-contain pointer-events-none size-full"
                     }
@@ -6701,7 +6701,7 @@ function CaseSection08() {
                   >
                     <img
                       alt={""}
-                      src={"../assets/cc77e92f4f9c4010.svg"}
+                      src={"../../assets/cc77e92f4f9c4010.svg"}
                       className={"block max-w-none size-full"}
                       loading={"lazy"}
                       decoding={"async"}
@@ -6765,7 +6765,7 @@ function CaseSection08() {
                       >
                         <img
                           alt={""}
-                          src={"../assets/d1cd6114ab9a9753.svg"}
+                          src={"../../assets/d1cd6114ab9a9753.svg"}
                           className={"block max-w-none size-full"}
                           loading={"lazy"}
                           decoding={"async"}
@@ -6825,7 +6825,7 @@ function CaseSection08() {
                       >
                         <img
                           alt={""}
-                          src={"../assets/9884be4a37a5ba65.svg"}
+                          src={"../../assets/9884be4a37a5ba65.svg"}
                           className={"block max-w-none size-full"}
                           loading={"lazy"}
                           decoding={"async"}
@@ -6885,7 +6885,7 @@ function CaseSection08() {
                       >
                         <img
                           alt={""}
-                          src={"../assets/e5d60af0a3df2313.svg"}
+                          src={"../../assets/e5d60af0a3df2313.svg"}
                           className={"block max-w-none size-full"}
                           loading={"lazy"}
                           decoding={"async"}
@@ -6936,7 +6936,7 @@ function CaseSection08() {
                     >
                       <img
                         alt={""}
-                        src={"../assets/2249ae5a25e47db9.svg"}
+                        src={"../../assets/2249ae5a25e47db9.svg"}
                         className={
                           "absolute block inset-0 max-w-none size-full"
                         }
@@ -6996,7 +6996,7 @@ function CaseSection08() {
                     >
                       <img
                         alt={""}
-                        src={"../assets/0e5c94e7492c3952.svg"}
+                        src={"../../assets/0e5c94e7492c3952.svg"}
                         className={
                           "absolute block inset-0 max-w-none size-full"
                         }
@@ -7037,7 +7037,7 @@ function CaseSection08() {
                     alt={
                       "회차 목록에서 회차별 리뷰와 평점을 펼쳐 확인할 수 있는 개선 시안."
                     }
-                    src={"../assets/85dd6fd30dfde572.png"}
+                    src={"../../assets/85dd6fd30dfde572.png"}
                     className={
                       "absolute inset-0 max-w-none object-cover pointer-events-none rounded-[8.405px] size-full"
                     }
@@ -7091,7 +7091,7 @@ function CaseSection08() {
                       alt={
                         "리뷰 관리 화면: 작성한 리뷰를 작품별로 탐색하고 확인하는 목록."
                       }
-                      src={"../assets/91d66141bfe633b9.png"}
+                      src={"../../assets/91d66141bfe633b9.png"}
                       className={
                         "absolute h-full left-[-12.57%] max-w-none top-0 w-[125.84%]"
                       }
@@ -7132,7 +7132,7 @@ function CaseSection08() {
                     alt={
                       "리뷰 상세의 좋아요, 5점 평점 및 리뷰 전체보기 조작 예시."
                     }
-                    src={"../assets/cd74b0b68b69baf4.png"}
+                    src={"../../assets/cd74b0b68b69baf4.png"}
                     className={
                       "absolute inset-0 max-w-none object-cover pointer-events-none rounded-[8.405px] size-full"
                     }
@@ -7237,7 +7237,7 @@ function CaseSection08() {
                   >
                     <img
                       alt={""}
-                      src={"../assets/974ed370aae216b0.svg"}
+                      src={"../../assets/974ed370aae216b0.svg"}
                       className={"block max-w-none size-full"}
                       loading={"lazy"}
                       decoding={"async"}
@@ -7295,7 +7295,7 @@ function CaseSection08() {
                       >
                         <img
                           alt={""}
-                          src={"../assets/8d1433d52712c969.svg"}
+                          src={"../../assets/8d1433d52712c969.svg"}
                           className={"block max-w-none size-full"}
                           loading={"lazy"}
                           decoding={"async"}
@@ -7352,7 +7352,7 @@ function CaseSection08() {
                     >
                       <img
                         alt={""}
-                        src={"../assets/e69439ba56000b00.svg"}
+                        src={"../../assets/e69439ba56000b00.svg"}
                         className={
                           "absolute block inset-0 max-w-none size-full"
                         }
@@ -7394,7 +7394,7 @@ function CaseSection08() {
                     alt={
                       "리뷰 관리의 작성 가능 리뷰와 기존 리뷰 구분, 회차 정보 및 별점 표시 시안."
                     }
-                    src={"../assets/fda7937795ae33c5.png"}
+                    src={"../../assets/fda7937795ae33c5.png"}
                     className={
                       "absolute inset-0 max-w-none object-cover pointer-events-none rounded-[8.405px] size-full"
                     }
@@ -7606,7 +7606,7 @@ function CaseSection09() {
                     alt={
                       "쿠팡플레이 영상 재생 화면: 재생과 채팅 패널의 진입 및 닫기."
                     }
-                    src={"../assets/7f8c83a37dd93d1e.png"}
+                    src={"../../assets/7f8c83a37dd93d1e.png"}
                     className={
                       "absolute inset-0 max-w-none object-contain pointer-events-none rounded-[2px] size-full"
                     }
@@ -7706,7 +7706,7 @@ function CaseSection09() {
                     alt={
                       "쿠팡플레이 스토어 화면: 상품과 구독 패스 정보를 탐색하는 예시."
                     }
-                    src={"../assets/b347c11b6a322f6a.png"}
+                    src={"../../assets/b347c11b6a322f6a.png"}
                     className={
                       "absolute inset-0 max-w-none object-contain pointer-events-none rounded-[2px] size-full"
                     }
@@ -7786,7 +7786,7 @@ export default function CoupangPlayPage() {
         </div>
       </DetailNavigation>
       <SiteFooter
-        href={"../index.html#home"}
+        href={"../../index.html#home"}
         message={
           "삶의 공백에도 의미가 있듯이, 작은 여백에도 깊이가 담기도록 노력합니다."
         }

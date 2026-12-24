@@ -82,7 +82,7 @@ function WorkSection() {
         <div className={"work-grid"}>
           <ProjectCard
             className={"work-card work-card-razer"}
-            href={"projects/razer.html"}
+            href={"pages/projects/razer.html"}
           >
             <div className={"razer-art"}>
               <p className={"razer-kicker"}>{"RAZER / 2026"}</p>
@@ -124,7 +124,7 @@ function WorkSection() {
           <div className={"work-stack"}>
             <ProjectCard
               className={"work-card"}
-              href={"projects/coupang-play.html"}
+              href={"pages/projects/coupang-play.html"}
             >
               <div className={"project-preview"}>
                 <img
@@ -147,7 +147,7 @@ function WorkSection() {
             </ProjectCard>
             <ProjectCard
               className={"work-card"}
-              href={"projects/balenciaga.html"}
+              href={"pages/projects/balenciaga.html"}
             >
               <div className={"project-preview"}>
                 <img
@@ -371,14 +371,14 @@ function PersonalSection() {
         />
         <div className={"more-grid"}>
           <MoreCard
-            href={"projects/tarot-archive.html"}
+            href={"pages/projects/tarot-archive.html"}
             heading={<>{"Tarot Archive "}</>}
             description={
               <>{"개인 웹앱 · 서비스 기획 · 데이터 및 인터랙션 설계"}</>
             }
           />
           <MoreCard
-            href={"projects/service-planning.html"}
+            href={"pages/projects/service-planning.html"}
             heading={<>{"\n                Service Planning / B-Track "}</>}
             description={<>{"SaaS · 운영/CX · QA 및 후속 기획"}</>}
           />
@@ -404,7 +404,7 @@ function ContactSection() {
           }
         </p>
         <div className={"contact-actions"}>
-          <a href={"resume.html"} className={"outline-button"}>
+          <a href={"pages/resume.html"} className={"outline-button"}>
             {"Resume 보기"}
           </a>
           <a href={"#work"} className={"outline-button"}>

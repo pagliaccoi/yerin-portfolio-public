@@ -54,6 +54,9 @@ await Promise.all([
 ]);
 const require = createRequire(import.meta.url);
 const { renderPages } = require(path.join(cache, "portfolio-render.cjs"));
-for (const page of renderPages())
-  await writeFile(path.join(root, page.path), page.html, "utf8");
+for (const page of renderPages()) {
+  const output = path.join(root, page.path);
+  await mkdir(path.dirname(output), { recursive: true });
+  await writeFile(output, page.html, "utf8");
+}
 console.log("Built 8 React pages and shared client bundle: " + version);

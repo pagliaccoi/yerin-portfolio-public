@@ -874,17 +874,17 @@ function ComponentsSection() {
             <span className={"ds-component-id"}>{"02 / Button & Links"}</span>
             <h3>{"Action"}</h3>
             <div className={"ds-example ds-action-demo"}>
-              <a href={"index.html#work"} className={"outline-button"}>
+              <a href={"../index.html#work"} className={"outline-button"}>
                 {"프로젝트 보기"}
               </a>
               <a
-                href={"index.html#about"}
+                href={"../index.html#about"}
                 className={"outline-button ds-hover-demo"}
               >
                 {"Hover"}
               </a>
               <a
-                href={"index.html#work"}
+                href={"../index.html#work"}
                 className={"outline-button ds-focus-demo"}
               >
                 {"Focus"}
@@ -906,7 +906,7 @@ function ComponentsSection() {
               >
                 <div className={"project-preview"}>
                   <img
-                    src={"assets/coupang-preview.png"}
+                    src={"../assets/coupang-preview.png"}
                     alt={"쿠팡플레이 팀 작업 최종 메인 화면"}
                     width={"666"}
                     height={"375"}
@@ -962,15 +962,15 @@ function ComponentsSection() {
                 role={"group"}
                 aria-label={"사용 도구"}
                 tools={[
-                  { src: "assets/c3ceb9cde8ff7756.svg", alt: "Figma" },
-                  { src: "assets/afb3833ff4d30549.svg", alt: "HTML" },
-                  { src: "assets/c0d9d7d94641becd.svg", alt: "CSS" },
-                  { src: "assets/228e8f7a42d2f2e4.svg", alt: "JavaScript" },
-                  { src: "assets/b64816df194edf66.svg", alt: "React" },
-                  { src: "assets/2b7dbed7a3d466b0.svg", alt: "TypeScript" },
-                  { src: "assets/643fbceb2fadca70.svg", alt: "ChatGPT" },
-                  { src: "assets/9baf829cccd89f89.svg", alt: "Claude" },
-                  { src: "assets/88148375d555f12b.svg", alt: "Blender" },
+                  { src: "../assets/c3ceb9cde8ff7756.svg", alt: "Figma" },
+                  { src: "../assets/afb3833ff4d30549.svg", alt: "HTML" },
+                  { src: "../assets/c0d9d7d94641becd.svg", alt: "CSS" },
+                  { src: "../assets/228e8f7a42d2f2e4.svg", alt: "JavaScript" },
+                  { src: "../assets/b64816df194edf66.svg", alt: "React" },
+                  { src: "../assets/2b7dbed7a3d466b0.svg", alt: "TypeScript" },
+                  { src: "../assets/643fbceb2fadca70.svg", alt: "ChatGPT" },
+                  { src: "../assets/9baf829cccd89f89.svg", alt: "Claude" },
+                  { src: "../assets/88148375d555f12b.svg", alt: "Blender" },
                 ]}
               />
             </div>
@@ -1144,7 +1144,7 @@ function DsEndSection() {
           <br />
           {"더 명확한 경험을."}
         </h2>
-        <a className={"outline-button"} href={"index.html#work"}>
+        <a className={"outline-button"} href={"../index.html#work"}>
           {"← 프로젝트로 돌아가기"}
         </a>
       </div>
@@ -1166,7 +1166,7 @@ export default function DesignSystemPage() {
         <DsEndSection />
       </main>
       <SiteFooter
-        href={"index.html#home"}
+        href={"../index.html#home"}
         message={"언제나 나아가기 위해 노력합니다."}
       />
     </>

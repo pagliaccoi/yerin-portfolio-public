@@ -84,7 +84,7 @@ function ResumeContactSection() {
       <div className={"container"}>
         <h2>{"Contact"}</h2>
         <h3>{"함께 더 나은 경험을 만들어가고 싶습니다."}</h3>
-        <a href={"index.html#work"}>
+        <a href={"../index.html#work"}>
           {"프로젝트와 경력은 Work와 Resume에서 확인할 수 있습니다."}
         </a>
       </div>
@@ -97,7 +97,7 @@ export default function ResumePage() {
     <>
       <DetailNavigation className={"detail-nav"} aria-label={"이력 이동"}>
         <div className={"container"}>
-          <a href={"index.html"}>{"← 포트폴리오로 돌아가기"}</a>
+          <a href={"../index.html"}>{"← 포트폴리오로 돌아가기"}</a>
           <span>{"Resume"}</span>
         </div>
       </DetailNavigation>
@@ -108,7 +108,7 @@ export default function ResumePage() {
       </main>
       <DetailNavigation className={"detail-nav"}>
         <div className={"container"}>
-          <a href={"index.html"}>{"← 포트폴리오로 돌아가기"}</a>
+          <a href={"../index.html"}>{"← 포트폴리오로 돌아가기"}</a>
         </div>
       </DetailNavigation>
     </>

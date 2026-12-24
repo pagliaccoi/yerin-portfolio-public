@@ -41,7 +41,7 @@ npm run typecheck
 npm run build
 ```
 
-기존 주소를 유지하기 위해 빌드된 HTML과 브라우저 번들을 GitHub Pages의 main 브랜치에 함께 관리합니다. 생성된 HTML 대신 src의 TSX 파일을 수정합니다. 빌드된 페이지는 JavaScript 없이도 주요 내용을 읽을 수 있습니다.
+빌드된 HTML과 브라우저 번들을 GitHub Pages의 main 브랜치에 함께 관리합니다. 생성된 HTML 대신 src의 TSX 파일을 수정합니다. 빌드된 페이지는 JavaScript 없이도 주요 내용을 읽을 수 있습니다.
 
 ## 파일 구조
 
@@ -56,14 +56,16 @@ yerin-portfolio-public/
 │   │   ├── Layout.tsx          # 헤더·푸터·네비게이션
 │   │   ├── Content.tsx         # 제목·프로젝트·스킬·수상·기여도
 │   │   └── Project.tsx         # 상세 섹션·자료 확대·읽기 모드
-│   └── pages/                 # 8개 페이지 및 섹션 컴포넌트
+│   └── pages/                 # 홈페이지·이력서·디자인 시스템
+│       └── projects/          # 프로젝트 상세 React 컴포넌트
 ├── css/                       # 디자인 토큰·공통 스타일·프로젝트 스타일
 ├── assets/                    # 이미지, 아이콘, 서체
 ├── scripts/                   # 빌드·개발 서버
 ├── index.html                 # 빌드 결과
-├── resume.html
-├── design-system.html
-├── projects/                  # 빌드된 상세 페이지
+├── pages/                     # 빌드된 서브 페이지
+│   ├── resume.html
+│   ├── design-system.html
+│   └── projects/              # 빌드된 프로젝트 상세 페이지
 ├── js/portfolio.js            # 빌드된 React 번들
 ├── package.json
 └── tsconfig.json

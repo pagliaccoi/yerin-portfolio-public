@@ -1,10 +1,10 @@
 import type { CSSProperties } from "react";
-import { SiteFooter, DetailNavigation } from "../components/Layout";
+import { SiteFooter, DetailNavigation } from "../../components/Layout";
 import {
   ToolStack,
   ContributionMeter,
   RoleSummary,
-} from "../components/Content";
+} from "../../components/Content";
 import {
   CaseBoard,
   DesktopBoard,
@@ -12,7 +12,7 @@ import {
   ProjectMain,
   EvidenceImage,
   ImageDialog,
-} from "../components/Project";
+} from "../../components/Project";
 
 // Figma Page master: 365:28246
 function CaseCoverSection() {
@@ -28,21 +28,21 @@ function CaseCoverSection() {
               role={"group"}
               aria-label={"사용 도구"}
               tools={[
-                { src: "../assets/c3ceb9cde8ff7756.svg", alt: "Figma" },
-                { src: "../assets/afb3833ff4d30549.svg", alt: "HTML" },
-                { src: "../assets/c0d9d7d94641becd.svg", alt: "CSS" },
-                { src: "../assets/228e8f7a42d2f2e4.svg", alt: "JavaScript" },
-                { src: "../assets/b64816df194edf66.svg", alt: "React" },
-                { src: "../assets/2b7dbed7a3d466b0.svg", alt: "TypeScript" },
-                { src: "../assets/643fbceb2fadca70.svg", alt: "ChatGPT" },
-                { src: "../assets/9baf829cccd89f89.svg", alt: "Claude" },
-                { src: "../assets/88148375d555f12b.svg", alt: "Blender" },
+                { src: "../../assets/c3ceb9cde8ff7756.svg", alt: "Figma" },
+                { src: "../../assets/afb3833ff4d30549.svg", alt: "HTML" },
+                { src: "../../assets/c0d9d7d94641becd.svg", alt: "CSS" },
+                { src: "../../assets/228e8f7a42d2f2e4.svg", alt: "JavaScript" },
+                { src: "../../assets/b64816df194edf66.svg", alt: "React" },
+                { src: "../../assets/2b7dbed7a3d466b0.svg", alt: "TypeScript" },
+                { src: "../../assets/643fbceb2fadca70.svg", alt: "ChatGPT" },
+                { src: "../../assets/9baf829cccd89f89.svg", alt: "Claude" },
+                { src: "../../assets/88148375d555f12b.svg", alt: "Blender" },
               ]}
             />
           </div>
           <img
             className={"cover-preview"}
-            src={"../assets/9f0ef6d55ffa009e.png"}
+            src={"../../assets/9f0ef6d55ffa009e.png"}
             alt={"Razer 대표 시안"}
             width={"596"}
             height={"336"}
@@ -131,7 +131,7 @@ function CaseCoverSection() {
             </span>
             <span>{"Vercel"}</span>
             <img
-              src={"../assets/c2756750de394538.svg"}
+              src={"../../assets/c2756750de394538.svg"}
               alt={"새 탭"}
               width={"18"}
               height={"18"}
@@ -287,7 +287,7 @@ function CaseSection02() {
                     alt={
                       "Razer 최종 PPT 사례 조사: 구매 결정에 필요한 성능·옵션 및 정보 확인 문제의 근거."
                     }
-                    src={"../assets/7d0d504e1bbbaf2c.png"}
+                    src={"../../assets/7d0d504e1bbbaf2c.png"}
                     className={
                       "absolute inset-0 max-w-none object-contain pointer-events-none size-full"
                     }
@@ -342,7 +342,7 @@ function CaseSection02() {
                     alt={
                       "Razer 장비 매니아 사용자 여정: 제품 탐색, 성능 비교, 구매 판단 흐름과 문제 지점."
                     }
-                    src={"../assets/a3d1ef1475d6553c.png"}
+                    src={"../../assets/a3d1ef1475d6553c.png"}
                     className={
                       "absolute inset-0 max-w-none object-contain pointer-events-none size-full"
                     }
@@ -1202,7 +1202,7 @@ function CaseSection03() {
                   >
                     <img
                       alt={""}
-                      src={"../assets/2cf089e456f2439a.svg"}
+                      src={"../../assets/2cf089e456f2439a.svg"}
                       className={"block max-w-none size-full"}
                       loading={"lazy"}
                       decoding={"async"}
@@ -1267,7 +1267,7 @@ function CaseSection03() {
                       >
                         <img
                           alt={""}
-                          src={"../assets/2d9d6db9eecf2be5.svg"}
+                          src={"../../assets/2d9d6db9eecf2be5.svg"}
                           className={"block max-w-none size-full"}
                           loading={"lazy"}
                           decoding={"async"}
@@ -1456,7 +1456,7 @@ function CaseSection04() {
                     alt={
                       "Razer 공식몰 정보 구조와 주요 메뉴 및 기능 간 이동 관계."
                     }
-                    src={"../assets/18554685f9b21fc2.png"}
+                    src={"../../assets/18554685f9b21fc2.png"}
                     className={
                       "absolute inset-0 max-w-none object-contain pointer-events-none size-full"
                     }
@@ -1511,7 +1511,7 @@ function CaseSection04() {
                     alt={
                       "Razer 설계 및 구현 범위: 커스터마이징, 타건음, 구매 옵션, 혜택 등 주요 기능."
                     }
-                    src={"../assets/b26e73f4ffb317be.png"}
+                    src={"../../assets/b26e73f4ffb317be.png"}
                     className={
                       "absolute inset-0 max-w-none object-contain pointer-events-none size-full"
                     }
@@ -1942,7 +1942,7 @@ function CaseSection05() {
                       alt={
                         "Razer 멤버십 정책: 회원 등급, 실적 기준, 혜택과 쿠폰 조건 비교."
                       }
-                      src={"../assets/c49b67dfe2f05741.png"}
+                      src={"../../assets/c49b67dfe2f05741.png"}
                       className={
                         "absolute inset-0 max-w-none object-contain pointer-events-none size-full"
                       }
@@ -5930,7 +5930,7 @@ function CaseSection08() {
                     alt={
                       "Razer 디자인 시스템: 반복 UI와 공통 컴포넌트의 구성 예시."
                     }
-                    src={"../assets/bd27e208e1124cb5.png"}
+                    src={"../../assets/bd27e208e1124cb5.png"}
                     className={
                       "absolute inset-0 max-w-none object-contain pointer-events-none size-full"
                     }
@@ -6212,7 +6212,7 @@ function CaseSection09() {
                 >
                   <EvidenceImage
                     alt={"팀 원본 캡처 / 06 포차코 태블릿"}
-                    src={"../assets/877ea70f1b5ddc53.png"}
+                    src={"../../assets/877ea70f1b5ddc53.png"}
                     className={
                       "absolute inset-0 max-w-none object-contain pointer-events-none size-full"
                     }
@@ -6267,7 +6267,7 @@ function CaseSection09() {
                     alt={
                       "Razer 챗봇과 FAQ: 문의 주제 선택부터 관련 도움말로 이동하는 흐름."
                     }
-                    src={"../assets/658259d82c53c277.png"}
+                    src={"../../assets/658259d82c53c277.png"}
                     className={
                       "absolute inset-0 max-w-none object-contain pointer-events-none size-full"
                     }
@@ -6493,7 +6493,7 @@ export default function RazerPage() {
         </div>
       </DetailNavigation>
       <SiteFooter
-        href={"../index.html#home"}
+        href={"../../index.html#home"}
         message={
           "삶의 공백에도 의미가 있듯이, 작은 여백에도 깊이가 담기도록 노력합니다."
         }

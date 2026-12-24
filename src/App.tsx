@@ -1,15 +1,15 @@
 import { useEffect } from "react";
 import { SiteHeader, SkipLink } from "./components/Layout";
 import { EvidenceProvider } from "./components/Project";
-import { pages, type Page, type PageId } from "./page-data";
+import { pages, rootPrefix, type Page, type PageId } from "./page-data";
 import Home from "./pages/Home";
 import Resume from "./pages/Resume";
 import DesignSystem from "./pages/DesignSystem";
-import Razer from "./pages/Razer";
-import CoupangPlay from "./pages/CoupangPlay";
-import Balenciaga from "./pages/Balenciaga";
-import TarotArchive from "./pages/TarotArchive";
-import ServicePlanning from "./pages/ServicePlanning";
+import Razer from "./pages/projects/Razer";
+import CoupangPlay from "./pages/projects/CoupangPlay";
+import Balenciaga from "./pages/projects/Balenciaga";
+import TarotArchive from "./pages/projects/TarotArchive";
+import ServicePlanning from "./pages/projects/ServicePlanning";
 
 declare const __BUILD_VERSION__: string;
 const pageComponents: Record<PageId, React.ComponentType> = {
@@ -25,7 +25,7 @@ const pageComponents: Record<PageId, React.ComponentType> = {
 export { pages };
 export function App({ page }: { page: Page }) {
   const PageComponent = pageComponents[page.id];
-  const prefix = page.path.startsWith("projects/") ? "../" : "";
+  const prefix = rootPrefix(page);
   useEffect(() => {
     document.documentElement.classList.add("js-ready");
   }, []);
@@ -41,7 +41,7 @@ export function App({ page }: { page: Page }) {
           <link
             key={href}
             rel="stylesheet"
-            href={href + "?v=" + __BUILD_VERSION__}
+            href={prefix + href + "?v=" + __BUILD_VERSION__}
           />
         ))}
         <script src={prefix + "js/portfolio.js?v=" + __BUILD_VERSION__} defer />
