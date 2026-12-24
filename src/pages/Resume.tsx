@@ -1,5 +1,3 @@
-import { DetailNavigation } from "../components/Layout";
-
 // Figma Page master: 372:29447
 function ResumeIntroSection() {
   return (
@@ -7,11 +5,6 @@ function ResumeIntroSection() {
       <div className={"container"}>
         <h1>{"박예린 / YERIN PARK"}</h1>
         <p className={"resume-role"}>{"UX/UI Web & App Planner"}</p>
-        <p>
-          {
-            "\n            학력·교육·자격증·수상 이력을 정리했습니다. 연락처와 실제 이력서 PDF는 확인 후 연결합니다.\n          "
-          }
-        </p>
       </div>
     </section>
   );
@@ -23,24 +16,6 @@ function ResumeDetailsSection() {
       <div className={"container"}>
         <h2>{"About Me"}</h2>
         <div className={"resume-grid"}>
-          <div>
-            <h3>{"Education"}</h3>
-            <ul>
-              <li>
-                {
-                  "\n                  이젠아카데미DX교육센터 강남 UXUI디자인 웹 프론트엔드개발\n                  부트캠프(생성형AI 활용/피그마) 9회차 수료\n                "
-                }
-              </li>
-              <li>{"단국대학교 문예창작과(4년제) 졸업"}</li>
-            </ul>
-            <h3>{"Certifications"}</h3>
-            <ul>
-              <li>{"chat GPT 전문가 1급"}</li>
-              <li>{"유품정리사 1급"}</li>
-              <li>{"정리수납전문가 1급"}</li>
-              <li>{"글쓰기 지도사 1급"}</li>
-            </ul>
-          </div>
           <div>
             <h3 className={"resume-intent"}>
               {"경험을 번역하고, 언어를 통역합니다."}
@@ -72,6 +47,24 @@ function ResumeDetailsSection() {
               </div>
             </section>
           </div>
+          <div>
+            <h3>{"Education"}</h3>
+            <ul>
+              <li>
+                {
+                  "\n                  이젠아카데미DX교육센터 강남 UXUI디자인 웹 프론트엔드개발\n                  부트캠프(생성형AI 활용/피그마) 9회차 수료\n                "
+                }
+              </li>
+              <li>{"단국대학교 문예창작과(4년제) 졸업"}</li>
+            </ul>
+            <h3>{"Certifications"}</h3>
+            <ul>
+              <li>{"chat GPT 전문가 1급"}</li>
+              <li>{"유품정리사 1급"}</li>
+              <li>{"정리수납전문가 1급"}</li>
+              <li>{"글쓰기 지도사 1급"}</li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
@@ -95,22 +88,16 @@ function ResumeContactSection() {
 export default function ResumePage() {
   return (
     <>
-      <DetailNavigation className={"detail-nav"} aria-label={"이력 이동"}>
-        <div className={"container"}>
-          <a href={"../index.html"}>{"← 포트폴리오로 돌아가기"}</a>
-          <span>{"Resume"}</span>
-        </div>
-      </DetailNavigation>
       <main id={"content"} tabIndex={-1}>
+        <div className="detail-nav resume-page-label">
+          <div className="container">
+            <span>Resume</span>
+          </div>
+        </div>
         <ResumeIntroSection />
         <ResumeDetailsSection />
         <ResumeContactSection />
       </main>
-      <DetailNavigation className={"detail-nav"}>
-        <div className={"container"}>
-          <a href={"../index.html"}>{"← 포트폴리오로 돌아가기"}</a>
-        </div>
-      </DetailNavigation>
     </>
   );
 }

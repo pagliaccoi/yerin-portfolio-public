@@ -1165,7 +1165,6 @@ section[id] {
   font-weight: 600;
   margin-block: calc(32 * var(--u));
 }
-.resume-intro p:last-child,
 .resume-details p,
 .resume-details li,
 .resume-contact a {
@@ -1721,7 +1720,6 @@ section[id] {
     font-size: 21px;
     margin-block: 15px;
   }
-  .resume-intro p:last-child,
   .resume-details p,
   .resume-details li,
   .resume-contact a {
