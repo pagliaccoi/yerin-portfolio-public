@@ -343,7 +343,6 @@
 .coupang .case-canvas [data-node-id="149:49118"],
 .coupang .case-canvas [data-node-id="149:49121"],
 .coupang .case-canvas [data-node-id="149:49133"] {
-  text-box-trim: none !important;
   line-height: 1.25 !important;
 }
 @media (min-width: 1201px) {
@@ -360,3 +359,23 @@
 @media(max-width:760px) {
   .site-footer .footer-inner > p { text-align: left; flex-basis: 100%; }
 }
+/* Accessible project palette: the source brand colors are preserved. */
+.project-page.balenciaga {
+  --bal-surface-action: #111;
+  --bal-text-on-action: #fff;
+  --bal-accent-impact: #ccfb55;
+  --bal-text-primary: #111;
+  --bal-surface-default: #fff;
+  --bal-border-subtle: #cfcfcf;
+  --bal-text-secondary: #555;
+}
+/* A standard line box preserves the native review caption baselines without
+   needing experimental text-box trimming. */
+.coupang .case-canvas [data-node-id="149:49114"],
+.coupang .case-canvas [data-node-id="149:49117"],
+.coupang .case-canvas [data-node-id="149:49120"],
+.coupang .case-canvas [data-node-id="149:49132"] { line-height: 24px; }
+.coupang .case-canvas [data-node-id="149:49113"],
+.coupang .case-canvas [data-node-id="149:49116"],
+.coupang .case-canvas [data-node-id="149:49119"],
+.coupang .case-canvas [data-node-id="149:49131"] { gap: 19.374px !important; }

@@ -55,7 +55,7 @@
 .ds-spacing{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px}
 .ds-space-row{display:grid;grid-template-columns:52px minmax(36px,144px) 1fr;gap:12px;align-items:center;min-height:54px;border-bottom:1px solid var(--line)}
 .ds-space-row>div{display:flex;align-items:center;height:20px;background:#eef2ee}
-.ds-space-row span{display:block;height:20px;background:var(--green);width:min(100%,calc(var(--measure)*1px))}
+.ds-space-row span{display:block;height:20px;background:var(--green);width:var(--measure);max-width:100%}
 .ds-space-row p{font-size:14px;color:var(--muted);word-break:keep-all}
 .ds-shapes{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--ds-gap)}
 .ds-shapes>div{display:grid;gap:6px;justify-items:start}.ds-shapes i{width:min(100%,120px);height:52px;background:var(--sage);margin-bottom:6px}.ds-shapes small{color:var(--muted)}
@@ -100,7 +100,7 @@
 @media(max-width:360px){.ds-themes,.ds-props{grid-template-columns:1fr}.ds-hero h1{font-size:48px}}
 
 .ds-section-heading { gap: var(--space-8); margin-bottom: var(--space-48); }
-.ds-type-sample { font-size: max(14px, calc(var(--sample-size) * var(--u) / 1px)); }
+.ds-type-sample { font-size: max(14px, calc(var(--sample-factor) * var(--u))); }
 @media(max-width:760px){.ds-type-sample{font-size:clamp(14px,calc(var(--sample-size)*.58),44px)}}
 /* Figma Design System page specimens and documented layout. */
 .ds-credential-rule { max-width: 1204px; }
