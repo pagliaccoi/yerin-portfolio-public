@@ -28,6 +28,22 @@ function ResumeDetailsSection() {
             <p className={"eyebrow resume-tools"}>{"WORKING TOOLS"}</p>
             <p>{"Figma · UX/UI 기획 · HTML/CSS · JavaScript · React"}</p>
             <section
+              className="resume-education-group"
+              aria-labelledby="resume-education-title"
+            >
+              <h3 id="resume-education-title">Education</h3>
+              <ul>
+                <li>
+                  {
+                    "\n                  이젠아카데미DX교육센터 강남 UXUI디자인 웹 프론트엔드개발\n                  부트캠프(생성형AI 활용/피그마) 9회차 수료\n                "
+                  }
+                </li>
+                <li>{"단국대학교 문예창작과(4년제) 졸업"}</li>
+              </ul>
+            </section>
+          </div>
+          <div>
+            <section
               className={"resume-awards-group"}
               aria-labelledby={"resume-awards-title"}
             >
@@ -46,17 +62,6 @@ function ResumeDetailsSection() {
                 </p>
               </div>
             </section>
-          </div>
-          <div>
-            <h3>{"Education"}</h3>
-            <ul>
-              <li>
-                {
-                  "\n                  이젠아카데미DX교육센터 강남 UXUI디자인 웹 프론트엔드개발\n                  부트캠프(생성형AI 활용/피그마) 9회차 수료\n                "
-                }
-              </li>
-              <li>{"단국대학교 문예창작과(4년제) 졸업"}</li>
-            </ul>
             <h3>{"Certifications"}</h3>
             <ul>
               <li>{"chat GPT 전문가 1급"}</li>
