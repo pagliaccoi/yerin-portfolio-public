@@ -1,14 +1,9 @@
 import type { CSSProperties } from "react";
-import { SiteFooter, DetailNavigation } from "../../components/Layout";
-import { ToolStack, RoleSummary } from "../../components/Content";
-import {
-  CaseBoard,
-  DesktopBoard,
-  CaseHeading,
-  ProjectMain,
-  ReadingControls,
-  ImageDialog,
-} from "../../components/Project";
+import { SiteFooter, DetailNavigation } from "../../components/layout/SiteLayout";
+import { ToolStack } from "../../components/ui/Content";
+import { RoleSummary } from "../../components/projects/ProjectCards";
+import { CaseBoard, DesktopBoard, CaseHeading, ProjectMain, ReadingControls } from "../../components/projects/CaseStudy";
+import { ImageDialog } from "../../components/projects/Evidence";
 
 // Figma Page master: 365:28252
 function CaseCoverSection() {
@@ -25,14 +20,14 @@ function CaseCoverSection() {
               role={"group"}
               aria-label={"사용 도구"}
               tools={[
-                { src: "../../assets/c3ceb9cde8ff7756.svg", alt: "Figma" },
-                { src: "../../assets/afb3833ff4d30549.svg", alt: "HTML" },
-                { src: "../../assets/c0d9d7d94641becd.svg", alt: "CSS" },
-                { src: "../../assets/228e8f7a42d2f2e4.svg", alt: "JavaScript" },
-                { src: "../../assets/b64816df194edf66.svg", alt: "React" },
-                { src: "../../assets/2b7dbed7a3d466b0.svg", alt: "TypeScript" },
-                { src: "../../assets/643fbceb2fadca70.svg", alt: "ChatGPT" },
-                { src: "../../assets/9baf829cccd89f89.svg", alt: "Claude" },
+                { src: "../../assets/icons/c3ceb9cde8ff7756.svg", alt: "Figma" },
+                { src: "../../assets/icons/afb3833ff4d30549.svg", alt: "HTML" },
+                { src: "../../assets/icons/c0d9d7d94641becd.svg", alt: "CSS" },
+                { src: "../../assets/icons/228e8f7a42d2f2e4.svg", alt: "JavaScript" },
+                { src: "../../assets/icons/b64816df194edf66.svg", alt: "React" },
+                { src: "../../assets/icons/2b7dbed7a3d466b0.svg", alt: "TypeScript" },
+                { src: "../../assets/icons/643fbceb2fadca70.svg", alt: "ChatGPT" },
+                { src: "../../assets/icons/9baf829cccd89f89.svg", alt: "Claude" },
               ]}
             />
           </div>
@@ -112,14 +107,14 @@ function CaseCoverSection() {
             className={"deploy-link"}
           >
             <img
-              src={"../../assets/dfb855f5201847d3.svg"}
+              src={"../../assets/projects/tarot-archive/dfb855f5201847d3.svg"}
               alt={""}
               width={"30"}
               height={"30"}
             />
             <span>{"ChatGPT Sites"}</span>
             <img
-              src={"../../assets/c2756750de394538.svg"}
+              src={"../../assets/icons/c2756750de394538.svg"}
               alt={"새 탭"}
               width={"18"}
               height={"18"}

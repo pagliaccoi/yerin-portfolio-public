@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type HTMLAttributes } from "react";
-import { rootPrefix, type Page } from "../page-data";
+import { rootPrefix, type Page } from "../../page-data";
 
 const homeLabel = "YERIN PARK · 박예린 포트폴리오 홈";
 
@@ -98,7 +98,7 @@ export function ResumeIcon() {
     </svg>
   );
 }
-// Lucide Palette icon (ISC): assets/LICENSE-lucide.txt.
+// Lucide Palette icon (ISC): assets/icons/LICENSE-lucide.txt.
 export function PaletteIcon() {
   return (
     <svg

@@ -1,6 +1,6 @@
 import { useEffect } from "react";
-import { SiteHeader, SkipLink } from "./components/Layout";
-import { EvidenceProvider } from "./components/Project";
+import { SiteHeader, SkipLink } from "./components/layout/SiteLayout";
+import { EvidenceProvider } from "./components/projects/Evidence";
 import { pages, rootPrefix, type Page, type PageId } from "./page-data";
 import Home from "./pages/Home";
 import Resume from "./pages/Resume";

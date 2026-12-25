@@ -1,40 +1,40 @@
 /* Design tokens · Charcoal Green / latest 1920px Figma INDEX */
 @font-face {
   font-family: Pretendard;
-  src: url("../assets/fonts/PretendardVariable.woff2") format("woff2");
+  src: url("../../assets/fonts/PretendardVariable.woff2") format("woff2");
   font-weight: 100 900;
   font-display: swap;
 }
 @font-face {
   font-family: MajorMono;
-  src: url("../assets/fonts/MajorMonoDisplay-Regular.ttf") format("truetype");
+  src: url("../../assets/fonts/MajorMonoDisplay-Regular.ttf") format("truetype");
   font-display: swap;
 }
 @font-face {
   font-family: Fraunces;
-  src: url("../assets/fonts/Fraunces-Regular.ttf") format("truetype");
+  src: url("../../assets/fonts/Fraunces-Regular.ttf") format("truetype");
   font-display: swap;
 }
 @font-face {
   font-family: Stalinist;
-  src: url("../assets/fonts/StalinistOne-Regular.ttf") format("truetype");
+  src: url("../../assets/fonts/StalinistOne-Regular.ttf") format("truetype");
   font-display: swap;
 }
 @font-face {
   font-family: Inter;
-  src: url("../assets/fonts/Inter-Regular.ttf") format("truetype");
+  src: url("../../assets/fonts/Inter-Regular.ttf") format("truetype");
   font-weight: 400;
   font-display: swap;
 }
 @font-face {
   font-family: Inter;
-  src: url("../assets/fonts/Inter-Bold.ttf") format("truetype");
+  src: url("../../assets/fonts/Inter-Bold.ttf") format("truetype");
   font-weight: 700;
   font-display: swap;
 }
 @font-face {
   font-family: Gasoek;
-  src: url("../assets/fonts/GasoekOne-Regular.ttf") format("truetype");
+  src: url("../../assets/fonts/GasoekOne-Regular.ttf") format("truetype");
   font-display: swap;
 }
 :root {
@@ -1756,13 +1756,13 @@ section[id] {
 } /* Project-specific original font assets. */
 @font-face {
   font-family: "Gmarket Sans";
-  src: url("../assets/fonts/GmarketSansTTFMedium.ttf") format("truetype");
+  src: url("../../assets/fonts/GmarketSansTTFMedium.ttf") format("truetype");
   font-weight: 500;
   font-display: swap;
 }
 @font-face {
   font-family: "Gmarket Sans";
-  src: url("../assets/fonts/GmarketSansTTFBold.ttf") format("truetype");
+  src: url("../../assets/fonts/GmarketSansTTFBold.ttf") format("truetype");
   font-weight: 700;
   font-display: swap;
 }
@@ -1776,7 +1776,7 @@ section[id] {
 }
 @font-face {
   font-family: "42dotSans";
-  src: url("../assets/fonts/42dotSans-Variable.ttf") format("truetype");
+  src: url("../../assets/fonts/42dotSans-Variable.ttf") format("truetype");
   font-weight: 300 800;
   font-display: swap;
 }
@@ -1786,7 +1786,7 @@ section[id] {
 }
 @font-face {
   font-family: NotoSansKR;
-  src: url("../assets/fonts/NotoSansKR-Variable.ttf") format("truetype");
+  src: url("../../assets/fonts/NotoSansKR-Variable.ttf") format("truetype");
   font-weight: 100 900;
   font-display: swap;
 }

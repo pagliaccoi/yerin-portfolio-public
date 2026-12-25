@@ -1,18 +1,9 @@
 import type { CSSProperties } from "react";
-import { SiteFooter, DetailNavigation } from "../../components/Layout";
-import {
-  ToolStack,
-  ContributionMeter,
-  RoleSummary,
-} from "../../components/Content";
-import {
-  CaseBoard,
-  DesktopBoard,
-  CaseHeading,
-  ProjectMain,
-  EvidenceImage,
-  ImageDialog,
-} from "../../components/Project";
+import { SiteFooter, DetailNavigation } from "../../components/layout/SiteLayout";
+import { ToolStack } from "../../components/ui/Content";
+import { ContributionMeter, RoleSummary } from "../../components/projects/ProjectCards";
+import { CaseBoard, DesktopBoard, CaseHeading, ProjectMain } from "../../components/projects/CaseStudy";
+import { EvidenceImage, ImageDialog } from "../../components/projects/Evidence";
 
 // Figma Page master: 365:28250
 function CaseCoverSection() {
@@ -28,16 +19,16 @@ function CaseCoverSection() {
               role={"group"}
               aria-label={"사용 도구"}
               tools={[
-                { src: "../../assets/c3ceb9cde8ff7756.svg", alt: "Figma" },
-                { src: "../../assets/afb3833ff4d30549.svg", alt: "HTML" },
-                { src: "../../assets/c0d9d7d94641becd.svg", alt: "CSS" },
-                { src: "../../assets/228e8f7a42d2f2e4.svg", alt: "JavaScript" },
+                { src: "../../assets/icons/c3ceb9cde8ff7756.svg", alt: "Figma" },
+                { src: "../../assets/icons/afb3833ff4d30549.svg", alt: "HTML" },
+                { src: "../../assets/icons/c0d9d7d94641becd.svg", alt: "CSS" },
+                { src: "../../assets/icons/228e8f7a42d2f2e4.svg", alt: "JavaScript" },
               ]}
             />
           </div>
           <img
             className={"cover-preview"}
-            src={"../../assets/balenciaga-preview.png"}
+            src={"../../assets/projects/balenciaga/balenciaga-preview.png"}
             alt={"BALENCIAGA 대표 시안"}
             width={"596"}
             height={"336"}
@@ -135,14 +126,14 @@ function CaseCoverSection() {
             className={"deploy-link"}
           >
             <img
-              src={"../../assets/7462b275f92dc44e.svg"}
+              src={"../../assets/projects/balenciaga/7462b275f92dc44e.svg"}
               alt={""}
               width={"30"}
               height={"30"}
             />
             <span>{"GitHub Pages"}</span>
             <img
-              src={"../../assets/c2756750de394538.svg"}
+              src={"../../assets/icons/c2756750de394538.svg"}
               alt={"새 탭"}
               width={"18"}
               height={"18"}
@@ -340,7 +331,7 @@ function CaseSection02() {
                     alt={
                       "발렌시아가 고객서비스 FAQ 기본 시안: 자주 묻는 질문과 문의 항목."
                     }
-                    src={"../../assets/73718b6cb5f42d95.png"}
+                    src={"../../assets/projects/balenciaga/73718b6cb5f42d95.png"}
                     className={
                       "absolute inset-0 max-w-none object-contain pointer-events-none rounded-[2px] size-full"
                     }
@@ -417,7 +408,7 @@ function CaseSection02() {
                     alt={
                       "발렌시아가 고객서비스 배송 FAQ 시안: 배송과 주문 관련 질문 및 답변."
                     }
-                    src={"../../assets/f9f09606009cf838.png"}
+                    src={"../../assets/projects/balenciaga/f9f09606009cf838.png"}
                     className={
                       "absolute inset-0 max-w-none object-contain pointer-events-none rounded-[2px] size-full"
                     }
@@ -6364,7 +6355,7 @@ function CaseSection08() {
                 >
                   <img
                     alt={"배포 헤더 캡처"}
-                    src={"../../assets/9627d5f119cd49e1.png"}
+                    src={"../../assets/projects/balenciaga/9627d5f119cd49e1.png"}
                     className={
                       "absolute inset-0 max-w-none object-contain pointer-events-none size-full"
                     }
@@ -6423,7 +6414,7 @@ function CaseSection08() {
                 >
                   <img
                     alt={"배포 푸터 캡처"}
-                    src={"../../assets/fd51a8e268db2bc9.png"}
+                    src={"../../assets/projects/balenciaga/fd51a8e268db2bc9.png"}
                     className={
                       "absolute inset-0 max-w-none object-contain pointer-events-none size-full"
                     }
@@ -6961,7 +6952,7 @@ function CaseSection08() {
                     >
                       <img
                         alt={"@컴포넌트 / 찜 / 인스턴스 · 인스턴스"}
-                        src={"../../assets/6128d6eaac427a5a.png"}
+                        src={"../../assets/projects/balenciaga/6128d6eaac427a5a.png"}
                         className={
                           "absolute inset-0 max-w-none object-cover pointer-events-none size-full"
                         }
@@ -7072,7 +7063,7 @@ function CaseSection08() {
                     >
                       <img
                         alt={""}
-                        src={"../../assets/6739cae6a2c4234e.svg"}
+                        src={"../../assets/projects/balenciaga/6739cae6a2c4234e.svg"}
                         className={
                           "absolute block inset-0 max-w-none size-full"
                         }
@@ -7106,7 +7097,7 @@ function CaseSection08() {
                     >
                       <img
                         alt={""}
-                        src={"../../assets/9ee634e84f71cccf.svg"}
+                        src={"../../assets/projects/balenciaga/9ee634e84f71cccf.svg"}
                         className={
                           "absolute block inset-0 max-w-none size-full"
                         }
@@ -7450,7 +7441,7 @@ function CaseSection09() {
                 >
                   <EvidenceImage
                     alt={"Before / 원본 기획서 캡처"}
-                    src={"../../assets/e6c1bd47496a48df.png"}
+                    src={"../../assets/projects/balenciaga/e6c1bd47496a48df.png"}
                     className={
                       "absolute inset-0 max-w-none object-contain pointer-events-none size-full"
                     }
@@ -7560,7 +7551,7 @@ function CaseSection09() {
                 >
                   <EvidenceImage
                     alt={"After / 실제 배포 캡처"}
-                    src={"../../assets/fd51a8e268db2bc9.png"}
+                    src={"../../assets/projects/balenciaga/fd51a8e268db2bc9.png"}
                     className={
                       "absolute inset-0 max-w-none object-contain pointer-events-none size-full"
                     }

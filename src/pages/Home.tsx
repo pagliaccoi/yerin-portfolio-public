@@ -1,12 +1,6 @@
-import { SiteFooter } from "../components/Layout";
-import {
-  SectionHeading,
-  SkillCard,
-  CredentialGroup,
-  ProjectCard,
-  ProjectMeta,
-  MoreCard,
-} from "../components/Content";
+import { SiteFooter } from "../components/layout/SiteLayout";
+import { SectionHeading, SkillCard, CredentialGroup } from "../components/ui/Content";
+import { ProjectCard, ProjectMeta, MoreCard } from "../components/projects/ProjectCards";
 
 // Figma Page master: 365:28245
 function HomeSection() {
@@ -38,21 +32,21 @@ function HomeSection() {
         <div className={"hero-symbol"} aria-hidden={"true"}>
           <img
             className={"circle circle-1"}
-            src={"assets/d170604e1421d57f.svg"}
+            src={"assets/shared/d170604e1421d57f.svg"}
             alt={""}
             width={"300"}
             height={"300"}
           />
           <img
             className={"circle circle-2"}
-            src={"assets/831ca220e4262d78.svg"}
+            src={"assets/shared/831ca220e4262d78.svg"}
             alt={""}
             width={"300"}
             height={"300"}
           />
           <img
             className={"circle circle-3"}
-            src={"assets/b0bb22868728097b.svg"}
+            src={"assets/shared/b0bb22868728097b.svg"}
             alt={""}
             width={"300"}
             height={"300"}
@@ -94,7 +88,7 @@ function WorkSection() {
               <div className={"razer-figures"}>
                 <figure>
                   <img
-                    src={"assets/9f0ef6d55ffa009e.png"}
+                    src={"assets/projects/razer/9f0ef6d55ffa009e.png"}
                     alt={"레이저 팀 최종 INDEX 화면"}
                     width={"576"}
                     height={"325"}
@@ -103,7 +97,7 @@ function WorkSection() {
                 </figure>
                 <figure>
                   <img
-                    src={"assets/877ea70f1b5ddc53.png"}
+                    src={"assets/projects/razer/877ea70f1b5ddc53.png"}
                     alt={"포차코 태블릿 편집기 시안"}
                     width={"576"}
                     height={"325"}
@@ -128,7 +122,7 @@ function WorkSection() {
             >
               <div className={"project-preview"}>
                 <img
-                  src={"assets/coupang-preview.png"}
+                  src={"assets/projects/coupang-play/coupang-preview.png"}
                   alt={"쿠팡플레이 팀 작업 최종 메인 화면"}
                   width={"666"}
                   height={"375"}
@@ -151,7 +145,7 @@ function WorkSection() {
             >
               <div className={"project-preview"}>
                 <img
-                  src={"assets/balenciaga-preview.png"}
+                  src={"assets/projects/balenciaga/balenciaga-preview.png"}
                   alt={"발렌시아가 팀 작업 브랜드 캠페인 화면"}
                   width={"666"}
                   height={"375"}

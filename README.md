@@ -47,26 +47,34 @@ npm run build
 
 ```text
 yerin-portfolio-public/
-├── src/
-│   ├── App.tsx                 # 전체 페이지 공통 셸
-│   ├── client.tsx              # React 브라우저 진입점
-│   ├── render.tsx              # 정적 HTML 렌더링
-│   ├── page-data.ts            # 페이지 주소와 Figma 마스터 매핑
-│   ├── components/
-│   │   ├── Layout.tsx          # 헤더·푸터·네비게이션
-│   │   ├── Content.tsx         # 제목·프로젝트·스킬·수상·기여도
-│   │   └── Project.tsx         # 상세 섹션·자료 확대·읽기 모드
-│   └── pages/                 # 홈페이지·이력서·디자인 시스템
-│       └── projects/          # 프로젝트 상세 React 컴포넌트
-├── css/                       # 디자인 토큰·공통 스타일·프로젝트 스타일
-├── assets/                    # 이미지, 아이콘, 서체
-├── scripts/                   # 빌드·개발 서버
-├── index.html                 # 빌드 결과
-├── pages/                     # 빌드된 서브 페이지
+├── index.html                 # 생성된 메인 페이지
+├── pages/                     # 생성된 서브 페이지
 │   ├── resume.html
 │   ├── design-system.html
-│   └── projects/              # 빌드된 프로젝트 상세 페이지
-├── js/portfolio.js            # 빌드된 React 번들
+│   └── projects/              # 프로젝트 상세 페이지
+├── src/
+│   ├── App.tsx                # 공통 페이지 셸
+│   ├── client.tsx             # 브라우저 진입점
+│   ├── render.tsx             # 정적 HTML 렌더링
+│   ├── page-data.ts           # 페이지 경로와 Figma 마스터 매핑
+│   ├── components/
+│   │   ├── layout/            # 헤더·푸터·내비게이션
+│   │   ├── ui/                # 제목·스킬·수상·도구 등 공통 UI
+│   │   └── projects/          # 프로젝트 카드·상세 섹션·이미지 확대
+│   └── pages/
+│       └── projects/          # 프로젝트별 React 페이지
+├── assets/
+│   ├── fonts/                # 글꼴 및 라이선스
+│   ├── icons/                # 공용 기술·기능 아이콘
+│   ├── shared/               # 공용 시각 리소스
+│   ├── projects/             # 프로젝트별 이미지·원본 자료
+│   └── archive/              # 현재 화면에서 사용하지 않는 보존 자료
+├── css/
+│   ├── shared/               # 공통 디자인 토큰·스타일·레이아웃
+│   ├── pages/                # 디자인 시스템 페이지 스타일
+│   └── projects/             # 프로젝트 원본 자료 스타일
+├── js/portfolio.js           # 빌드된 React 번들
+├── scripts/                  # 빌드·개발 서버
 ├── package.json
 └── tsconfig.json
 ```

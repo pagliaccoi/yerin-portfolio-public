@@ -15,7 +15,7 @@ export const pages = [
           "박예린 UX/UI Web & App Planner 포트폴리오. 문제 정의부터 서비스 정책, 화면 설계, 구현 검증까지.",
       },
     ],
-    styles: ["css/style.css", "css/detail-sync.css"],
+    styles: ["css/shared/base.css", "css/shared/layout.css"],
   },
   {
     id: "Resume",
@@ -27,7 +27,7 @@ export const pages = [
       { name: "viewport", content: "width=device-width,initial-scale=1" },
       { name: "theme-color", content: "#58705E" },
     ],
-    styles: ["css/style.css", "css/detail-sync.css"],
+    styles: ["css/shared/base.css", "css/shared/layout.css"],
   },
   {
     id: "DesignSystem",
@@ -44,7 +44,7 @@ export const pages = [
           "박예린 포트폴리오의 Charcoal Green 디자인 시스템. 색상, 타이포그래피, 그리드, 컴포넌트 및 접근성 기준.",
       },
     ],
-    styles: ["css/style.css", "css/detail-sync.css", "css/design-system.css"],
+    styles: ["css/shared/base.css", "css/shared/layout.css", "css/pages/design-system.css"],
   },
   {
     id: "Razer",
@@ -60,7 +60,7 @@ export const pages = [
         content: "박예린 UX/UI Web & App Planner 포트폴리오",
       },
     ],
-    styles: ["css/figma-evidence.css", "css/style.css", "css/detail-sync.css"],
+    styles: ["css/projects/figma-evidence.css", "css/shared/base.css", "css/shared/layout.css"],
   },
   {
     id: "CoupangPlay",
@@ -76,7 +76,7 @@ export const pages = [
         content: "박예린 UX/UI Web & App Planner 포트폴리오",
       },
     ],
-    styles: ["css/figma-evidence.css", "css/style.css", "css/detail-sync.css"],
+    styles: ["css/projects/figma-evidence.css", "css/shared/base.css", "css/shared/layout.css"],
   },
   {
     id: "Balenciaga",
@@ -92,7 +92,7 @@ export const pages = [
         content: "박예린 UX/UI Web & App Planner 포트폴리오",
       },
     ],
-    styles: ["css/figma-evidence.css", "css/style.css", "css/detail-sync.css"],
+    styles: ["css/projects/figma-evidence.css", "css/shared/base.css", "css/shared/layout.css"],
   },
   {
     id: "TarotArchive",
@@ -108,7 +108,7 @@ export const pages = [
         content: "박예린 UX/UI Web & App Planner 포트폴리오",
       },
     ],
-    styles: ["css/figma-evidence.css", "css/style.css", "css/detail-sync.css"],
+    styles: ["css/projects/figma-evidence.css", "css/shared/base.css", "css/shared/layout.css"],
   },
   {
     id: "ServicePlanning",
@@ -124,7 +124,7 @@ export const pages = [
         content: "박예린 UX/UI Web & App Planner 포트폴리오",
       },
     ],
-    styles: ["css/figma-evidence.css", "css/style.css", "css/detail-sync.css"],
+    styles: ["css/projects/figma-evidence.css", "css/shared/base.css", "css/shared/layout.css"],
   },
 ] as const;
 export type Page = (typeof pages)[number];
